@@ -93,6 +93,60 @@ def download_all() -> None:
         list(ex.map(_fetch_day, days))
 
 
+LINES_FILE = DATA / "nba_lines.json"      # {event id: {"total", "spread", "book"} or null}; committed to git
+CORE = "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/{0}/competitions/{0}/odds"
+_LINES: dict | None = None
+
+
+def _lines() -> dict:
+    global _LINES
+    if _LINES is None:
+        _LINES = json.loads(LINES_FILE.read_text()) if LINES_FILE.exists() else {}
+    return _LINES
+
+
+def fetch_line(eid, cache: bool = True) -> dict | None:
+    """Closing over/under and home spread for one game from ESPN's core API (None if no line exists)."""
+    eid = str(eid)
+    if cache and eid in _lines():
+        return _lines()[eid]
+    for attempt in range(3):
+        try:
+            r = requests.get(CORE.format(eid), timeout=30)
+            if r.status_code in (200, 404):
+                line = None
+                if r.status_code == 200:
+                    items = [x for x in r.json().get("items", []) if "live" not in x.get("provider", {}).get("name", "").lower()]
+                    if items and items[0].get("overUnder") and items[0].get("spread") is not None:
+                        it = items[0]
+                        line = dict(total=float(it["overUnder"]), spread=float(it["spread"]), book=it["provider"]["name"])
+                if cache:
+                    _lines()[eid] = line
+                return line
+        except (requests.RequestException, ValueError, KeyError):
+            pass
+        _time.sleep(1 + attempt)
+    return None
+
+
+def download_lines(ids, workers: int = 32) -> None:
+    """Fetch lines for games we do not have yet, then save the whole table once."""
+    todo = [str(i) for i in ids if str(i) not in _lines()]
+    if todo:
+        with ThreadPoolExecutor(workers) as ex:
+            list(ex.map(fetch_line, todo))
+        LINES_FILE.write_text(json.dumps(_lines(), separators=(",", ":")))
+
+
+def attach_lines(fin: pd.DataFrame) -> pd.DataFrame:
+    L = _lines()
+    ln = [L.get(str(i)) for i in fin.id]
+    fin = fin.copy()
+    fin["line_total"] = [l["total"] if l else np.nan for l in ln]
+    fin["line_spread"] = [l["spread"] if l else np.nan for l in ln]
+    return fin
+
+
 def load_all() -> pd.DataFrame:
     rows = []
     for p in sorted(CACHE.glob("*.json")):
@@ -150,6 +204,7 @@ class State:
         self.last: dict[str, pd.Timestamp] = {}
         self.form: dict[str, deque] = defaultdict(lambda: deque(maxlen=10))
         self.h2h: dict[frozenset, deque] = defaultdict(lambda: deque(maxlen=6))
+        self.tot: dict[str, deque] = defaultdict(lambda: deque(maxlen=10))
 
     def feats(self, home: str, away: str, day: pd.Timestamp) -> dict:
         rest = lambda t: float(min((day - self.last[t]).days, 5)) if t in self.last else 3.0
@@ -157,13 +212,15 @@ class State:
         rh, ra = rest(home), rest(away)
         meets = self.h2h[frozenset((home, away))]
         hm = sum(m if h == home else -m for h, m in meets) / (len(meets) + 3)
+        rtot = lambda t: (sum(self.tot[t]) + 3 * 224.0) / (len(self.tot[t]) + 3)   # shrunk avg points in this team's games
         return dict(b2b_h=float(rh <= 1), b2b_a=float(ra <= 1), rest_diff=rh - ra, form_h=fm(home), form_a=fm(away),
-                    h2h_margin=hm, h2h_n=float(len(meets)))
+                    h2h_margin=hm, h2h_n=float(len(meets)), rec_total=(rtot(home) + rtot(away)) / 2)
 
     def update(self, home, away, hp, ap, day):
         mg = hp - ap
         self.form[home].append(mg); self.form[away].append(-mg)
         self.h2h[frozenset((home, away))].append((home, mg))
+        self.tot[home].append(hp + ap); self.tot[away].append(hp + ap)
         self.last[home] = self.last[away] = day
 
 
@@ -219,6 +276,69 @@ class Stage2:
 def tier(p): return "strong" if p >= 0.80 else ("solid" if p >= 0.70 else "lean")
 
 
+ALT_GRID = np.arange(150.5, 300.5, 5.0)   # alternative total lines bookmakers commonly list (x0.5 and x5.5)
+TOTAL_MIN_P = 0.65
+TOTAL_SCALE = 1.06   # widen the error distribution 6%: scoring variance rose in 2025-26 and picks ran ~2 pts optimistic without it
+
+
+class Totals:
+    """Totals picks. The bookmaker's line is the centre: backtesting showed our own ratings add no skill over it
+    (see the track record), so we do NOT shift the line. Probabilities come from the empirical distribution of
+    (actual total - bookmaker line); our ratings only choose which side (over/under) to lean."""
+
+    def fit(self, bt: pd.DataFrame) -> "Totals":
+        d = bt.dropna(subset=["line_total"])
+        self.resid = np.sort(((d.total - d.line_total) * TOTAL_SCALE).to_numpy())
+        return self
+
+    @staticmethod
+    def lean(pred_total, line):
+        return pred_total - line          # >= 0 -> ratings expect more points than the bookmaker
+
+    def p_over(self, line: float, L: float) -> float:
+        """P(total > L) given the bookmaker line."""
+        return float(1 - np.searchsorted(self.resid, L - line, side="right") / len(self.resid))
+
+    def pick(self, line: float, lean: float) -> dict | None:
+        """Lean the way our ratings point, at the alternative line closest to the main line that is >= 65% likely."""
+        side = "O" if lean >= 0 else "U"
+        for L in sorted(ALT_GRID, key=lambda x: abs(x - line)):
+            po = self.p_over(line, L)
+            p = po if side == "O" else 1 - po
+            if p >= TOTAL_MIN_P:
+                return dict(market=f"{side}:{L:g}", label=f"{'Over' if side == 'O' else 'Under'} {L:g} total points",
+                            p=round(p, 4), fair_odds=round(1 / p, 2), tier=tier(p), line=line, side=side, alt_line=float(L))
+        return None
+
+
+def evaluate_totals(bt: pd.DataFrame) -> dict:
+    tr = bt[bt.Date < TEST_START]
+    te = bt[(bt.Date >= TEST_START) & bt.line_total.notna()].copy()
+    tm = Totals().fit(tr)
+    te["lean"] = Totals.lean(te.pred_total, te.line_total)
+    te["diff"] = te.total - te.line_total
+    np_ = te[te["diff"] != 0]
+    lean_hit = ((np_.lean >= 0) == (np_["diff"] > 0))
+    rep = dict(test_from=str(TEST_START.date()), n=int(len(te)), n_train=int(tr.line_total.notna().sum()),
+               mae_line=round(float(te["diff"].abs().mean()), 2),
+               mae_ratings=round(float((te.total - te.pred_total).abs().mean()), 2),
+               over_rate_at_line=round(float((np_["diff"] > 0).mean()), 3),
+               lean_over_share=round(float((te.lean >= 0).mean()), 3),
+               lean_acc_at_line=round(float(lean_hit.mean()), 3),
+               roi_at_line_110=round(float(lean_hit.mean() * (100 / 110) - (1 - lean_hit.mean())), 3))
+    rows = []
+    for r in te.itertuples():
+        pk = tm.pick(r.line_total, r.lean)
+        if pk:
+            L = pk["alt_line"]
+            rows.append(dict(p=pk["p"], tier=pk["tier"], hit=int(r.total > L if pk["side"] == "O" else r.total < L)))
+    d = pd.DataFrame(rows)
+    rep["picks"] = dict(coverage=round(len(d) / len(te), 3), n=int(len(d)), hit_rate=round(float(d.hit.mean()), 3), avg_prob=round(float(d.p.mean()), 3))
+    cal = d.groupby("tier").agg(n=("hit", "size"), predicted=("p", "mean"), actual=("hit", "mean"))
+    rep["calibration"] = [dict(bucket=str(i), n=int(r.n), predicted=round(r.predicted, 3), actual=round(r.actual, 3)) for i, r in cal.iterrows()]
+    return rep
+
+
 def evaluate(bt: pd.DataFrame) -> dict:
     tr, te = bt[bt.Date < TEST_START], bt[bt.Date >= TEST_START].copy()
     s2 = Stage2().fit(tr)
@@ -268,10 +388,14 @@ def run(refresh_data=True) -> dict:
     if refresh_data:
         download_all()
     fin, up = split(load_all())
+    download_lines(fin.id)                       # only games not already cached
+    fin = attach_lines(fin)
     bt = build_dataset(fin)
     rep = evaluate(bt)
+    rep["totals"] = evaluate_totals(bt)
     (DATA / "nba_backtest.json").write_text(json.dumps(rep, indent=2))
     s2 = Stage2().fit(bt)
+    tm = Totals().fit(bt)
     rt = Ratings().fit(fin, fin.Date.max() + timedelta(days=1))
     _, st = feature_table(fin)
     today = pd.Timestamp(date.today())
@@ -293,14 +417,24 @@ def run(refresh_data=True) -> dict:
             pk = dict(market=fav, label=labels[fav], p=round(probs[fav], 4), fair_odds=round(1 / probs[fav], 2), tier=tier(probs[fav]))
         groups = [dict(title="Result", markets=["H", "A"])]
         odds = {"H": r.ml_h, "A": r.ml_a}
-        if r.spread is not None and not pd.isna(r.spread) and r.total is not None and not pd.isna(r.total):
-            s, tl = float(r.spread), float(r.total)                      # s is the home handicap
-            pc = float(norm.cdf((mg + s) / s2.sd_margin))
-            po = float(1 - norm.cdf((tl - (lh + la)) / s2.sd_total))
+        line = fetch_line(r.id, cache=False)                              # lines are often posted before the scoreboard shows them
+        tl = line["total"] if line else (float(r.total) if r.total is not None and not pd.isna(r.total) else None)
+        sp = line["spread"] if line else (float(r.spread) if r.spread is not None and not pd.isna(r.spread) else None)
+        total_pick = total_info = None
+        if tl is not None:
+            lean = Totals.lean(lh + la, tl)
+            po = tm.p_over(tl, tl)
+            probs.update(OV=po, UN=1 - po)
+            labels.update(OV=f"Over {tl:g}", UN=f"Under {tl:g}")
+            groups.append(dict(title="Total points vs the bookmaker line", markets=["OV", "UN"]))
+            total_pick = tm.pick(tl, lean)
+            total_info = dict(line=tl, model_total=round(lh + la, 1), lean="Over" if lean >= 0 else "Under")
+        if sp is not None:
+            pc = float(norm.cdf((mg + sp) / s2.sd_margin))                # sp is the home handicap
             fmt = lambda x: f"{x:+g}"
-            probs.update(SPH=pc, SPA=1 - pc, OV=po, UN=1 - po)
-            labels.update(SPH=f"{r.home} {fmt(s)}", SPA=f"{r.away} {fmt(-s)}", OV=f"Over {tl:g}", UN=f"Under {tl:g}")
-            groups.append(dict(title="Against the bookmaker line — experimental, not backtested", markets=["SPH", "SPA", "OV", "UN"]))
+            probs.update(SPH=pc, SPA=1 - pc)
+            labels.update(SPH=f"{r.home} {fmt(sp)}", SPA=f"{r.away} {fmt(-sp)}")
+            groups.append(dict(title="Handicap — experimental, not backtested", markets=["SPH", "SPA"]))
         kick = datetime.fromisoformat(r.utc.replace("Z", "+00:00")).astimezone(timezone.utc)
         out.append(dict(
             id=f"{r.id}", date=r.day, time=None, kickoff_utc=kick.isoformat(), div="NBA", league="NBA",
@@ -310,7 +444,7 @@ def run(refresh_data=True) -> dict:
             pick=pk, alternatives=[], form_home=form_str(fin, r.home), form_away=form_str(fin, r.away),
             h2h=h2h_list(fin, r.home, r.away),
             data_quality="good" if (r.home in rt.idx and r.away in rt.idx) else "limited",
-            exp_margin=round(mg, 1),
+            exp_margin=round(mg, 1), total_pick=total_pick, total_info=total_info,
         ))
     import tracker
     results = {(r.day, r.home, r.away): (int(r.hp), int(r.ap)) for r in fin.itertuples()}
@@ -343,6 +477,11 @@ def tune() -> None:
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "tune":
         tune()
+    elif len(sys.argv) > 1 and sys.argv[1] == "lines":
+        fin, _ = split(load_all())
+        download_lines(fin.id)
+        fin = attach_lines(fin)
+        print(f"{fin.line_total.notna().sum()} of {len(fin)} games have a closing total")
     elif len(sys.argv) > 1 and sys.argv[1] == "download":
         download_all()
         fin, up = split(load_all())

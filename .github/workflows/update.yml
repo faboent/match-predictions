@@ -6,7 +6,7 @@ on:
   workflow_dispatch:            # "Run workflow" button
   push:
     branches: [main]
-    paths-ignore: ["data/prediction_log.json", "README.md"]
+    paths-ignore: ["data/prediction_log.json", "data/nba_lines.json", "README.md"]
 
 permissions:
   contents: write
@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prediction_log.json
+          git add data/prediction_log.json data/nba_lines.json
           if ! git diff --cached --quiet; then
             git commit -m "Update live record"
             git pull --rebase -X theirs origin main   # on a conflict, this run's freshly computed record wins

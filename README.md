@@ -8,7 +8,10 @@ Free-data prediction site. Run `./run.sh`, open http://localhost:8000. Run `./up
   Probabilities for 14 markets (1X2, double chance, over/under 1.5/2.5/3.5, BTTS). The "pick" is the market with the biggest
   lift over its normal base rate among those with 60%+ probability (tiers: lean 60-70, solid 70-80, strong 80+).
 - **NBA** (ESPN public scoreboard, 4+ seasons): points-based team ratings + rest/back-to-back, form, head-to-head. Win picks only.
-  Spread/total lines vs DraftKings are shown for same-day games but are NOT backtested (no free historical lines).
+  **Over/under:** real closing totals for all ~5,600 games come from ESPN's core odds API (`data/nba_lines.json`). Backtest: our ratings do
+  NOT beat the bookmaker's line (lean right 48%), so picks use a *safer alternative line* (65%+ likely) on the side our ratings lean, with
+  probabilities taken from the historical (actual total - line) distribution. Calibrated (68.8% said / 68.2% hit) but priced fairly, so no edge.
+  Handicap (spread) probabilities are shown but not backtested.
 
 ## Live record (won / lost marking)
 - Every pick is logged to `data/prediction_log.json` **before kick-off** (matches already started are never logged late) and is frozen after that.
@@ -21,6 +24,7 @@ Free-data prediction site. Run `./run.sh`, open http://localhost:8000. Run `./up
 - Football 1X2 winner accuracy ~51%, same as the bookmaker. Form/h2h add very little on top of the goals model.
 - Betting where the model disagrees with the bookmaker lost 11-16% of stakes, so there is no "value bets" feature.
 - NBA winner accuracy 67% (home-always: 55%). Top tier ran ~3 points optimistic.
+- NBA totals: bookmaker line beats our ratings (MAE 14.45 vs 15.27); over/under alt-line picks are calibrated but offer no edge.
 
 ## Files
 - `backend/data.py` football data download/load · `model.py` Dixon-Coles · `features.py` form/h2h · `backtest.py` walk-forward

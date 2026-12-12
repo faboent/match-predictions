@@ -7,6 +7,8 @@ site/
 # regenerated on every run (cached in CI)
 data/raw/
 data/nba/
+# old per-game line cache, replaced by data/nba_lines.json
+data/nba_lines/
 data/wf.pkl
 data/stage2.pkl
 data/predictions.json

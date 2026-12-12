@@ -31,6 +31,12 @@ def basketball_hit(m: str, hp: int, ap: int) -> bool:
 HIT = {"football": football_hit, "basketball": basketball_hit}
 
 
+def total_hit(market: str, total: int) -> bool:
+    """market looks like 'O:215.5' or 'U:215.5' (alternative total-points lines are always x.5, so no pushes)."""
+    side, line = market.split(":")
+    return total > float(line) if side == "O" else total < float(line)
+
+
 def _key(sport: str, f: dict) -> str:
     return f"{sport}|{f['date']}|{f['home']}|{f['away']}"
 
@@ -55,9 +61,12 @@ def _started(sport: str, f: dict, now: datetime) -> bool:
 
 def _grade(sport: str, f: dict, hg: int, ag: int) -> dict:
     hit = HIT[sport]
-    pk = f["pick"]
-    res = {"score": f"{hg}-{ag}", "status": "won" if hit(pk["market"], hg, ag) else "lost",
-           "alts": [("won" if hit(a["market"], hg, ag) else "lost") for a in f.get("alternatives", [])]}
+    res = {"score": f"{hg}-{ag}", "status": None, "alts": [], "total": None}
+    if f.get("pick"):
+        res["status"] = "won" if hit(f["pick"]["market"], hg, ag) else "lost"
+        res["alts"] = [("won" if hit(a["market"], hg, ag) else "lost") for a in f.get("alternatives", [])]
+    if f.get("total_pick"):
+        res["total"] = "won" if total_hit(f["total_pick"]["market"], hg + ag) else "lost"
     return res
 
 
@@ -78,7 +87,7 @@ def update(sport: str, fixtures: list[dict], results: dict, now: datetime | None
             continue
         if _started(sport, f, now):
             continue
-        if f.get("pick"):
+        if f.get("pick") or f.get("total_pick"):
             log[k] = {"sport": sport, "date": f["date"], "logged_at": now.isoformat(timespec="seconds"), "fixture": f, "result": None}
         elif e:
             del log[k]  # the pick disappeared before kick-off (e.g. updated odds) -> no longer a pick
@@ -92,7 +101,7 @@ def update(sport: str, fixtures: list[dict], results: dict, now: datetime | None
         if sc is not None:
             e["result"] = _grade(sport, f, int(sc[0]), int(sc[1]))
         elif f["date"] < (now - timedelta(days=VOID_AFTER_DAYS)).strftime("%Y-%m-%d"):
-            e["result"] = {"score": None, "status": "void", "alts": []}
+            e["result"] = {"score": None, "status": "void", "alts": [], "total": None}
     _save(log)
 
     # 3. annotate the live feed and append recent settled picks no longer in it
@@ -123,7 +132,8 @@ def update(sport: str, fixtures: list[dict], results: dict, now: datetime | None
     out.sort(key=lambda f: (f["date"], f.get("kickoff_utc") or f.get("time") or ""))
 
     # 4. live record (all-time for this sport)
-    settled = [e for e in mine.values() if e["result"] and e["result"]["status"] in ("won", "lost")]
+    settled = [e for e in mine.values() if e["result"] and e["result"].get("status") in ("won", "lost")]
+    tot_settled = [e for e in mine.values() if e["result"] and e["result"].get("total") in ("won", "lost")]
     pending = [e for e in mine.values() if not e["result"]]
 
     def stat(es):
@@ -136,6 +146,9 @@ def update(sport: str, fixtures: list[dict], results: dict, now: datetime | None
         "settled": stat(settled)["n"], "won": stat(settled)["won"], "rate": stat(settled)["rate"],
         "pending": len(pending),
         "by_tier": {t: stat([e for e in settled if e["fixture"]["pick"]["tier"] == t]) for t in ("strong", "solid", "lean")},
+        "total": {"settled": len(tot_settled), "won": sum(1 for e in tot_settled if e["result"]["total"] == "won"),
+                  "rate": round(sum(1 for e in tot_settled if e["result"]["total"] == "won") / len(tot_settled), 3) if tot_settled else None,
+                  "avg_predicted": round(sum(e["fixture"]["total_pick"]["p"] for e in tot_settled) / len(tot_settled), 3) if tot_settled else None},
         "avg_predicted": round(sum(e["fixture"]["pick"]["p"] for e in settled) / len(settled), 3) if settled else None,
     }
     return out, live
