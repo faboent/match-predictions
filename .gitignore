@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/
+.DS_Store
+site/
+# regenerated on every run (cached in CI)
+data/raw/
+data/nba/
+data/wf.pkl
+data/stage2.pkl
+data/predictions.json
+data/basketball.json
+data/backtest_report.json
+data/nba_backtest.json
+# the live record IS committed: it is the proof of our won/lost history
+!data/prediction_log.json

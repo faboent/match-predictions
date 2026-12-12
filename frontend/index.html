@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match Predictions</title>
+<style>
+  :root {
+    --bg:#0e1411; --panel:#161f1a; --panel2:#1d2822; --line:#26342c; --text:#e8f0ea; --mute:#8fa597;
+    --green:#3ddc84; --amber:#f0b429; --blue:#5aa9ff; --red:#ff6b6b; --radius:14px;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  button, select, input { font:inherit; color:inherit; }
+  header { position:sticky; top:0; z-index:5; background:rgba(14,20,17,.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 14px; }
+  .top { display:flex; align-items:center; gap:10px; padding:12px 0 8px; flex-wrap:wrap; }
+  .brand { font-weight:700; font-size:18px; letter-spacing:.2px; margin-right:auto; }
+  .brand span { color:var(--green); }
+  .seg { display:flex; background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:3px; }
+  .seg button { background:none; border:0; padding:6px 14px; border-radius:999px; cursor:pointer; color:var(--mute); }
+  .seg button.on { background:var(--green); color:#06210f; font-weight:600; }
+  .btn { background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:7px 14px; cursor:pointer; }
+  .btn:hover { border-color:var(--green); }
+  .btn[disabled] { opacity:.5; cursor:wait; }
+  .dates { display:flex; gap:8px; overflow-x:auto; padding:4px 0 10px; scrollbar-width:none; }
+  .dates button { flex:0 0 auto; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:6px 12px; cursor:pointer; text-align:center; min-width:74px; }
+  .dates button small { display:block; color:var(--mute); font-size:11px; }
+  .dates button.on { border-color:var(--green); background:var(--panel2); }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; padding:2px 0 12px; }
+  .filters select, .filters input { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:7px 10px; min-width:0; }
+  .filters input { flex:1 1 150px; }
+  main { padding:14px 0 60px; }
+  .summary { color:var(--mute); margin:0 0 10px; }
+  .league { margin:18px 0 8px; font-size:13px; letter-spacing:.6px; text-transform:uppercase; color:var(--mute); display:flex; gap:8px; align-items:center; }
+  .league::after { content:""; flex:1; height:1px; background:var(--line); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:12px 14px; margin-bottom:10px; }
+  .row1 { display:flex; gap:10px; align-items:baseline; }
+  .time { color:var(--mute); font-variant-numeric:tabular-nums; min-width:44px; }
+  .teams { font-weight:600; flex:1; }
+  .teams .v { color:var(--mute); font-weight:400; margin:0 6px; }
+  .bar { display:flex; height:8px; border-radius:99px; overflow:hidden; margin:10px 0 4px; background:var(--panel2); }
+  .bar i { display:block; height:100%; }
+  .bar .h { background:var(--green); } .bar .d { background:#6f8277; } .bar .a { background:var(--blue); }
+  .bar-l { display:flex; justify-content:space-between; font-size:12px; color:var(--mute); font-variant-numeric:tabular-nums; }
+  .pick { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:10px; padding:10px 12px; background:var(--panel2); border-radius:10px; }
+  .pick b { font-size:16px; }
+  .pick .pp { margin-left:auto; text-align:right; font-variant-numeric:tabular-nums; }
+  .pick .pp small { display:block; color:var(--mute); font-size:12px; }
+  .badge { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.5px; padding:3px 8px; border-radius:99px; }
+  .strong { background:rgba(61,220,132,.16); color:var(--green); }
+  .solid { background:rgba(90,169,255,.16); color:var(--blue); }
+  .lean { background:rgba(240,180,41,.16); color:var(--amber); }
+  .nopick { margin-top:10px; color:var(--mute); font-size:14px; }
+  .more { background:none; border:0; color:var(--mute); cursor:pointer; padding:8px 0 0; font-size:13px; }
+  .more:hover { color:var(--text); }
+  .detail { display:none; margin-top:10px; border-top:1px solid var(--line); padding-top:12px; }
+  .card.open .detail { display:block; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px 22px; }
+  .grp h4 { margin:0 0 6px; font-size:12px; text-transform:uppercase; letter-spacing:.5px; color:var(--mute); }
+  .m { display:flex; align-items:center; gap:8px; font-size:13px; margin:3px 0; }
+  .m span:first-child { flex:0 0 170px; }
+  .m .t { flex:1; height:6px; background:var(--panel2); border-radius:99px; overflow:hidden; }
+  .m .t i { display:block; height:100%; background:var(--green); opacity:.75; }
+  .m .n { width:40px; text-align:right; font-variant-numeric:tabular-nums; }
+  .m.pk span:first-child { color:var(--green); font-weight:600; }
+  .chips { display:inline-flex; gap:3px; vertical-align:middle; }
+  .chips u { text-decoration:none; font-size:11px; font-weight:700; width:20px; height:20px; border-radius:5px; display:grid; place-items:center; color:#06210f; }
+  .chips .W { background:var(--green); } .chips .D { background:#9aa9a0; } .chips .L { background:var(--red); }
+  .kv { font-size:13px; margin:5px 0; color:var(--mute); } .kv b { color:var(--text); font-weight:600; }
+  .h2h { font-size:13px; margin:2px 0; color:var(--mute); font-variant-numeric:tabular-nums; }
+  .h2h b { color:var(--text); }
+  .card.won { border-left:3px solid var(--green); } .card.lost { border-left:3px solid var(--red); }
+  .ft { margin-top:8px; font-size:13px; color:var(--mute); }
+  .ft.pend { color:var(--amber); }
+  .res { font-weight:800; font-size:12px; padding:3px 9px; border-radius:99px; margin-right:6px; letter-spacing:.3px; }
+  .res.won { background:rgba(61,220,132,.18); color:var(--green); } .res.lost { background:rgba(255,107,107,.18); color:var(--red); }
+  .live { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:12px; font-size:14px; }
+  .live b { color:var(--green); }
+  .warn { color:var(--amber); font-size:13px; margin-top:8px; }
+  .empty { text-align:center; color:var(--mute); padding:50px 10px; }
+  dialog { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:var(--radius); max-width:640px; width:calc(100% - 28px); padding:20px; }
+  dialog::backdrop { background:rgba(0,0,0,.65); }
+  dialog h2 { margin:0 0 4px; } dialog h3 { margin:18px 0 6px; font-size:14px; color:var(--mute); text-transform:uppercase; letter-spacing:.5px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; font-variant-numeric:tabular-nums; }
+  th, td { text-align:left; padding:6px 4px; border-bottom:1px solid var(--line); } th { color:var(--mute); font-weight:500; }
+  .note { color:var(--mute); font-size:13px; margin:8px 0; }
+  .callout { background:var(--panel2); border-left:3px solid var(--amber); padding:10px 12px; border-radius:8px; font-size:13px; margin-top:14px; }
+  footer { color:var(--mute); font-size:12px; text-align:center; padding:20px 14px 40px; max-width:700px; margin:0 auto; }
+  @media (max-width:520px) { .m span:first-child { flex-basis:130px; } .pick .pp { margin-left:0; width:100%; text-align:left; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">Match<span>Predictions</span></div>
+      <div class="seg" id="sport">
+        <button data-s="football" class="on">⚽ Football</button>
+        <button data-s="basketball">🏀 Basketball</button>
+      </div>
+      <button class="btn" id="track">Track record</button>
+      <button class="btn" id="refresh" title="Download the latest data and recompute">Refresh</button>
+    </div>
+    <div class="dates" id="dates"></div>
+    <div class="filters">
+      <select id="league"><option value="">All leagues</option></select>
+      <select id="conf">
+        <option value="0">All picks</option>
+        <option value="0.7">Solid + Strong (70%+)</option>
+        <option value="0.8">Strong only (80%+)</option>
+      </select>
+      <select id="res">
+        <option value="">All results</option>
+        <option value="won">✓ Won</option>
+        <option value="lost">✗ Lost</option>
+        <option value="pending">Awaiting result</option>
+      </select>
+      <select id="sort">
+        <option value="time">Sort: kick-off</option>
+        <option value="conf">Sort: confidence</option>
+      </select>
+      <input id="q" type="search" placeholder="Search team…">
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="live" id="live"></div>
+  <p class="summary" id="summary"></p>
+  <div id="list"></div>
+</main>
+
+<dialog id="dlg"><div id="dlgBody"></div><p style="text-align:right;margin:16px 0 0"><button class="btn" id="close">Close</button></p></dialog>
+
+<footer>
+  Predictions are probabilities, not guarantees. Even the strongest picks lose about 1 in 5. Never stake money you cannot afford to lose.
+  "Fair odds" is the lowest bookmaker price at which a pick is worth taking.
+</footer>
+
+<script>
+window.STATIC_SITE = false; // build_site.py flips this to true for GitHub Pages
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = p => Math.round(p * 100) + "%";
+const S = { sport:"football", data:null, date:null, open:new Set() };
+const kick = f => f.kickoff_utc ? new Date(f.kickoff_utc).toLocaleTimeString([], { hour:"2-digit", minute:"2-digit", hour12:false }) : (f.time || "—");
+
+async function load(sport) {
+  S.sport = sport; S.data = null;
+  document.querySelectorAll("#sport button").forEach(b => b.classList.toggle("on", b.dataset.s === sport));
+  $("#list").innerHTML = '<div class="empty">Loading…</div>';
+  try {
+    const r = await fetch(window.STATIC_SITE ? `data/${sport}.json` : "/api/" + sport);
+    if (!r.ok) throw new Error(r.status);
+    S.data = await r.json();
+  } catch (e) {
+    $("#dates").innerHTML = ""; $("#summary").textContent = "";
+    $("#list").innerHTML = `<div class="empty">No ${sport} predictions yet.<br>Press <b>Refresh</b> to download data and build them.</div>`;
+    return;
+  }
+  const L = $("#league"); L.innerHTML = '<option value="">All leagues</option>';
+  [...new Set(S.data.fixtures.map(f => f.league))].sort().forEach(l => L.insertAdjacentHTML("beforeend", `<option>${esc(l)}</option>`));
+  const today = new Date().toLocaleDateString("en-CA");
+  const dates = [...new Set(S.data.fixtures.map(f => f.date))].sort();
+  S.date = dates.includes(today) ? today : (dates.find(d => d >= today) || dates[dates.length - 1]);
+  render();
+}
+
+function renderLive() {
+  const lr = S.data.live_record, el = $("#live");
+  if (!lr) { el.style.display = "none"; return; }
+  el.style.display = "";
+  el.innerHTML = lr.settled
+    ? `📈 <b>Live record</b> (picks locked in before kick-off, since ${esc(lr.since)}): <b>${lr.won} of ${lr.settled} won (${pct(lr.rate)})</b> · average confidence ${pct(lr.avg_predicted)} · ${lr.pending} awaiting results`
+    : `📈 <b>Live record</b> starts ${esc(lr.since)}: ${lr.pending} picks locked in so far. Each one is marked <b>✓ won</b> or <b>✗ lost</b> automatically once the match ends.`;
+}
+
+function liveSection() {
+  const lr = S.data && S.data.live_record;
+  if (!lr) return "";
+  const t = ["strong", "solid", "lean"].map(k => lr.by_tier[k].n ? `<tr><td><span class="badge ${k}">${k}</span></td><td>${lr.by_tier[k].won} / ${lr.by_tier[k].n}</td><td><b>${pct(lr.by_tier[k].rate)}</b></td></tr>` : "").join("");
+  return `<h3>Live record — real picks, locked before kick-off</h3>` + (lr.settled
+    ? `<p style="margin:0 0 6px"><b>${lr.won} of ${lr.settled}</b> won (${pct(lr.rate)}) since ${esc(lr.since)}; we expected about ${pct(lr.avg_predicted)}. ${lr.pending} still awaiting results.</p>
+       <table><tr><th>Tier</th><th>Won</th><th>Rate</th></tr>${t}</table>
+       <p class="note">Small samples swing a lot: judge us over hundreds of picks, not a weekend.</p>`
+    : `<p class="note">Started ${esc(lr.since)}. ${lr.pending} picks are locked in and waiting for results. Picks are logged before kick-off and can't be changed afterwards.</p>`);
+}
+
+function renderDates() {
+  const counts = {}, won = {}, done = {};
+  S.data.fixtures.forEach(f => {
+    counts[f.date] = (counts[f.date] || 0) + 1;
+    if (f.result && f.result.status !== "void") { done[f.date] = (done[f.date] || 0) + 1; if (f.result.status === "won") won[f.date] = (won[f.date] || 0) + 1; }
+  });
+  const today = new Date().toLocaleDateString("en-CA");
+  $("#dates").innerHTML = Object.keys(counts).sort().map(d => {
+    const dt = new Date(d + "T12:00:00");
+    const name = d === today ? "Today" : dt.toLocaleDateString(undefined, { weekday:"short" });
+    return `<button data-d="${d}" class="${d === S.date ? "on" : ""}">${name}<small>${dt.toLocaleDateString(undefined, { day:"numeric", month:"short" })} · ${counts[d]}</small>${done[d] ? `<small style="color:var(--green)">✓ ${won[d] || 0}/${done[d]} won</small>` : ""}</button>`;
+  }).join("");
+}
+
+function matchHTML(f) {
+  const main = S.data.main, labels = Object.assign({}, S.data.labels, f.labels || {});
+  const bar = main.map(k => `<i class="${k === "H" ? "h" : k === "D" ? "d" : "a"}" style="width:${f.probs[k] * 100}%"></i>`).join("");
+  const barL = main.map(k => `<span>${k === "H" ? "Home" : k === "D" ? "Draw" : "Away"} ${pct(f.probs[k])}</span>`).join("");
+  const pk = f.pick;
+  const pickHTML = pk
+    ? `<div class="pick"><span class="badge ${pk.tier}">${pk.tier}</span><b>${esc(pk.label)}${pk.line ? " " + esc(pk.line) : ""}</b>
+         <span class="pp">${pct(pk.p)} chance<small>fair odds ${pk.fair_odds.toFixed(2)}</small></span></div>`
+    : `<div class="nopick">No strong pick — nothing clears our confidence bar for this match.</div>`;
+  const groups = (f.groups || S.data.groups).map(g => `<div class="grp"><h4>${esc(g.title)}</h4>` +
+    g.markets.map(m => `<div class="m ${pk && pk.market === m ? "pk" : ""}"><span>${esc(labels[m])}</span>
+      <span class="t"><i style="width:${f.probs[m] * 100}%"></i></span><span class="n">${pct(f.probs[m])}</span></div>`).join("") + `</div>`).join("");
+  const chips = s => `<span class="chips">${[...(s || "")].map(c => `<u class="${c}">${c}</u>`).join("")}</span>`;
+  const h2h = f.h2h.length ? f.h2h.map(x => `<div class="h2h">${esc(x.date)} · <b>${esc(x.home)} ${esc(x.score)} ${esc(x.away)}</b></div>`).join("") : `<div class="h2h">No meetings in the last 5 seasons of data.</div>`;
+  const odds = f.odds && Object.values(f.odds).some(v => v) ? Object.entries(f.odds).filter(([, v]) => v).map(([k, v]) => `${esc(labels[k] || k)} <b>${v}</b>`).join(" · ") : null;
+  const alts = f.alternatives.length ? `<div class="kv">Other angles: ${f.alternatives.map(a => `<b>${esc(a.label)}</b> ${pct(a.p)}${a.status ? (a.status === "won" ? " ✓" : " ✗") : ""}`).join(" · ")}</div>` : "";
+  const rs = f.result;
+  const resHTML = rs
+    ? (rs.status === "void" ? `<div class="ft">No result (postponed or abandoned) — not counted in our record.</div>`
+       : `<div class="ft"><span class="res ${rs.status}">${rs.status === "won" ? "✓ WON" : "✗ LOST"}</span>Full time: <b>${esc(f.home)} ${esc(rs.score)} ${esc(f.away)}</b></div>`)
+    : (f.tracked ? `<div class="ft pend">📌 Locked in before kick-off · result will be marked automatically</div>` : "");
+  return `<div class="card ${S.open.has(f.id) ? "open" : ""} ${rs && rs.status !== "void" ? rs.status : ""}" data-id="${esc(f.id)}">
+    <div class="row1"><span class="time">${esc(kick(f))}</span><span class="teams">${esc(f.home)}<span class="v">v</span>${esc(f.away)}</span></div>
+    <div class="bar">${bar}</div><div class="bar-l">${barL}</div>
+    ${pickHTML}${resHTML}${alts}
+    <button class="more">${S.open.has(f.id) ? "Hide details ▲" : "Details, form & head-to-head ▼"}</button>
+    <div class="detail">
+      <div class="grid">${groups}</div>
+      <div style="height:10px"></div>
+      <div class="kv">${esc(S.data.exp_label)}: <b>${f.exp[0]}</b> – <b>${f.exp[1]}</b>${f.likely_score ? ` · most likely score <b>${esc(f.likely_score)}</b>` : ""}${f.exp_margin != null ? ` · projected margin <b>${f.exp_margin > 0 ? esc(f.home) + " by " + f.exp_margin : esc(f.away) + " by " + (-f.exp_margin).toFixed(1)}</b>` : ""}</div>
+      <div class="kv">Form (last 5): ${esc(f.home)} ${chips(f.form_home)} &nbsp; ${esc(f.away)} ${chips(f.form_away)}</div>
+      <div class="kv" style="margin-top:10px"><b>Head-to-head</b> (most recent first)</div>${h2h}
+      ${odds ? `<div class="kv" style="margin-top:10px">Bookmaker odds: ${odds}</div>` : ""}
+      ${f.data_quality === "limited" ? `<div class="warn">⚠ Limited data on one of these teams (new or rarely seen) — treat this prediction with extra caution.</div>` : ""}
+    </div></div>`;
+}
+
+function render() {
+  if (!S.data) return;
+  renderDates();
+  const lg = $("#league").value, minP = +$("#conf").value, q = $("#q").value.trim().toLowerCase(), sort = $("#sort").value;
+  let fx = S.data.fixtures.filter(f => f.date === S.date);
+  const total = fx.length;
+  if (lg) fx = fx.filter(f => f.league === lg);
+  if (q) fx = fx.filter(f => (f.home + " " + f.away).toLowerCase().includes(q));
+  if (minP) fx = fx.filter(f => f.pick && f.pick.p >= minP);
+  const rf = $("#res").value;
+  if (rf === "pending") fx = fx.filter(f => f.tracked && !f.result);
+  else if (rf) fx = fx.filter(f => f.result && f.result.status === rf);
+  renderLive();
+  const withPick = fx.filter(f => f.pick).length, strong = fx.filter(f => f.pick && f.pick.p >= .8).length;
+  $("#summary").textContent = `${fx.length} of ${total} matches · ${withPick} with a pick · ${strong} strong · data through ${S.data.data_through} · updated ${new Date(S.data.generated_at).toLocaleString([], { day:"numeric", month:"short", hour:"2-digit", minute:"2-digit" })}` + (S.sport === "basketball" ? " · NBA dates are US game days, times in your local time" : "");
+  if (!fx.length) { $("#list").innerHTML = '<div class="empty">No matches for these filters.</div>'; return; }
+  let html = "";
+  if (sort === "conf") {
+    fx.sort((a, b) => (b.pick?.p || 0) - (a.pick?.p || 0));
+    html = fx.map(f => `<div class="league">${esc(f.league)}</div>` + matchHTML(f)).join("");
+  } else {
+    const byL = {};
+    fx.forEach(f => (byL[f.league] ||= []).push(f));
+    Object.keys(byL).sort().forEach(l => {
+      html += `<div class="league">${esc(l)}</div>` + byL[l].sort((a, b) => (a.kickoff_utc || a.time || "").localeCompare(b.kickoff_utc || b.time || "")).map(matchHTML).join("");
+    });
+  }
+  $("#list").innerHTML = html;
+}
+
+function trackRecordBB(b) {
+  const tiers = (b.calibration_top_pick || []).map(t => `<tr><td><span class="badge ${t.bucket}">${esc(t.bucket)}</span></td><td>${t.n.toLocaleString()}</td><td>${pct(t.predicted)}</td><td><b>${pct(t.actual)}</b></td></tr>`).join("");
+  const conf = (b.winner_by_confidence || []).map(t => `<tr><td>${esc(t.bucket.replace(/[\[\)]/g, "").replace(", ", "–").replace("1.01", "1.0"))}</td><td>${t.n.toLocaleString()}</td><td>${pct(t.predicted)}</td><td><b>${pct(t.actual)}</b></td></tr>`).join("");
+  $("#dlgBody").innerHTML = `
+    <h2>Track record · NBA</h2>${liveSection()}
+    <p class="note">Out-of-sample test: ratings and models only used games <i>before</i> ${esc(b.test_from)}; scored on
+    <b>${b.n_test.toLocaleString()}</b> later games. Data: 4+ seasons of NBA results (free ESPN feed).</p>
+    <h3>Picking the winner</h3>
+    <table><tr><th>Method</th><th>Accuracy</th><th>Log-loss ↓</th></tr>
+      <tr><td>Always pick the home team</td><td>${pct(b.home_always.acc)}</td><td>${b.home_always.logloss}</td></tr>
+      <tr><td>Team ratings only</td><td>${pct(b.ratings_only.acc)}</td><td>${b.ratings_only.logloss}</td></tr>
+      <tr><td>Final (ratings + rest + form + head-to-head)</td><td><b>${pct(b.final.acc)}</b></td><td>${b.final.logloss}</td></tr></table>
+    <p class="note">Typical error: ${b.mae_margin} points on the margin and ${b.mae_total} on the total. NBA outcomes are noisy; nobody gets these tight.</p>
+    <h3>Our picks (team to win, 60%+ confidence)</h3>
+    <p style="margin:0 0 6px">${pct(b.picks.coverage)} of games got a pick; overall they hit <b>${pct(b.picks.hit_rate)}</b> (${b.picks.n.toLocaleString()} picks).</p>
+    <table><tr><th>Tier</th><th>Picks</th><th>We said</th><th>Actually hit</th></tr>${tiers}</table>
+    <p class="note">Percentages track reality closely, though the top tier ran a little optimistic in testing (we said more than it delivered) — treat 85% as roughly 80%.</p>
+    <h3>All games, by confidence in the favourite</h3>
+    <table><tr><th>Our probability</th><th>Games</th><th>We said</th><th>Actually won</th></tr>${conf}</table>
+    <div class="callout"><b>About the spread and total lines.</b> For same-day games we show how the model compares with the DraftKings
+    handicap and over/under, but free historical betting lines don't exist, so those numbers are <b>not backtested</b> and are never used for picks.
+    In football, disagreeing with the bookmaker lost money in testing — assume the same here.</div>`;
+  $("#dlg").showModal();
+}
+
+function trackRecord() {
+  const b = S.data && S.data.backtest;
+  if (b && S.sport === "basketball") return trackRecordBB(b);
+  if (!b) { $("#dlgBody").innerHTML = "<h2>Track record</h2><p>No backtest available yet.</p>"; $("#dlg").showModal(); return; }
+  const tiers = (b.calibration_top_pick || []).map(t => `<tr><td><span class="badge ${t.bucket}">${esc(t.bucket)}</span></td><td>${t.n.toLocaleString()}</td><td>${pct(t.predicted)}</td><td><b>${pct(t.actual)}</b></td></tr>`).join("");
+  const r = (k) => b[k] ? pct(b[k].acc) : "—";
+  const ll = (k) => b[k] ? b[k].logloss.toFixed(4) : "—";
+  const conf = (b["1x2_by_confidence"] || []).map(t => `<tr><td>${esc(t.bucket.replace(/[()\]]/g, "").replace(", ", "–"))}</td><td>${t.n.toLocaleString()}</td><td>${pct(t.predicted)}</td><td><b>${pct(t.actual)}</b></td></tr>`).join("");
+  $("#dlgBody").innerHTML = `
+    <h2>Track record</h2>${liveSection()}
+    <p class="note">Honest, out-of-sample test: the model was trained only on matches <i>before</i> ${esc(b.test_from)}, then scored on
+    <b>${(b.n_test || 0).toLocaleString()}</b> later matches it had never seen. Football only.</p>
+    <h3>Our picks</h3>
+    <p style="margin:0 0 6px">${pct(b.picks.coverage)} of matches got a pick. Overall they hit <b>${pct(b.picks.hit_rate)}</b> of the time (${b.picks.n.toLocaleString()} picks).</p>
+    <table><tr><th>Tier</th><th>Picks</th><th>We said</th><th>Actually hit</th></tr>${tiers}</table>
+    <p class="note">A pick that says “80%” should win about 8 times in 10 — and in testing it did. That is what makes the percentages trustworthy.</p>
+    <h3>Picking the winner (1X2)</h3>
+    <table><tr><th>Source</th><th>Accuracy</th><th>Log-loss ↓</th></tr>
+      <tr><td>Bookmaker odds</td><td>${r("1X2 bookmaker (odds, margin removed)")}</td><td>${ll("1X2 bookmaker (odds, margin removed)")}</td></tr>
+      <tr><td>Goals model only</td><td>${r("1X2 goals model only")}</td><td>${ll("1X2 goals model only")}</td></tr>
+      <tr><td>+ form + head-to-head</td><td>${r("1X2 + form + h2h (no odds)")}</td><td>${ll("1X2 + form + h2h (no odds)")}</td></tr>
+      <tr><td>Our final (all signals + odds)</td><td><b>${r("1X2 + form + h2h + odds")}</b></td><td>${ll("1X2 + form + h2h + odds")}</td></tr></table>
+    <p class="note">Home / draw / away is genuinely hard: even bookmakers only get about half right across all these leagues.</p>
+    <h3>Confidence when picking a winner</h3>
+    <table><tr><th>Our probability</th><th>Matches</th><th>We said</th><th>Actually won</th></tr>${conf}</table>
+    <div class="callout"><b>What we found about betting value.</b> We tested betting wherever our model disagreed with the bookmaker. Every version lost
+    11–16% of stakes over the test period, so this site does <b>not</b> sell “value bets”. High-probability picks mostly pay low odds (about 1.2–1.5);
+    compare the “fair odds” shown with what you are offered, and skip any pick priced below it.</div>`;
+  $("#dlg").showModal();
+}
+
+document.addEventListener("click", e => {
+  const d = e.target.closest("[data-d]"); if (d) { S.date = d.dataset.d; render(); return; }
+  const m = e.target.closest(".more");
+  if (m) { const id = m.closest(".card").dataset.id; S.open.has(id) ? S.open.delete(id) : S.open.add(id); m.closest(".card").classList.toggle("open"); m.textContent = S.open.has(id) ? "Hide details ▲" : "Details, form & head-to-head ▼"; }
+});
+$("#sport").addEventListener("click", e => { const b = e.target.closest("button"); if (b) load(b.dataset.s); });
+["league", "conf", "sort", "res"].forEach(i => $("#" + i).addEventListener("change", render));
+$("#q").addEventListener("input", render);
+$("#track").onclick = trackRecord;
+$("#close").onclick = () => $("#dlg").close();
+$("#refresh").onclick = async () => {
+  const b = $("#refresh"); b.disabled = true; b.textContent = "Updating…";
+  try { const r = await fetch("/api/refresh/" + S.sport, { method:"POST" }); if (!r.ok) throw new Error((await r.json()).detail || r.status); await load(S.sport); }
+  catch (e) { alert("Refresh failed: " + e.message); }
+  b.disabled = false; b.textContent = "Refresh";
+};
+if (window.STATIC_SITE) $("#refresh").style.display = "none";  // the site refreshes itself every 3 hours
+load("football");
+</script>
+</body>
+</html>
