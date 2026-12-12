@@ -53,7 +53,7 @@ jobs:
           git add data/prediction_log.json
           if ! git diff --cached --quiet; then
             git commit -m "Update live record"
-            git pull --rebase origin main
+            git pull --rebase -X theirs origin main   # on a conflict, this run's freshly computed record wins
             git push origin HEAD:main
           fi
 
