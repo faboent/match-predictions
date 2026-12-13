@@ -108,6 +108,15 @@ def run(refresh_data=True) -> dict:
 
     import tracker
     results = {(f"{r.Date:%Y-%m-%d}", r.HomeTeam, r.AwayTeam): (r.FTHG, r.FTAG) for r in raw.itertuples()}
+    # football-data.co.uk lags by days; fetch quick full-time scores (grading only, never used for training)
+    try:
+        import live_results
+        quick = live_results.fetch(tracker.open_matches("football"))
+        print(f"quick results for {len(quick)} open picks")
+        for k, v in quick.items():
+            results.setdefault(k, v)
+    except Exception as exc:  # grading must never break the prediction run
+        print("quick results unavailable:", exc)
     out, live = tracker.update("football", out, results)
     result = dict(
         live_record=live,

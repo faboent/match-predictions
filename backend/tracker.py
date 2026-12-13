@@ -70,6 +70,13 @@ def _grade(sport: str, f: dict, hg: int, ag: int) -> dict:
     return res
 
 
+def open_matches(sport: str, now: datetime | None = None) -> list[dict]:
+    """Logged picks with no result yet whose match day has begun (candidates for a faster results source)."""
+    today = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%d")
+    return [e["fixture"] for e in _load().values()
+            if e["sport"] == sport and not e.get("result") and e["fixture"]["date"] <= today]
+
+
 def update(sport: str, fixtures: list[dict], results: dict, now: datetime | None = None):
     """results: {(date 'YYYY-MM-DD', home, away): (home_score, away_score)}.
 
