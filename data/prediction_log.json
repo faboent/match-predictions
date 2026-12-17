@@ -11872,7 +11872,7 @@
  "football|2026-12-17|Crewe|Salford": {
   "sport": "football",
   "date": "2026-12-17",
-  "logged_at": "2026-12-17T09:40:49+00:00",
+  "logged_at": "2026-12-17T17:54:27+00:00",
   "fixture": {
    "id": "20261217-E3-8",
    "date": "2026-12-17",
@@ -12088,7 +12088,7 @@
  "basketball|2026-12-17|Philadelphia 76ers|Dallas Mavericks": {
   "sport": "basketball",
   "date": "2026-12-17",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910131",
    "date": "2026-12-17",
@@ -12108,16 +12108,16 @@
     "A": 0.5498,
     "OV": 0.5013,
     "UN": 0.4987,
-    "SPH": 0.2793,
-    "SPA": 0.7207
+    "SPH": 0.2564,
+    "SPA": 0.7436
    },
    "labels": {
     "H": "Philadelphia 76ers to win",
     "A": "Dallas Mavericks to win",
     "OV": "Over 225.5",
     "UN": "Under 225.5",
-    "SPH": "Philadelphia 76ers -7.5",
-    "SPA": "Dallas Mavericks +7.5"
+    "SPH": "Philadelphia 76ers -8.5",
+    "SPA": "Dallas Mavericks +8.5"
    },
    "groups": [
     {
@@ -12143,8 +12143,8 @@
     }
    ],
    "odds": {
-    "H": 1.33,
-    "A": 3.43
+    "H": 1.31,
+    "A": 3.61
    },
    "used_odds": false,
    "pick": null,
@@ -12206,7 +12206,7 @@
  "basketball|2026-12-18|Washington Wizards|New York Knicks": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910135",
    "date": "2026-12-18",
@@ -12292,7 +12292,7 @@
  "basketball|2026-12-18|Boston Celtics|Utah Jazz": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910136",
    "date": "2026-12-18",
@@ -12378,7 +12378,7 @@
  "basketball|2026-12-18|Detroit Pistons|Cleveland Cavaliers": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910138",
    "date": "2026-12-18",
@@ -12464,7 +12464,7 @@
  "basketball|2026-12-18|Miami Heat|LA Clippers": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910134",
    "date": "2026-12-18",
@@ -12550,7 +12550,7 @@
  "basketball|2026-12-18|Milwaukee Bucks|Phoenix Suns": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910141",
    "date": "2026-12-18",
@@ -12636,7 +12636,7 @@
  "basketball|2026-12-18|Minnesota Timberwolves|Los Angeles Lakers": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910142",
    "date": "2026-12-18",
@@ -12722,7 +12722,7 @@
  "basketball|2026-12-18|New Orleans Pelicans|Sacramento Kings": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910143",
    "date": "2026-12-18",
@@ -12808,7 +12808,7 @@
  "basketball|2026-12-18|San Antonio Spurs|Chicago Bulls": {
   "sport": "basketball",
   "date": "2026-12-18",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910144",
    "date": "2026-12-18",
@@ -13263,7 +13263,7 @@
  "basketball|2026-12-19|Dallas Mavericks|Chicago Bulls": {
   "sport": "basketball",
   "date": "2026-12-19",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910147",
    "date": "2026-12-19",
@@ -13349,7 +13349,7 @@
  "basketball|2026-12-17|Denver Nuggets|Atlanta Hawks": {
   "sport": "basketball",
   "date": "2026-12-17",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910132",
    "date": "2026-12-17",
@@ -13404,8 +13404,8 @@
     }
    ],
    "odds": {
-    "H": 1.52,
-    "A": 2.59
+    "H": 1.56,
+    "A": 2.49
    },
    "used_odds": false,
    "pick": null,
@@ -13467,7 +13467,7 @@
  "basketball|2026-12-20|Brooklyn Nets|Washington Wizards": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910149",
    "date": "2026-12-20",
@@ -13553,7 +13553,7 @@
  "basketball|2026-12-20|Toronto Raptors|Houston Rockets": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910150",
    "date": "2026-12-20",
@@ -13639,7 +13639,7 @@
  "basketball|2026-12-20|Memphis Grizzlies|Phoenix Suns": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910151",
    "date": "2026-12-20",
@@ -13725,7 +13725,7 @@
  "basketball|2026-12-20|Miami Heat|Sacramento Kings": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910153",
    "date": "2026-12-20",
@@ -13811,7 +13811,7 @@
  "basketball|2026-12-20|New Orleans Pelicans|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910155",
    "date": "2026-12-20",
@@ -13897,7 +13897,7 @@
  "basketball|2026-12-20|Boston Celtics|Detroit Pistons": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910156",
    "date": "2026-12-20",
@@ -13983,7 +13983,7 @@
  "basketball|2026-12-20|Milwaukee Bucks|Golden State Warriors": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910157",
    "date": "2026-12-20",
@@ -14069,7 +14069,7 @@
  "basketball|2026-12-17|Indiana Pacers|Portland Trail Blazers": {
   "sport": "basketball",
   "date": "2026-12-17",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910130",
    "date": "2026-12-17",
@@ -14089,16 +14089,16 @@
     "A": 0.5233,
     "OV": 0.5013,
     "UN": 0.4987,
-    "SPH": 0.5363,
-    "SPA": 0.4637
+    "SPH": 0.5638,
+    "SPA": 0.4362
    },
    "labels": {
     "H": "Indiana Pacers to win",
     "A": "Portland Trail Blazers to win",
-    "OV": "Over 226.5",
-    "UN": "Under 226.5",
-    "SPH": "Indiana Pacers +1.5",
-    "SPA": "Portland Trail Blazers -1.5"
+    "OV": "Over 228.5",
+    "UN": "Under 228.5",
+    "SPH": "Indiana Pacers +2.5",
+    "SPA": "Portland Trail Blazers -2.5"
    },
    "groups": [
     {
@@ -14124,8 +14124,8 @@
     }
    ],
    "odds": {
-    "H": 2.09,
-    "A": 1.78
+    "H": 2.13,
+    "A": 1.75
    },
    "used_odds": false,
    "pick": null,
@@ -14167,17 +14167,17 @@
    "data_quality": "good",
    "exp_margin": -0.2,
    "total_pick": {
-    "market": "U:235.5",
-    "label": "Under 235.5 total points",
-    "p": 0.6748,
-    "fair_odds": 1.48,
-    "tier": "lean",
-    "line": 226.5,
+    "market": "U:240.5",
+    "label": "Under 240.5 total points",
+    "p": 0.7356,
+    "fair_odds": 1.36,
+    "tier": "solid",
+    "line": 228.5,
     "side": "U",
-    "alt_line": 235.5
+    "alt_line": 240.5
    },
    "total_info": {
-    "line": 226.5,
+    "line": 228.5,
     "model_total": 225.6,
     "lean": "Under"
    }
@@ -14187,7 +14187,7 @@
  "basketball|2026-12-20|LA Clippers|Indiana Pacers": {
   "sport": "basketball",
   "date": "2026-12-20",
-  "logged_at": "2026-12-17T09:40:58+00:00",
+  "logged_at": "2026-12-17T17:54:35+00:00",
   "fixture": {
    "id": "401910158",
    "date": "2026-12-20",
