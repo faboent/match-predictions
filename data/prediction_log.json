@@ -32469,7 +32469,7 @@
  "basketball|2026-12-25|Boston Celtics|Miami Heat": {
   "sport": "basketball",
   "date": "2026-12-25",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401909098",
    "date": "2026-12-25",
@@ -32593,7 +32593,7 @@
  "basketball|2026-12-25|Los Angeles Lakers|Philadelphia 76ers": {
   "sport": "basketball",
   "date": "2026-12-25",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401909099",
    "date": "2026-12-25",
@@ -32613,16 +32613,16 @@
     "A": 0.2568,
     "OV": 0.5005,
     "UN": 0.4995,
-    "SPH": 0.7584,
-    "SPA": 0.2416
+    "SPH": 0.6888,
+    "SPA": 0.3112
    },
    "labels": {
     "H": "Los Angeles Lakers to win",
     "A": "Philadelphia 76ers to win",
     "OV": "Over 219.5",
     "UN": "Under 219.5",
-    "SPH": "Los Angeles Lakers +1.5",
-    "SPA": "Philadelphia 76ers -1.5"
+    "SPH": "Los Angeles Lakers -1.5",
+    "SPA": "Philadelphia 76ers +1.5"
    },
    "groups": [
     {
@@ -32648,8 +32648,8 @@
     }
    ],
    "odds": {
-    "H": 1.96,
-    "A": 1.88
+    "H": 1.89,
+    "A": 1.95
    },
    "used_odds": false,
    "pick": {
@@ -33578,7 +33578,7 @@
  "basketball|2026-12-25|Minnesota Timberwolves|Oklahoma City Thunder": {
   "sport": "basketball",
   "date": "2026-12-25",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401909100",
    "date": "2026-12-25",
@@ -33598,16 +33598,16 @@
     "A": 0.4287,
     "OV": 0.5005,
     "UN": 0.4995,
-    "SPH": 0.4087,
-    "SPA": 0.5913
+    "SPH": 0.4359,
+    "SPA": 0.5641
    },
    "labels": {
     "H": "Minnesota Timberwolves to win",
     "A": "Oklahoma City Thunder to win",
     "OV": "Over 223.5",
     "UN": "Under 223.5",
-    "SPH": "Minnesota Timberwolves -5.5",
-    "SPA": "Oklahoma City Thunder +5.5"
+    "SPH": "Minnesota Timberwolves -4.5",
+    "SPA": "Oklahoma City Thunder +4.5"
    },
    "groups": [
     {
@@ -33633,8 +33633,8 @@
     }
    ],
    "odds": {
-    "H": 1.47,
-    "A": 2.77
+    "H": 1.54,
+    "A": 2.55
    },
    "used_odds": false,
    "pick": null,
@@ -33696,7 +33696,7 @@
  "basketball|2026-12-25|Golden State Warriors|Denver Nuggets": {
   "sport": "basketball",
   "date": "2026-12-25",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401909101",
    "date": "2026-12-25",
@@ -33722,8 +33722,8 @@
    "labels": {
     "H": "Golden State Warriors to win",
     "A": "Denver Nuggets to win",
-    "OV": "Over 233.5",
-    "UN": "Under 233.5",
+    "OV": "Over 235.5",
+    "UN": "Under 235.5",
     "SPH": "Golden State Warriors +4.5",
     "SPA": "Denver Nuggets -4.5"
    },
@@ -33751,8 +33751,8 @@
     }
    ],
    "odds": {
-    "H": 2.6,
-    "A": 1.52
+    "H": 2.55,
+    "A": 1.54
    },
    "used_odds": false,
    "pick": null,
@@ -33796,15 +33796,15 @@
    "total_pick": {
     "market": "U:245.5",
     "label": "Under 245.5 total points",
-    "p": 0.7352,
-    "fair_odds": 1.36,
-    "tier": "solid",
-    "line": 233.5,
+    "p": 0.6937,
+    "fair_odds": 1.44,
+    "tier": "lean",
+    "line": 235.5,
     "side": "U",
     "alt_line": 245.5
    },
    "total_info": {
-    "line": 233.5,
+    "line": 235.5,
     "model_total": 232.2,
     "lean": "Under"
    }
@@ -34189,7 +34189,7 @@
  "basketball|2026-12-26|Washington Wizards|Portland Trail Blazers": {
   "sport": "basketball",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910187",
    "date": "2026-12-26",
@@ -34275,7 +34275,7 @@
  "basketball|2026-12-26|Atlanta Hawks|Charlotte Hornets": {
   "sport": "basketball",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910188",
    "date": "2026-12-26",
@@ -34361,7 +34361,7 @@
  "basketball|2026-12-26|Utah Jazz|Indiana Pacers": {
   "sport": "basketball",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910189",
    "date": "2026-12-26",
@@ -34447,7 +34447,7 @@
  "basketball|2026-12-26|Brooklyn Nets|New Orleans Pelicans": {
   "sport": "basketball",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910190",
    "date": "2026-12-26",
@@ -34533,7 +34533,7 @@
  "basketball|2026-12-26|Orlando Magic|Toronto Raptors": {
   "sport": "basketball",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910191",
    "date": "2026-12-26",
@@ -34619,7 +34619,7 @@
  "basketball|2026-12-26|Dallas Mavericks|Phoenix Suns": {
   "sport": "basketball",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910193",
    "date": "2026-12-26",
@@ -34705,7 +34705,7 @@
  "basketball|2026-12-26|LA Clippers|Memphis Grizzlies": {
   "sport": "basketball",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910194",
    "date": "2026-12-26",
@@ -34791,7 +34791,7 @@
  "basketball|2026-12-27|Houston Rockets|Oklahoma City Thunder": {
   "sport": "basketball",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910195",
    "date": "2026-12-27",
@@ -34877,7 +34877,7 @@
  "basketball|2026-12-27|Cleveland Cavaliers|Washington Wizards": {
   "sport": "basketball",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910196",
    "date": "2026-12-27",
@@ -34963,7 +34963,7 @@
  "basketball|2026-12-27|New York Knicks|Brooklyn Nets": {
   "sport": "basketball",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910198",
    "date": "2026-12-27",
@@ -35049,7 +35049,7 @@
  "basketball|2026-12-27|Orlando Magic|Milwaukee Bucks": {
   "sport": "basketball",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910199",
    "date": "2026-12-27",
@@ -35135,7 +35135,7 @@
  "basketball|2026-12-27|Sacramento Kings|Utah Jazz": {
   "sport": "basketball",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910200",
    "date": "2026-12-27",
@@ -35221,7 +35221,7 @@
  "basketball|2026-12-27|San Antonio Spurs|Atlanta Hawks": {
   "sport": "basketball",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910202",
    "date": "2026-12-27",
@@ -35307,7 +35307,7 @@
  "football|2026-12-26|Club Brugge|Charleroi": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-B1-0",
    "date": "2026-12-26",
@@ -35409,7 +35409,7 @@
  "football|2026-12-26|Aston Villa|Leeds": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E0-1",
    "date": "2026-12-26",
@@ -35496,7 +35496,7 @@
  "football|2026-12-26|Sheffield United|Middlesbrough": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-3",
    "date": "2026-12-26",
@@ -35583,7 +35583,7 @@
  "football|2026-12-26|Aldershot|Woking": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-4",
    "date": "2026-12-26",
@@ -35670,7 +35670,7 @@
  "football|2026-12-26|Eastleigh|Worthing": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-5",
    "date": "2026-12-26",
@@ -35741,7 +35741,7 @@
  "football|2026-12-26|Everton|Sunderland": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E0-7",
    "date": "2026-12-26",
@@ -35818,7 +35818,7 @@
  "football|2026-12-26|Fulham|Brighton": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E0-8",
    "date": "2026-12-26",
@@ -35905,7 +35905,7 @@
  "football|2026-12-26|Ipswich|Brentford": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E0-9",
    "date": "2026-12-26",
@@ -35974,7 +35974,7 @@
  "football|2026-12-26|Blackburn|Birmingham": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-11",
    "date": "2026-12-26",
@@ -36061,7 +36061,7 @@
  "football|2026-12-26|Cardiff|Millwall": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-12",
    "date": "2026-12-26",
@@ -36148,7 +36148,7 @@
  "football|2026-12-26|Charlton|Southampton": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-13",
    "date": "2026-12-26",
@@ -36217,7 +36217,7 @@
  "football|2026-12-26|Lincoln|West Brom": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-14",
    "date": "2026-12-26",
@@ -36281,7 +36281,7 @@
  "football|2026-12-26|Portsmouth|Watford": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-15",
    "date": "2026-12-26",
@@ -36370,7 +36370,7 @@
  "football|2026-12-26|Preston|Derby": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-16",
    "date": "2026-12-26",
@@ -36457,7 +36457,7 @@
  "football|2026-12-26|QPR|Bristol City": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-17",
    "date": "2026-12-26",
@@ -36544,7 +36544,7 @@
  "football|2026-12-26|Stoke|Wrexham": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-18",
    "date": "2026-12-26",
@@ -36628,7 +36628,7 @@
  "football|2026-12-26|West Ham|Norwich": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-19",
    "date": "2026-12-26",
@@ -36712,7 +36712,7 @@
  "football|2026-12-26|Wolves|Swansea": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E1-20",
    "date": "2026-12-26",
@@ -36776,7 +36776,7 @@
  "football|2026-12-26|Bradford|Stockport": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-21",
    "date": "2026-12-26",
@@ -36863,7 +36863,7 @@
  "football|2026-12-26|Burton|Sheffield Weds": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-22",
    "date": "2026-12-26",
@@ -36944,7 +36944,7 @@
  "football|2026-12-26|Doncaster|Wigan": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-23",
    "date": "2026-12-26",
@@ -37025,7 +37025,7 @@
  "football|2026-12-26|Huddersfield|Blackpool": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-24",
    "date": "2026-12-26",
@@ -37127,7 +37127,7 @@
  "football|2026-12-26|Leicester|AFC Wimbledon": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-25",
    "date": "2026-12-26",
@@ -37198,7 +37198,7 @@
  "football|2026-12-26|Luton|Bromley": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-26",
    "date": "2026-12-26",
@@ -37269,7 +37269,7 @@
  "football|2026-12-26|Mansfield|Barnsley": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-27",
    "date": "2026-12-26",
@@ -37350,7 +37350,7 @@
  "football|2026-12-26|Milton Keynes Dons|Leyton Orient": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-28",
    "date": "2026-12-26",
@@ -37406,7 +37406,7 @@
  "football|2026-12-26|Notts County|Cambridge": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-29",
    "date": "2026-12-26",
@@ -37475,7 +37475,7 @@
  "football|2026-12-26|Oxford|Plymouth": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-30",
    "date": "2026-12-26",
@@ -37562,7 +37562,7 @@
  "football|2026-12-26|Peterboro|Wycombe": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-31",
    "date": "2026-12-26",
@@ -37657,7 +37657,7 @@
  "football|2026-12-26|Stevenage|Reading": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E2-32",
    "date": "2026-12-26",
@@ -37752,7 +37752,7 @@
  "football|2026-12-26|Barnet|Colchester": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-33",
    "date": "2026-12-26",
@@ -37829,7 +37829,7 @@
  "football|2026-12-26|Bristol Rvs|Walsall": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-34",
    "date": "2026-12-26",
@@ -37910,7 +37910,7 @@
  "football|2026-12-26|Cheltenham|Port Vale": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-35",
    "date": "2026-12-26",
@@ -37997,7 +37997,7 @@
  "football|2026-12-26|Chesterfield|Northampton": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-36",
    "date": "2026-12-26",
@@ -38061,7 +38061,7 @@
  "football|2026-12-26|Crawley Town|Gillingham": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-37",
    "date": "2026-12-26",
@@ -38148,7 +38148,7 @@
  "football|2026-12-26|Exeter|Newport County": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-38",
    "date": "2026-12-26",
@@ -38217,7 +38217,7 @@
  "football|2026-12-26|Fleetwood Town|Crewe": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-39",
    "date": "2026-12-26",
@@ -38304,7 +38304,7 @@
  "football|2026-12-26|Oldham|York": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-40",
    "date": "2026-12-26",
@@ -38391,7 +38391,7 @@
  "football|2026-12-26|Rotherham|Rochdale": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-41",
    "date": "2026-12-26",
@@ -38447,7 +38447,7 @@
  "football|2026-12-26|Shrewsbury|Swindon": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-43",
    "date": "2026-12-26",
@@ -38516,7 +38516,7 @@
  "football|2026-12-26|Tranmere|Accrington": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E3-44",
    "date": "2026-12-26",
@@ -38603,7 +38603,7 @@
  "football|2026-12-26|Barrow|Fylde": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-45",
    "date": "2026-12-26",
@@ -38667,7 +38667,7 @@
  "football|2026-12-26|Boreham Wood|Wealdstone": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-46",
    "date": "2026-12-26",
@@ -38769,7 +38769,7 @@
  "football|2026-12-26|Gateshead|Carlisle": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-47",
    "date": "2026-12-26",
@@ -38853,7 +38853,7 @@
  "football|2026-12-26|Kidderminster|Forest Green": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-50",
    "date": "2026-12-26",
@@ -38909,7 +38909,7 @@
  "football|2026-12-26|Scunthorpe|Altrincham": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-51",
    "date": "2026-12-26",
@@ -39005,7 +39005,7 @@
  "football|2026-12-26|Solihull|Tamworth": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-52",
    "date": "2026-12-26",
@@ -39101,7 +39101,7 @@
  "football|2026-12-26|Southend|Hornchurch": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-EC-53",
    "date": "2026-12-26",
@@ -39172,7 +39172,7 @@
  "football|2026-12-26|Celtic|Motherwell": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC0-55",
    "date": "2026-12-26",
@@ -39274,7 +39274,7 @@
  "football|2026-12-26|Dundee|St Mirren": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC0-56",
    "date": "2026-12-26",
@@ -39361,7 +39361,7 @@
  "football|2026-12-26|Falkirk|Dundee United": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC0-57",
    "date": "2026-12-26",
@@ -39450,7 +39450,7 @@
  "football|2026-12-26|St Johnstone|Aberdeen": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC0-58",
    "date": "2026-12-26",
@@ -39537,7 +39537,7 @@
  "football|2026-12-26|Dunfermline|Raith Rvs": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC1-59",
    "date": "2026-12-26",
@@ -39624,7 +39624,7 @@
  "football|2026-12-26|Livingston|Stenhousemuir": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC1-60",
    "date": "2026-12-26",
@@ -39708,7 +39708,7 @@
  "football|2026-12-26|Partick|Queens Park": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC1-61",
    "date": "2026-12-26",
@@ -39810,7 +39810,7 @@
  "football|2026-12-26|East Kilbride|Queen of Sth": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC2-63",
    "date": "2026-12-26",
@@ -39894,7 +39894,7 @@
  "football|2026-12-26|Hamilton|Airdrie Utd": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC2-64",
    "date": "2026-12-26",
@@ -39981,7 +39981,7 @@
  "football|2026-12-26|Dumbarton|Clyde": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC3-65",
    "date": "2026-12-26",
@@ -40083,7 +40083,7 @@
  "football|2026-12-26|Spartans|Edinburgh City": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC3-67",
    "date": "2026-12-26",
@@ -40178,7 +40178,7 @@
  "football|2026-12-26|Avellino|Juve Stabia": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-I2-68",
    "date": "2026-12-26",
@@ -40247,7 +40247,7 @@
  "football|2026-12-26|Oud-Heverlee Leuven|Westerlo": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-B1-69",
    "date": "2026-12-26",
@@ -40334,7 +40334,7 @@
  "football|2026-12-26|Hull|Liverpool": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E0-70",
    "date": "2026-12-26",
@@ -40405,7 +40405,7 @@
  "football|2026-12-26|Kilmarnock|Rangers": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-SC0-71",
    "date": "2026-12-26",
@@ -40507,7 +40507,7 @@
  "football|2026-12-26|RAAL La Louviere|Beveren": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-B1-72",
    "date": "2026-12-26",
@@ -40563,7 +40563,7 @@
  "football|2026-12-26|Standard|St. Gilloise": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-B1-73",
    "date": "2026-12-26",
@@ -40665,7 +40665,7 @@
  "football|2026-12-26|Newcastle|Man City": {
   "sport": "football",
   "date": "2026-12-26",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261226-E0-74",
    "date": "2026-12-26",
@@ -40767,7 +40767,7 @@
  "football|2026-12-27|Hearts|Hibernian": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-SC0-76",
    "date": "2026-12-27",
@@ -40869,7 +40869,7 @@
  "football|2026-12-27|Anderlecht|St Truiden": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-B1-77",
    "date": "2026-12-27",
@@ -40964,7 +40964,7 @@
  "football|2026-12-27|Coventry|Chelsea": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-E0-78",
    "date": "2026-12-27",
@@ -41035,7 +41035,7 @@
  "football|2026-12-27|Catanzaro|Empoli": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-I2-80",
    "date": "2026-12-27",
@@ -41104,7 +41104,7 @@
  "football|2026-12-27|Mantova|Padova": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-I2-82",
    "date": "2026-12-27",
@@ -41181,7 +41181,7 @@
  "football|2026-12-27|Sudtirol|Carrarese": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-I2-83",
    "date": "2026-12-27",
@@ -41270,7 +41270,7 @@
  "football|2026-12-27|Virtus Entella|Benevento": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-I2-84",
    "date": "2026-12-27",
@@ -41334,7 +41334,7 @@
  "football|2026-12-27|Genk|Lommel SK": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-B1-85",
    "date": "2026-12-27",
@@ -41405,7 +41405,7 @@
  "football|2026-12-27|Santa Clara|Estrela": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-P1-86",
    "date": "2026-12-27",
@@ -41494,7 +41494,7 @@
  "football|2026-12-27|Cesena|Pisa": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-I2-87",
    "date": "2026-12-27",
@@ -41571,7 +41571,7 @@
  "football|2026-12-27|Gent|Antwerp": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-B1-89",
    "date": "2026-12-27",
@@ -41658,7 +41658,7 @@
  "football|2026-12-27|Mechelen|Waregem": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-B1-90",
    "date": "2026-12-27",
@@ -41753,7 +41753,7 @@
  "football|2026-12-27|Sampdoria|Verona": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-I2-91",
    "date": "2026-12-27",
@@ -41842,7 +41842,7 @@
  "football|2026-12-27|Crystal Palace|Arsenal": {
   "sport": "football",
   "date": "2026-12-27",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261227-E0-92",
    "date": "2026-12-27",
@@ -41944,7 +41944,7 @@
  "football|2026-12-28|Maritimo|Sp Braga": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261228-P1-93",
    "date": "2026-12-28",
@@ -42033,7 +42033,7 @@
  "football|2026-12-28|Gil Vicente|Arouca": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261228-P1-94",
    "date": "2026-12-28",
@@ -42120,7 +42120,7 @@
  "football|2026-12-28|Porto|Nacional": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-25T10:20:54+00:00",
+  "logged_at": "2026-12-25T18:41:15+00:00",
   "fixture": {
    "id": "20261228-P1-95",
    "date": "2026-12-28",
@@ -42216,7 +42216,7 @@
  "basketball|2026-12-28|Toronto Raptors|New Orleans Pelicans": {
   "sport": "basketball",
   "date": "2026-12-28",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910207",
    "date": "2026-12-28",
@@ -42302,7 +42302,7 @@
  "basketball|2026-12-28|Boston Celtics|Cleveland Cavaliers": {
   "sport": "basketball",
   "date": "2026-12-28",
-  "logged_at": "2026-12-25T10:21:02+00:00",
+  "logged_at": "2026-12-25T18:41:26+00:00",
   "fixture": {
    "id": "401910208",
    "date": "2026-12-28",
