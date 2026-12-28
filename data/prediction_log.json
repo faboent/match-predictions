@@ -35365,7 +35365,12 @@
     "lean": "Over"
    }
   },
-  "result": null
+  "result": {
+   "score": "123-104",
+   "status": "won",
+   "alts": [],
+   "total": "won"
+  }
  },
  "basketball|2026-12-27|Orlando Magic|Milwaukee Bucks": {
   "sport": "basketball",
@@ -35489,7 +35494,12 @@
     "lean": "Over"
    }
   },
-  "result": null
+  "result": {
+   "score": "113-92",
+   "status": "won",
+   "alts": [],
+   "total": "lost"
+  }
  },
  "basketball|2026-12-27|Sacramento Kings|Utah Jazz": {
   "sport": "basketball",
@@ -35607,7 +35617,12 @@
     "lean": "Under"
    }
   },
-  "result": null
+  "result": {
+   "score": "117-122",
+   "status": null,
+   "alts": [],
+   "total": "won"
+  }
  },
  "basketball|2026-12-27|San Antonio Spurs|Atlanta Hawks": {
   "sport": "basketball",
@@ -35731,7 +35746,12 @@
     "lean": "Under"
    }
   },
-  "result": null
+  "result": {
+   "score": "132-96",
+   "status": "won",
+   "alts": [],
+   "total": "won"
+  }
  },
  "football|2026-12-26|Club Brugge|Charleroi": {
   "sport": "football",
@@ -42851,7 +42871,7 @@
  "football|2026-12-28|Maritimo|Sp Braga": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-P1-90",
    "date": "2026-12-28",
@@ -42940,7 +42960,7 @@
  "football|2026-12-28|Gil Vicente|Arouca": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-P1-91",
    "date": "2026-12-28",
@@ -43027,7 +43047,7 @@
  "football|2026-12-28|Porto|Nacional": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-P1-92",
    "date": "2026-12-28",
@@ -43123,7 +43143,7 @@
  "basketball|2026-12-28|Toronto Raptors|New Orleans Pelicans": {
   "sport": "basketball",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910207",
    "date": "2026-12-28",
@@ -43134,17 +43154,25 @@
    "home": "Toronto Raptors",
    "away": "New Orleans Pelicans",
    "exp": [
-    116.7,
-    110.8
+    116.9,
+    110.7
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.6372,
-    "A": 0.3628
+    "H": 0.6419,
+    "A": 0.3581,
+    "OV": 0.5001,
+    "UN": 0.4999,
+    "SPH": 0.5023,
+    "SPA": 0.4977
    },
    "labels": {
     "H": "Toronto Raptors to win",
-    "A": "New Orleans Pelicans to win"
+    "A": "New Orleans Pelicans to win",
+    "OV": "Over 223.5",
+    "UN": "Under 223.5",
+    "SPH": "Toronto Raptors -4.5",
+    "SPA": "New Orleans Pelicans +4.5"
    },
    "groups": [
     {
@@ -43153,15 +43181,32 @@
       "H",
       "A"
      ]
+    },
+    {
+     "title": "Total points vs the bookmaker line",
+     "markets": [
+      "OV",
+      "UN"
+     ]
+    },
+    {
+     "title": "Handicap \u2014 experimental, not backtested",
+     "markets": [
+      "SPH",
+      "SPA"
+     ]
     }
    ],
-   "odds": {},
+   "odds": {
+    "H": 1.54,
+    "A": 2.55
+   },
    "used_odds": false,
    "pick": {
     "market": "H",
     "label": "Toronto Raptors to win",
-    "p": 0.6372,
-    "fair_odds": 1.57,
+    "p": 0.6419,
+    "fair_odds": 1.56,
     "tier": "lean"
    },
    "alternatives": [],
@@ -43200,16 +43245,29 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 4.4,
-   "total_pick": null,
-   "total_info": null
+   "exp_margin": 4.6,
+   "total_pick": {
+    "market": "O:215.5",
+    "label": "Over 215.5 total points",
+    "p": 0.6684,
+    "fair_odds": 1.5,
+    "tier": "lean",
+    "line": 223.5,
+    "side": "O",
+    "alt_line": 215.5
+   },
+   "total_info": {
+    "line": 223.5,
+    "model_total": 227.6,
+    "lean": "Over"
+   }
   },
   "result": null
  },
  "basketball|2026-12-28|Boston Celtics|Cleveland Cavaliers": {
   "sport": "basketball",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910208",
    "date": "2026-12-28",
@@ -43220,17 +43278,25 @@
    "home": "Boston Celtics",
    "away": "Cleveland Cavaliers",
    "exp": [
-    118.1,
-    106.4
+    117.8,
+    106.3
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.8403,
-    "A": 0.1597
+    "H": 0.8731,
+    "A": 0.1269,
+    "OV": 0.5001,
+    "UN": 0.4999,
+    "SPH": 0.635,
+    "SPA": 0.365
    },
    "labels": {
     "H": "Boston Celtics to win",
-    "A": "Cleveland Cavaliers to win"
+    "A": "Cleveland Cavaliers to win",
+    "OV": "Over 222.5",
+    "UN": "Under 222.5",
+    "SPH": "Boston Celtics -10.5",
+    "SPA": "Cleveland Cavaliers +10.5"
    },
    "groups": [
     {
@@ -43239,20 +43305,37 @@
       "H",
       "A"
      ]
+    },
+    {
+     "title": "Total points vs the bookmaker line",
+     "markets": [
+      "OV",
+      "UN"
+     ]
+    },
+    {
+     "title": "Handicap \u2014 experimental, not backtested",
+     "markets": [
+      "SPH",
+      "SPA"
+     ]
     }
    ],
-   "odds": {},
+   "odds": {
+    "H": 1.25,
+    "A": 4.11
+   },
    "used_odds": false,
    "pick": {
     "market": "H",
     "label": "Boston Celtics to win",
-    "p": 0.8403,
-    "fair_odds": 1.19,
+    "p": 0.8731,
+    "fair_odds": 1.15,
     "tier": "strong"
    },
    "alternatives": [],
    "form_home": "WWWWW",
-   "form_away": "WLWWW",
+   "form_away": "LWWWW",
    "h2h": [
     {
      "date": "2026-03-08",
@@ -43286,102 +43369,29 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 12.4,
-   "total_pick": null,
-   "total_info": null
-  },
-  "result": null
- },
- "basketball|2026-12-29|Atlanta Hawks|Chicago Bulls": {
-  "sport": "basketball",
-  "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:11+00:00",
-  "fixture": {
-   "id": "401910211",
-   "date": "2026-12-29",
-   "time": null,
-   "kickoff_utc": "2026-12-30T00:00:00+00:00",
-   "div": "NBA",
-   "league": "NBA",
-   "home": "Atlanta Hawks",
-   "away": "Chicago Bulls",
-   "exp": [
-    119.7,
-    114.4
-   ],
-   "likely_score": null,
-   "probs": {
-    "H": 0.6265,
-    "A": 0.3735
+   "exp_margin": 15.5,
+   "total_pick": {
+    "market": "O:210.5",
+    "label": "Over 210.5 total points",
+    "p": 0.731,
+    "fair_odds": 1.37,
+    "tier": "solid",
+    "line": 222.5,
+    "side": "O",
+    "alt_line": 210.5
    },
-   "labels": {
-    "H": "Atlanta Hawks to win",
-    "A": "Chicago Bulls to win"
-   },
-   "groups": [
-    {
-     "title": "Result",
-     "markets": [
-      "H",
-      "A"
-     ]
-    }
-   ],
-   "odds": {},
-   "used_odds": false,
-   "pick": {
-    "market": "H",
-    "label": "Atlanta Hawks to win",
-    "p": 0.6265,
-    "fair_odds": 1.6,
-    "tier": "lean"
-   },
-   "alternatives": [],
-   "form_home": "WWLWL",
-   "form_away": "WLLWL",
-   "h2h": [
-    {
-     "date": "2026-11-13",
-     "home": "Chicago Bulls",
-     "away": "Atlanta Hawks",
-     "score": "125-117"
-    },
-    {
-     "date": "2025-12-23",
-     "home": "Atlanta Hawks",
-     "away": "Chicago Bulls",
-     "score": "123-126"
-    },
-    {
-     "date": "2025-12-21",
-     "home": "Atlanta Hawks",
-     "away": "Chicago Bulls",
-     "score": "150-152"
-    },
-    {
-     "date": "2025-10-27",
-     "home": "Chicago Bulls",
-     "away": "Atlanta Hawks",
-     "score": "128-123"
-    },
-    {
-     "date": "2025-01-15",
-     "home": "Chicago Bulls",
-     "away": "Atlanta Hawks",
-     "score": "94-110"
-    }
-   ],
-   "data_quality": "good",
-   "exp_margin": 3.9,
-   "total_pick": null,
-   "total_info": null
+   "total_info": {
+    "line": 222.5,
+    "model_total": 224.1,
+    "lean": "Over"
+   }
   },
   "result": null
  },
  "basketball|2026-12-29|Indiana Pacers|LA Clippers": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910213",
    "date": "2026-12-29",
@@ -43392,13 +43402,13 @@
    "home": "Indiana Pacers",
    "away": "LA Clippers",
    "exp": [
-    116.6,
-    108.1
+    116.4,
+    108.6
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.8137,
-    "A": 0.1863
+    "H": 0.7892,
+    "A": 0.2108
    },
    "labels": {
     "H": "Indiana Pacers to win",
@@ -43418,13 +43428,13 @@
    "pick": {
     "market": "H",
     "label": "Indiana Pacers to win",
-    "p": 0.8137,
-    "fair_odds": 1.23,
-    "tier": "strong"
+    "p": 0.7892,
+    "fair_odds": 1.27,
+    "tier": "solid"
    },
    "alternatives": [],
-   "form_home": "LWLWW",
-   "form_away": "LLLWL",
+   "form_home": "WLWWL",
+   "form_away": "LLWLL",
    "h2h": [
     {
      "date": "2026-12-20",
@@ -43458,7 +43468,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 11.7,
+   "exp_margin": 10.5,
    "total_pick": null,
    "total_info": null
   },
@@ -43467,7 +43477,7 @@
  "basketball|2026-12-29|Dallas Mavericks|Miami Heat": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910214",
    "date": "2026-12-29",
@@ -43478,13 +43488,13 @@
    "home": "Dallas Mavericks",
    "away": "Miami Heat",
    "exp": [
-    119.6,
-    115.8
+    120.5,
+    116.0
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.666,
-    "A": 0.334
+    "H": 0.679,
+    "A": 0.321
    },
    "labels": {
     "H": "Dallas Mavericks to win",
@@ -43504,13 +43514,13 @@
    "pick": {
     "market": "H",
     "label": "Dallas Mavericks to win",
-    "p": 0.666,
-    "fair_odds": 1.5,
+    "p": 0.679,
+    "fair_odds": 1.47,
     "tier": "lean"
    },
    "alternatives": [],
    "form_home": "LWWWW",
-   "form_away": "WWWLL",
+   "form_away": "WWLLL",
    "h2h": [
     {
      "date": "2026-10-26",
@@ -43544,7 +43554,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 5.4,
+   "exp_margin": 6.1,
    "total_pick": null,
    "total_info": null
   },
@@ -43553,7 +43563,7 @@
  "basketball|2026-12-29|Oklahoma City Thunder|Milwaukee Bucks": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910216",
    "date": "2026-12-29",
@@ -43565,12 +43575,12 @@
    "away": "Milwaukee Bucks",
    "exp": [
     120.6,
-    108.0
+    107.4
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.8417,
-    "A": 0.1583
+    "H": 0.8672,
+    "A": 0.1328
    },
    "labels": {
     "H": "Oklahoma City Thunder to win",
@@ -43590,8 +43600,8 @@
    "pick": {
     "market": "H",
     "label": "Oklahoma City Thunder to win",
-    "p": 0.8417,
-    "fair_odds": 1.19,
+    "p": 0.8672,
+    "fair_odds": 1.15,
     "tier": "strong"
    },
    "alternatives": [],
@@ -43630,7 +43640,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 12.6,
+   "exp_margin": 14.7,
    "total_pick": null,
    "total_info": null
   },
@@ -43639,7 +43649,7 @@
  "basketball|2026-12-29|Sacramento Kings|Philadelphia 76ers": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910218",
    "date": "2026-12-29",
@@ -43650,13 +43660,13 @@
    "home": "Sacramento Kings",
    "away": "Philadelphia 76ers",
    "exp": [
-    108.5,
-    116.0
+    109.2,
+    116.2
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.3166,
-    "A": 0.6834
+    "H": 0.3266,
+    "A": 0.6734
    },
    "labels": {
     "H": "Sacramento Kings to win",
@@ -43676,13 +43686,13 @@
    "pick": {
     "market": "A",
     "label": "Philadelphia 76ers to win",
-    "p": 0.6834,
-    "fair_odds": 1.46,
+    "p": 0.6734,
+    "fair_odds": 1.48,
     "tier": "lean"
    },
    "alternatives": [],
-   "form_home": "LWLLL",
-   "form_away": "LWLLW",
+   "form_home": "WLLLL",
+   "form_away": "WLLWW",
    "h2h": [
     {
      "date": "2026-03-19",
@@ -43716,93 +43726,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": -5.1,
-   "total_pick": null,
-   "total_info": null
-  },
-  "result": null
- },
- "basketball|2026-12-29|Los Angeles Lakers|Houston Rockets": {
-  "sport": "basketball",
-  "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:11+00:00",
-  "fixture": {
-   "id": "401910219",
-   "date": "2026-12-29",
-   "time": null,
-   "kickoff_utc": "2026-12-30T03:30:00+00:00",
-   "div": "NBA",
-   "league": "NBA",
-   "home": "Los Angeles Lakers",
-   "away": "Houston Rockets",
-   "exp": [
-    112.2,
-    115.9
-   ],
-   "likely_score": null,
-   "probs": {
-    "H": 0.3935,
-    "A": 0.6065
-   },
-   "labels": {
-    "H": "Los Angeles Lakers to win",
-    "A": "Houston Rockets to win"
-   },
-   "groups": [
-    {
-     "title": "Result",
-     "markets": [
-      "H",
-      "A"
-     ]
-    }
-   ],
-   "odds": {},
-   "used_odds": false,
-   "pick": {
-    "market": "A",
-    "label": "Houston Rockets to win",
-    "p": 0.6065,
-    "fair_odds": 1.65,
-    "tier": "lean"
-   },
-   "alternatives": [],
-   "form_home": "WWWLL",
-   "form_away": "WWLWL",
-   "h2h": [
-    {
-     "date": "2026-11-30",
-     "home": "Houston Rockets",
-     "away": "Los Angeles Lakers",
-     "score": "110-105"
-    },
-    {
-     "date": "2026-05-01",
-     "home": "Houston Rockets",
-     "away": "Los Angeles Lakers",
-     "score": "78-98"
-    },
-    {
-     "date": "2026-04-29",
-     "home": "Los Angeles Lakers",
-     "away": "Houston Rockets",
-     "score": "93-99"
-    },
-    {
-     "date": "2026-04-26",
-     "home": "Houston Rockets",
-     "away": "Los Angeles Lakers",
-     "score": "115-96"
-    },
-    {
-     "date": "2026-04-24",
-     "home": "Houston Rockets",
-     "away": "Los Angeles Lakers",
-     "score": "108-112"
-    }
-   ],
-   "data_quality": "good",
-   "exp_margin": -2.8,
+   "exp_margin": -4.9,
    "total_pick": null,
    "total_info": null
   },
@@ -44047,7 +43971,12 @@
     "lean": "Over"
    }
   },
-  "result": null
+  "result": {
+   "score": "104-97",
+   "status": null,
+   "alts": [],
+   "total": "lost"
+  }
  },
  "basketball|2026-12-27|Miami Heat|Charlotte Hornets": {
   "sport": "basketball",
@@ -44165,7 +44094,12 @@
     "lean": "Over"
    }
   },
-  "result": null
+  "result": {
+   "score": "123-129",
+   "status": null,
+   "alts": [],
+   "total": "won"
+  }
  },
  "basketball|2026-12-27|New York Knicks|Brooklyn Nets": {
   "sport": "basketball",
@@ -44289,7 +44223,12 @@
     "lean": "Over"
    }
   },
-  "result": null
+  "result": {
+   "score": "115-106",
+   "status": "won",
+   "alts": [],
+   "total": "won"
+  }
  },
  "basketball|2026-12-27|Denver Nuggets|Indiana Pacers": {
   "sport": "basketball",
@@ -44407,7 +44346,12 @@
     "lean": "Under"
    }
   },
-  "result": null
+  "result": {
+   "score": "125-102",
+   "status": null,
+   "alts": [],
+   "total": "won"
+  }
  },
  "basketball|2026-12-27|Golden State Warriors|Minnesota Timberwolves": {
   "sport": "basketball",
@@ -44525,7 +44469,12 @@
     "lean": "Under"
    }
   },
-  "result": null
+  "result": {
+   "score": "105-104",
+   "status": null,
+   "alts": [],
+   "total": "won"
+  }
  },
  "basketball|2026-12-27|LA Clippers|Philadelphia 76ers": {
   "sport": "basketball",
@@ -44649,7 +44598,12 @@
     "lean": "Over"
    }
   },
-  "result": null
+  "result": {
+   "score": "117-119",
+   "status": "won",
+   "alts": [],
+   "total": "won"
+  }
  },
  "basketball|2026-12-27|Los Angeles Lakers|Memphis Grizzlies": {
   "sport": "basketball",
@@ -44767,12 +44721,17 @@
     "lean": "Over"
    }
   },
-  "result": null
+  "result": {
+   "score": "110-98",
+   "status": null,
+   "alts": [],
+   "total": "lost"
+  }
  },
  "basketball|2026-12-30|Detroit Pistons|New Orleans Pelicans": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910220",
    "date": "2026-12-30",
@@ -44783,13 +44742,13 @@
    "home": "Detroit Pistons",
    "away": "New Orleans Pelicans",
    "exp": [
-    117.8,
-    107.4
+    117.6,
+    107.0
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.7451,
-    "A": 0.2549
+    "H": 0.759,
+    "A": 0.241
    },
    "labels": {
     "H": "Detroit Pistons to win",
@@ -44809,12 +44768,12 @@
    "pick": {
     "market": "H",
     "label": "Detroit Pistons to win",
-    "p": 0.7451,
-    "fair_odds": 1.34,
+    "p": 0.759,
+    "fair_odds": 1.32,
     "tier": "solid"
    },
    "alternatives": [],
-   "form_home": "WLWLW",
+   "form_home": "LWLWW",
    "form_away": "LLLLL",
    "h2h": [
     {
@@ -44849,7 +44808,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 8.2,
+   "exp_margin": 8.7,
    "total_pick": null,
    "total_info": null
   },
@@ -44858,7 +44817,7 @@
  "basketball|2026-12-30|Chicago Bulls|Boston Celtics": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910222",
    "date": "2026-12-30",
@@ -44869,13 +44828,13 @@
    "home": "Chicago Bulls",
    "away": "Boston Celtics",
    "exp": [
-    108.4,
-    118.0
+    108.5,
+    117.7
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.2317,
-    "A": 0.7683
+    "H": 0.2379,
+    "A": 0.7621
    },
    "labels": {
     "H": "Chicago Bulls to win",
@@ -44895,8 +44854,8 @@
    "pick": {
     "market": "A",
     "label": "Boston Celtics to win",
-    "p": 0.7683,
-    "fair_odds": 1.3,
+    "p": 0.7621,
+    "fair_odds": 1.31,
     "tier": "solid"
    },
    "alternatives": [],
@@ -44935,7 +44894,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": -9.3,
+   "exp_margin": -9.1,
    "total_pick": null,
    "total_info": null
   },
@@ -44944,7 +44903,7 @@
  "basketball|2026-12-30|Utah Jazz|New York Knicks": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910224",
    "date": "2026-12-30",
@@ -44955,13 +44914,13 @@
    "home": "Utah Jazz",
    "away": "New York Knicks",
    "exp": [
-    108.0,
-    112.8
+    108.5,
+    112.9
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.3793,
-    "A": 0.6207
+    "H": 0.3914,
+    "A": 0.6086
    },
    "labels": {
     "H": "Utah Jazz to win",
@@ -44981,13 +44940,13 @@
    "pick": {
     "market": "A",
     "label": "New York Knicks to win",
-    "p": 0.6207,
-    "fair_odds": 1.61,
+    "p": 0.6086,
+    "fair_odds": 1.64,
     "tier": "lean"
    },
    "alternatives": [],
-   "form_home": "LLLWL",
-   "form_away": "WLLLL",
+   "form_home": "LLWLW",
+   "form_away": "LLLLW",
    "h2h": [
     {
      "date": "2026-12-23",
@@ -45021,7 +44980,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": -3.5,
+   "exp_margin": -3.0,
    "total_pick": null,
    "total_info": null
   },
@@ -45030,7 +44989,7 @@
  "basketball|2026-12-30|Golden State Warriors|Houston Rockets": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910225",
    "date": "2026-12-30",
@@ -45042,12 +45001,12 @@
    "away": "Houston Rockets",
    "exp": [
     109.9,
-    117.1
+    116.5
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.316,
-    "A": 0.684
+    "H": 0.321,
+    "A": 0.679
    },
    "labels": {
     "H": "Golden State Warriors to win",
@@ -45067,12 +45026,12 @@
    "pick": {
     "market": "A",
     "label": "Houston Rockets to win",
-    "p": 0.684,
-    "fair_odds": 1.46,
+    "p": 0.679,
+    "fair_odds": 1.47,
     "tier": "lean"
    },
    "alternatives": [],
-   "form_home": "LWLLL",
+   "form_home": "WLLLW",
    "form_away": "WWLWL",
    "h2h": [
     {
@@ -45107,7 +45066,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": -5.3,
+   "exp_margin": -5.5,
    "total_pick": null,
    "total_info": null
   },
@@ -45116,7 +45075,7 @@
  "football|2026-12-28|Altrincham|Barrow": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-81",
    "date": "2026-12-28",
@@ -45172,7 +45131,7 @@
  "football|2026-12-28|Carlisle|Hartlepool": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-82",
    "date": "2026-12-28",
@@ -45274,7 +45233,7 @@
  "football|2026-12-28|Fylde|Gateshead": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-83",
    "date": "2026-12-28",
@@ -45370,7 +45329,7 @@
  "football|2026-12-28|Halifax|Scunthorpe": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-84",
    "date": "2026-12-28",
@@ -45459,7 +45418,7 @@
  "football|2026-12-28|Hornchurch|Boreham Wood": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-85",
    "date": "2026-12-28",
@@ -45523,7 +45482,7 @@
  "football|2026-12-28|Sutton|Southend": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-86",
    "date": "2026-12-28",
@@ -45604,7 +45563,7 @@
  "football|2026-12-28|Tamworth|Kidderminster": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-87",
    "date": "2026-12-28",
@@ -45660,7 +45619,7 @@
  "football|2026-12-28|Woking|Yeovil": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-88",
    "date": "2026-12-28",
@@ -45747,7 +45706,7 @@
  "football|2026-12-28|Worthing|Aldershot": {
   "sport": "football",
   "date": "2026-12-28",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261228-EC-89",
    "date": "2026-12-28",
@@ -45818,7 +45777,7 @@
  "football|2026-12-29|Forest Green|Solihull": {
   "sport": "football",
   "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261229-EC-93",
    "date": "2026-12-29",
@@ -45914,7 +45873,7 @@
  "football|2026-12-29|Boston Utd|Harrogate": {
   "sport": "football",
   "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261229-EC-94",
    "date": "2026-12-29",
@@ -45970,7 +45929,7 @@
  "football|2026-12-29|Wealdstone|Eastleigh": {
   "sport": "football",
   "date": "2026-12-29",
-  "logged_at": "2026-12-28T00:59:04+00:00",
+  "logged_at": "2026-12-28T11:15:11+00:00",
   "fixture": {
    "id": "20261229-EC-95",
    "date": "2026-12-29",
@@ -46057,7 +46016,7 @@
  "basketball|2026-12-31|Charlotte Hornets|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910226",
    "date": "2026-12-31",
@@ -46068,13 +46027,13 @@
    "home": "Charlotte Hornets",
    "away": "San Antonio Spurs",
    "exp": [
-    101.3,
-    108.6
+    101.7,
+    109.6
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.3461,
-    "A": 0.6539
+    "H": 0.3323,
+    "A": 0.6677
    },
    "labels": {
     "H": "Charlotte Hornets to win",
@@ -46094,13 +46053,13 @@
    "pick": {
     "market": "A",
     "label": "San Antonio Spurs to win",
-    "p": 0.6539,
-    "fair_odds": 1.53,
+    "p": 0.6677,
+    "fair_odds": 1.5,
     "tier": "lean"
    },
    "alternatives": [],
-   "form_home": "WLWWW",
-   "form_away": "LWWWW",
+   "form_home": "LWWWW",
+   "form_away": "WWWWW",
    "h2h": [
     {
      "date": "2026-03-14",
@@ -46134,7 +46093,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": -4.5,
+   "exp_margin": -5.1,
    "total_pick": null,
    "total_info": null
   },
@@ -46143,7 +46102,7 @@
  "basketball|2026-12-31|Atlanta Hawks|Milwaukee Bucks": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910227",
    "date": "2026-12-31",
@@ -46154,13 +46113,13 @@
    "home": "Atlanta Hawks",
    "away": "Milwaukee Bucks",
    "exp": [
-    121.1,
-    109.0
+    120.7,
+    109.1
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.8223,
-    "A": 0.1777
+    "H": 0.8138,
+    "A": 0.1862
    },
    "labels": {
     "H": "Atlanta Hawks to win",
@@ -46180,12 +46139,12 @@
    "pick": {
     "market": "H",
     "label": "Atlanta Hawks to win",
-    "p": 0.8223,
-    "fair_odds": 1.22,
+    "p": 0.8138,
+    "fair_odds": 1.23,
     "tier": "strong"
    },
    "alternatives": [],
-   "form_home": "WWLWL",
+   "form_home": "WLWLL",
    "form_away": "LLLLL",
    "h2h": [
     {
@@ -46220,7 +46179,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 12.0,
+   "exp_margin": 11.7,
    "total_pick": null,
    "total_info": null
   },
@@ -46229,7 +46188,7 @@
  "basketball|2026-12-31|Cleveland Cavaliers|LA Clippers": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910228",
    "date": "2026-12-31",
@@ -46240,13 +46199,13 @@
    "home": "Cleveland Cavaliers",
    "away": "LA Clippers",
    "exp": [
-    118.0,
-    111.9
+    118.4,
+    111.8
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.6941,
-    "A": 0.3059
+    "H": 0.7101,
+    "A": 0.2899
    },
    "labels": {
     "H": "Cleveland Cavaliers to win",
@@ -46266,13 +46225,13 @@
    "pick": {
     "market": "H",
     "label": "Cleveland Cavaliers to win",
-    "p": 0.6941,
-    "fair_odds": 1.44,
-    "tier": "lean"
+    "p": 0.7101,
+    "fair_odds": 1.41,
+    "tier": "solid"
    },
    "alternatives": [],
-   "form_home": "WLWWW",
-   "form_away": "LLLWL",
+   "form_home": "LWWWW",
+   "form_away": "LLWLL",
    "h2h": [
     {
      "date": "2026-02-04",
@@ -46306,7 +46265,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 6.7,
+   "exp_margin": 7.2,
    "total_pick": null,
    "total_info": null
   },
@@ -46315,7 +46274,7 @@
  "basketball|2026-12-31|Sacramento Kings|Brooklyn Nets": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910231",
    "date": "2026-12-31",
@@ -46326,13 +46285,13 @@
    "home": "Sacramento Kings",
    "away": "Brooklyn Nets",
    "exp": [
-    109.2,
-    114.7
+    109.9,
+    114.8
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.2964,
-    "A": 0.7036
+    "H": 0.329,
+    "A": 0.671
    },
    "labels": {
     "H": "Sacramento Kings to win",
@@ -46352,13 +46311,13 @@
    "pick": {
     "market": "A",
     "label": "Brooklyn Nets to win",
-    "p": 0.7036,
-    "fair_odds": 1.42,
-    "tier": "solid"
+    "p": 0.671,
+    "fair_odds": 1.49,
+    "tier": "lean"
    },
    "alternatives": [],
-   "form_home": "LWLLL",
-   "form_away": "LWWLW",
+   "form_home": "WLLLL",
+   "form_away": "WWLWL",
    "h2h": [
     {
      "date": "2026-03-29",
@@ -46392,7 +46351,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": -6.4,
+   "exp_margin": -5.1,
    "total_pick": null,
    "total_info": null
   },
@@ -46401,7 +46360,7 @@
  "basketball|2026-12-31|New Orleans Pelicans|Los Angeles Lakers": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910232",
    "date": "2026-12-31",
@@ -46412,13 +46371,13 @@
    "home": "New Orleans Pelicans",
    "away": "Los Angeles Lakers",
    "exp": [
-    112.3,
-    119.3
+    111.9,
+    119.1
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.3142,
-    "A": 0.6858
+    "H": 0.3114,
+    "A": 0.6886
    },
    "labels": {
     "H": "New Orleans Pelicans to win",
@@ -46438,13 +46397,13 @@
    "pick": {
     "market": "A",
     "label": "Los Angeles Lakers to win",
-    "p": 0.6858,
-    "fair_odds": 1.46,
+    "p": 0.6886,
+    "fair_odds": 1.45,
     "tier": "lean"
    },
    "alternatives": [],
    "form_home": "LLLLL",
-   "form_away": "WWWLL",
+   "form_away": "WWLLW",
    "h2h": [
     {
      "date": "2026-12-14",
@@ -46478,7 +46437,7 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": -5.6,
+   "exp_margin": -5.5,
    "total_pick": null,
    "total_info": null
   },
@@ -46487,7 +46446,7 @@
  "basketball|2026-12-31|Oklahoma City Thunder|Miami Heat": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-28T00:59:11+00:00",
+  "logged_at": "2026-12-28T11:15:18+00:00",
   "fixture": {
    "id": "401910233",
    "date": "2026-12-31",
@@ -46498,13 +46457,13 @@
    "home": "Oklahoma City Thunder",
    "away": "Miami Heat",
    "exp": [
-    118.6,
-    113.9
+    119.5,
+    114.1
    ],
    "likely_score": null,
    "probs": {
-    "H": 0.6679,
-    "A": 0.3321
+    "H": 0.6757,
+    "A": 0.3243
    },
    "labels": {
     "H": "Oklahoma City Thunder to win",
@@ -46524,13 +46483,13 @@
    "pick": {
     "market": "H",
     "label": "Oklahoma City Thunder to win",
-    "p": 0.6679,
-    "fair_odds": 1.5,
+    "p": 0.6757,
+    "fair_odds": 1.48,
     "tier": "lean"
    },
    "alternatives": [],
    "form_home": "WLWWW",
-   "form_away": "WWWLL",
+   "form_away": "WWLLL",
    "h2h": [
     {
      "date": "2026-11-22",
@@ -46564,7 +46523,329 @@
     }
    ],
    "data_quality": "good",
-   "exp_margin": 5.4,
+   "exp_margin": 5.7,
+   "total_pick": null,
+   "total_info": null
+  },
+  "result": null
+ },
+ "basketball|2026-12-28|Phoenix Suns|Golden State Warriors": {
+  "sport": "basketball",
+  "date": "2026-12-28",
+  "logged_at": "2026-12-28T11:15:18+00:00",
+  "fixture": {
+   "id": "401910209",
+   "date": "2026-12-28",
+   "time": null,
+   "kickoff_utc": "2026-12-29T02:00:00+00:00",
+   "div": "NBA",
+   "league": "NBA",
+   "home": "Phoenix Suns",
+   "away": "Golden State Warriors",
+   "exp": [
+    113.3,
+    111.8
+   ],
+   "likely_score": null,
+   "probs": {
+    "H": 0.5884,
+    "A": 0.4116,
+    "OV": 0.5001,
+    "UN": 0.4999,
+    "SPH": 0.3359,
+    "SPA": 0.6641
+   },
+   "labels": {
+    "H": "Phoenix Suns to win",
+    "A": "Golden State Warriors to win",
+    "OV": "Over 218.5",
+    "UN": "Under 218.5",
+    "SPH": "Phoenix Suns -9.5",
+    "SPA": "Golden State Warriors +9.5"
+   },
+   "groups": [
+    {
+     "title": "Result",
+     "markets": [
+      "H",
+      "A"
+     ]
+    },
+    {
+     "title": "Total points vs the bookmaker line",
+     "markets": [
+      "OV",
+      "UN"
+     ]
+    },
+    {
+     "title": "Handicap \u2014 experimental, not backtested",
+     "markets": [
+      "SPH",
+      "SPA"
+     ]
+    }
+   ],
+   "odds": {
+    "H": 1.25,
+    "A": 4.14
+   },
+   "used_odds": false,
+   "pick": null,
+   "alternatives": [],
+   "form_home": "WWWLL",
+   "form_away": "WLLLW",
+   "h2h": [
+    {
+     "date": "2026-11-02",
+     "home": "Golden State Warriors",
+     "away": "Phoenix Suns",
+     "score": "116-113"
+    },
+    {
+     "date": "2026-10-24",
+     "home": "Phoenix Suns",
+     "away": "Golden State Warriors",
+     "score": "131-122"
+    },
+    {
+     "date": "2026-04-17",
+     "home": "Phoenix Suns",
+     "away": "Golden State Warriors",
+     "score": "111-96"
+    },
+    {
+     "date": "2026-02-05",
+     "home": "Phoenix Suns",
+     "away": "Golden State Warriors",
+     "score": "97-101"
+    },
+    {
+     "date": "2025-12-20",
+     "home": "Golden State Warriors",
+     "away": "Phoenix Suns",
+     "score": "119-116"
+    }
+   ],
+   "data_quality": "good",
+   "exp_margin": 3.4,
+   "total_pick": {
+    "market": "O:210.5",
+    "label": "Over 210.5 total points",
+    "p": 0.6684,
+    "fair_odds": 1.5,
+    "tier": "lean",
+    "line": 218.5,
+    "side": "O",
+    "alt_line": 210.5
+   },
+   "total_info": {
+    "line": 218.5,
+    "model_total": 225.1,
+    "lean": "Over"
+   }
+  },
+  "result": null
+ },
+ "basketball|2026-12-28|Denver Nuggets|Minnesota Timberwolves": {
+  "sport": "basketball",
+  "date": "2026-12-28",
+  "logged_at": "2026-12-28T11:15:18+00:00",
+  "fixture": {
+   "id": "401910210",
+   "date": "2026-12-28",
+   "time": null,
+   "kickoff_utc": "2026-12-29T03:30:00+00:00",
+   "div": "NBA",
+   "league": "NBA",
+   "home": "Denver Nuggets",
+   "away": "Minnesota Timberwolves",
+   "exp": [
+    115.1,
+    114.0
+   ],
+   "likely_score": null,
+   "probs": {
+    "H": 0.5848,
+    "A": 0.4152,
+    "OV": 0.5001,
+    "UN": 0.4999,
+    "SPH": 0.4449,
+    "SPA": 0.5551
+   },
+   "labels": {
+    "H": "Denver Nuggets to win",
+    "A": "Minnesota Timberwolves to win",
+    "OV": "Over 229.5",
+    "UN": "Under 229.5",
+    "SPH": "Denver Nuggets -5.5",
+    "SPA": "Minnesota Timberwolves +5.5"
+   },
+   "groups": [
+    {
+     "title": "Result",
+     "markets": [
+      "H",
+      "A"
+     ]
+    },
+    {
+     "title": "Total points vs the bookmaker line",
+     "markets": [
+      "OV",
+      "UN"
+     ]
+    },
+    {
+     "title": "Handicap \u2014 experimental, not backtested",
+     "markets": [
+      "SPH",
+      "SPA"
+     ]
+    }
+   ],
+   "odds": {
+    "H": 1.47,
+    "A": 2.79
+   },
+   "used_odds": false,
+   "pick": null,
+   "alternatives": [],
+   "form_home": "LWWWW",
+   "form_away": "LLWLL",
+   "h2h": [
+    {
+     "date": "2026-04-30",
+     "home": "Minnesota Timberwolves",
+     "away": "Denver Nuggets",
+     "score": "110-98"
+    },
+    {
+     "date": "2026-04-27",
+     "home": "Denver Nuggets",
+     "away": "Minnesota Timberwolves",
+     "score": "125-113"
+    },
+    {
+     "date": "2026-04-25",
+     "home": "Minnesota Timberwolves",
+     "away": "Denver Nuggets",
+     "score": "112-96"
+    },
+    {
+     "date": "2026-04-23",
+     "home": "Minnesota Timberwolves",
+     "away": "Denver Nuggets",
+     "score": "113-96"
+    },
+    {
+     "date": "2026-04-20",
+     "home": "Denver Nuggets",
+     "away": "Minnesota Timberwolves",
+     "score": "114-119"
+    }
+   ],
+   "data_quality": "good",
+   "exp_margin": 3.5,
+   "total_pick": {
+    "market": "U:240.5",
+    "label": "Under 240.5 total points",
+    "p": 0.7121,
+    "fair_odds": 1.4,
+    "tier": "solid",
+    "line": 229.5,
+    "side": "U",
+    "alt_line": 240.5
+   },
+   "total_info": {
+    "line": 229.5,
+    "model_total": 229.1,
+    "lean": "Under"
+   }
+  },
+  "result": null
+ },
+ "basketball|2026-12-30|Toronto Raptors|Washington Wizards": {
+  "sport": "basketball",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-28T11:15:18+00:00",
+  "fixture": {
+   "id": "401910221",
+   "date": "2026-12-30",
+   "time": null,
+   "kickoff_utc": "2026-12-31T00:30:00+00:00",
+   "div": "NBA",
+   "league": "NBA",
+   "home": "Toronto Raptors",
+   "away": "Washington Wizards",
+   "exp": [
+    115.2,
+    109.9
+   ],
+   "likely_score": null,
+   "probs": {
+    "H": 0.6254,
+    "A": 0.3746
+   },
+   "labels": {
+    "H": "Toronto Raptors to win",
+    "A": "Washington Wizards to win"
+   },
+   "groups": [
+    {
+     "title": "Result",
+     "markets": [
+      "H",
+      "A"
+     ]
+    }
+   ],
+   "odds": {},
+   "used_odds": false,
+   "pick": {
+    "market": "H",
+    "label": "Toronto Raptors to win",
+    "p": 0.6254,
+    "fair_odds": 1.6,
+    "tier": "lean"
+   },
+   "alternatives": [],
+   "form_home": "WWLLL",
+   "form_away": "LWLWL",
+   "h2h": [
+    {
+     "date": "2026-12-22",
+     "home": "Washington Wizards",
+     "away": "Toronto Raptors",
+     "score": "109-102"
+    },
+    {
+     "date": "2026-11-18",
+     "home": "Toronto Raptors",
+     "away": "Washington Wizards",
+     "score": "99-103"
+    },
+    {
+     "date": "2026-10-23",
+     "home": "Washington Wizards",
+     "away": "Toronto Raptors",
+     "score": "102-112"
+    },
+    {
+     "date": "2026-02-28",
+     "home": "Washington Wizards",
+     "away": "Toronto Raptors",
+     "score": "125-134"
+    },
+    {
+     "date": "2025-12-26",
+     "home": "Washington Wizards",
+     "away": "Toronto Raptors",
+     "score": "138-117"
+    }
+   ],
+   "data_quality": "good",
+   "exp_margin": 4.3,
    "total_pick": null,
    "total_info": null
   },
