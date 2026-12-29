@@ -43449,7 +43449,7 @@
  "basketball|2026-12-29|Indiana Pacers|LA Clippers": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910213",
    "date": "2026-12-29",
@@ -43469,16 +43469,16 @@
     "A": 0.2118,
     "OV": 0.4999,
     "UN": 0.5001,
-    "SPH": 0.5817,
-    "SPA": 0.4183
+    "SPH": 0.5544,
+    "SPA": 0.4456
    },
    "labels": {
     "H": "Indiana Pacers to win",
     "A": "LA Clippers to win",
-    "OV": "Over 224.5",
-    "UN": "Under 224.5",
-    "SPH": "Indiana Pacers -7.5",
-    "SPA": "LA Clippers +7.5"
+    "OV": "Over 223.5",
+    "UN": "Under 223.5",
+    "SPH": "Indiana Pacers -8.5",
+    "SPA": "LA Clippers +8.5"
    },
    "groups": [
     {
@@ -43504,8 +43504,8 @@
     }
    ],
    "odds": {
-    "H": 1.36,
-    "A": 3.26
+    "H": 1.31,
+    "A": 3.62
    },
    "used_odds": false,
    "pick": {
@@ -43555,15 +43555,15 @@
    "total_pick": {
     "market": "O:215.5",
     "label": "Over 215.5 total points",
-    "p": 0.6714,
-    "fair_odds": 1.49,
+    "p": 0.6682,
+    "fair_odds": 1.5,
     "tier": "lean",
-    "line": 224.5,
+    "line": 223.5,
     "side": "O",
     "alt_line": 215.5
    },
    "total_info": {
-    "line": 224.5,
+    "line": 223.5,
     "model_total": 225.2,
     "lean": "Over"
    }
@@ -43573,7 +43573,7 @@
  "basketball|2026-12-29|Dallas Mavericks|Miami Heat": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910214",
    "date": "2026-12-29",
@@ -43599,8 +43599,8 @@
    "labels": {
     "H": "Dallas Mavericks to win",
     "A": "Miami Heat to win",
-    "OV": "Over 232.5",
-    "UN": "Under 232.5",
+    "OV": "Over 230.5",
+    "UN": "Under 230.5",
     "SPH": "Dallas Mavericks +1.5",
     "SPA": "Miami Heat -1.5"
    },
@@ -43628,8 +43628,8 @@
     }
    ],
    "odds": {
-    "H": 1.99,
-    "A": 1.85
+    "H": 2.03,
+    "A": 1.82
    },
    "used_odds": false,
    "pick": {
@@ -43679,15 +43679,15 @@
    "total_pick": {
     "market": "O:220.5",
     "label": "Over 220.5 total points",
-    "p": 0.7308,
-    "fair_odds": 1.37,
-    "tier": "solid",
-    "line": 232.5,
+    "p": 0.6912,
+    "fair_odds": 1.45,
+    "tier": "lean",
+    "line": 230.5,
     "side": "O",
     "alt_line": 220.5
    },
    "total_info": {
-    "line": 232.5,
+    "line": 230.5,
     "model_total": 236.2,
     "lean": "Over"
    }
@@ -43697,7 +43697,7 @@
  "basketball|2026-12-29|Oklahoma City Thunder|Milwaukee Bucks": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910216",
    "date": "2026-12-29",
@@ -43723,8 +43723,8 @@
    "labels": {
     "H": "Oklahoma City Thunder to win",
     "A": "Milwaukee Bucks to win",
-    "OV": "Over 224.5",
-    "UN": "Under 224.5",
+    "OV": "Over 226.5",
+    "UN": "Under 226.5",
     "SPH": "Oklahoma City Thunder -12.5",
     "SPA": "Milwaukee Bucks +12.5"
    },
@@ -43752,8 +43752,8 @@
     }
    ],
    "odds": {
-    "H": 1.17,
-    "A": 5.39
+    "H": 1.16,
+    "A": 5.54
    },
    "used_odds": false,
    "pick": {
@@ -43803,15 +43803,15 @@
    "total_pick": {
     "market": "O:215.5",
     "label": "Over 215.5 total points",
-    "p": 0.6714,
-    "fair_odds": 1.49,
-    "tier": "lean",
-    "line": 224.5,
+    "p": 0.7124,
+    "fair_odds": 1.4,
+    "tier": "solid",
+    "line": 226.5,
     "side": "O",
     "alt_line": 215.5
    },
    "total_info": {
-    "line": 224.5,
+    "line": 226.5,
     "model_total": 228.1,
     "lean": "Over"
    }
@@ -43821,7 +43821,7 @@
  "basketball|2026-12-29|Sacramento Kings|Philadelphia 76ers": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910218",
    "date": "2026-12-29",
@@ -43841,16 +43841,16 @@
     "A": 0.674,
     "OV": 0.4999,
     "UN": 0.5001,
-    "SPH": 0.5981,
-    "SPA": 0.4019
+    "SPH": 0.6247,
+    "SPA": 0.3753
    },
    "labels": {
     "H": "Sacramento Kings to win",
     "A": "Philadelphia 76ers to win",
-    "OV": "Over 227.5",
-    "UN": "Under 227.5",
-    "SPH": "Sacramento Kings +8.5",
-    "SPA": "Philadelphia 76ers -8.5"
+    "OV": "Over 231.5",
+    "UN": "Under 231.5",
+    "SPH": "Sacramento Kings +9.5",
+    "SPA": "Philadelphia 76ers -9.5"
    },
    "groups": [
     {
@@ -43876,8 +43876,8 @@
     }
    ],
    "odds": {
-    "H": 3.67,
-    "A": 1.3
+    "H": 4.13,
+    "A": 1.25
    },
    "used_odds": false,
    "pick": {
@@ -43925,17 +43925,17 @@
    "data_quality": "good",
    "exp_margin": -4.9,
    "total_pick": {
-    "market": "U:235.5",
-    "label": "Under 235.5 total points",
-    "p": 0.673,
-    "fair_odds": 1.49,
+    "market": "U:240.5",
+    "label": "Under 240.5 total points",
+    "p": 0.675,
+    "fair_odds": 1.48,
     "tier": "lean",
-    "line": 227.5,
+    "line": 231.5,
     "side": "U",
-    "alt_line": 235.5
+    "alt_line": 240.5
    },
    "total_info": {
-    "line": 227.5,
+    "line": 231.5,
     "model_total": 225.5,
     "lean": "Under"
    }
@@ -44941,7 +44941,7 @@
  "basketball|2026-12-30|Detroit Pistons|New Orleans Pelicans": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910220",
    "date": "2026-12-30",
@@ -45027,7 +45027,7 @@
  "basketball|2026-12-30|Chicago Bulls|Boston Celtics": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910222",
    "date": "2026-12-30",
@@ -45113,7 +45113,7 @@
  "basketball|2026-12-30|Utah Jazz|New York Knicks": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910224",
    "date": "2026-12-30",
@@ -45199,7 +45199,7 @@
  "basketball|2026-12-30|Golden State Warriors|Houston Rockets": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910225",
    "date": "2026-12-30",
@@ -46045,9 +46045,9 @@
  "football|2026-12-29|Forest Green|Solihull": {
   "sport": "football",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:03+00:00",
+  "logged_at": "2026-12-29T17:12:08+00:00",
   "fixture": {
-   "id": "20261229-EC-93",
+   "id": "20261229-EC-2",
    "date": "2026-12-29",
    "time": "19:00",
    "div": "EC",
@@ -46060,16 +46060,16 @@
    ],
    "likely_score": "1-1",
    "probs": {
-    "H": 0.5747,
-    "D": 0.2238,
-    "A": 0.2016,
-    "1X": 0.7984,
-    "X2": 0.4253,
-    "12": 0.7762,
+    "H": 0.5743,
+    "D": 0.2254,
+    "A": 0.2003,
+    "1X": 0.7997,
+    "X2": 0.4257,
+    "12": 0.7746,
     "O1.5": 0.84,
     "U1.5": 0.16,
-    "O2.5": 0.6713,
-    "U2.5": 0.3287,
+    "O2.5": 0.6758,
+    "U2.5": 0.3242,
     "O3.5": 0.4029,
     "U3.5": 0.5971,
     "BTTS": 0.6153,
@@ -46077,24 +46077,24 @@
    },
    "odds": {
     "H": 1.65,
-    "D": 4.08,
-    "A": 3.98,
-    "O2.5": 1.43,
-    "U2.5": 2.62
+    "D": 4.05,
+    "A": 4.0,
+    "O2.5": 1.42,
+    "U2.5": 2.65
    },
    "used_odds": true,
    "pick": {
     "market": "O2.5",
     "label": "Over 2.5 goals",
-    "p": 0.6713,
-    "fair_odds": 1.49,
+    "p": 0.6758,
+    "fair_odds": 1.48,
     "tier": "lean"
    },
    "alternatives": [
     {
      "market": "1X",
      "label": "Home or draw",
-     "p": 0.7984,
+     "p": 0.7997,
      "fair_odds": 1.25,
      "tier": "solid"
     },
@@ -46141,9 +46141,9 @@
  "football|2026-12-29|Boston Utd|Harrogate": {
   "sport": "football",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:03+00:00",
+  "logged_at": "2026-12-29T17:12:08+00:00",
   "fixture": {
-   "id": "20261229-EC-94",
+   "id": "20261229-EC-37",
    "date": "2026-12-29",
    "time": "19:45",
    "div": "EC",
@@ -46156,34 +46156,34 @@
    ],
    "likely_score": "1-1",
    "probs": {
-    "H": 0.2354,
-    "D": 0.2743,
-    "A": 0.4903,
-    "1X": 0.5097,
-    "X2": 0.7646,
-    "12": 0.7257,
+    "H": 0.2084,
+    "D": 0.2633,
+    "A": 0.5283,
+    "1X": 0.4717,
+    "X2": 0.7916,
+    "12": 0.7367,
     "O1.5": 0.7612,
     "U1.5": 0.2388,
-    "O2.5": 0.5318,
-    "U2.5": 0.4682,
+    "O2.5": 0.5404,
+    "U2.5": 0.4596,
     "O3.5": 0.3016,
     "U3.5": 0.6984,
     "BTTS": 0.5662,
     "NoBTTS": 0.4338
    },
    "odds": {
-    "H": 3.44,
-    "D": 3.48,
-    "A": 1.9,
-    "O2.5": 1.7,
-    "U2.5": 2.02
+    "H": 3.79,
+    "D": 3.59,
+    "A": 1.79,
+    "O2.5": 1.68,
+    "U2.5": 2.06
    },
    "used_odds": true,
    "pick": {
     "market": "X2",
     "label": "Draw or away",
-    "p": 0.7646,
-    "fair_odds": 1.31,
+    "p": 0.7916,
+    "fair_odds": 1.26,
     "tier": "solid"
    },
    "alternatives": [],
@@ -46197,9 +46197,9 @@
  "football|2026-12-29|Wealdstone|Eastleigh": {
   "sport": "football",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:03+00:00",
+  "logged_at": "2026-12-29T17:12:08+00:00",
   "fixture": {
-   "id": "20261229-EC-95",
+   "id": "20261229-EC-38",
    "date": "2026-12-29",
    "time": "19:45",
    "div": "EC",
@@ -46212,34 +46212,34 @@
    ],
    "likely_score": "1-1",
    "probs": {
-    "H": 0.5591,
-    "D": 0.2471,
-    "A": 0.1938,
-    "1X": 0.8062,
-    "X2": 0.4409,
-    "12": 0.7529,
+    "H": 0.5529,
+    "D": 0.25,
+    "A": 0.1971,
+    "1X": 0.8029,
+    "X2": 0.4471,
+    "12": 0.75,
     "O1.5": 0.7998,
     "U1.5": 0.2002,
-    "O2.5": 0.5899,
-    "U2.5": 0.4101,
+    "O2.5": 0.5887,
+    "U2.5": 0.4113,
     "O3.5": 0.343,
     "U3.5": 0.657,
     "BTTS": 0.5919,
     "NoBTTS": 0.4081
    },
    "odds": {
-    "H": 1.71,
-    "D": 3.81,
-    "A": 3.91,
+    "H": 1.73,
+    "D": 3.78,
+    "A": 3.87,
     "O2.5": 1.59,
-    "U2.5": 2.22
+    "U2.5": 2.21
    },
    "used_odds": true,
    "pick": {
     "market": "1X",
     "label": "Home or draw",
-    "p": 0.8062,
-    "fair_odds": 1.24,
+    "p": 0.8029,
+    "fair_odds": 1.25,
     "tier": "strong"
    },
    "alternatives": [],
@@ -46284,7 +46284,7 @@
  "basketball|2026-12-31|Charlotte Hornets|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910226",
    "date": "2026-12-31",
@@ -46370,7 +46370,7 @@
  "basketball|2026-12-31|Atlanta Hawks|Milwaukee Bucks": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910227",
    "date": "2026-12-31",
@@ -46456,7 +46456,7 @@
  "basketball|2026-12-31|Cleveland Cavaliers|LA Clippers": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910228",
    "date": "2026-12-31",
@@ -46542,7 +46542,7 @@
  "basketball|2026-12-31|Sacramento Kings|Brooklyn Nets": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910231",
    "date": "2026-12-31",
@@ -46628,7 +46628,7 @@
  "basketball|2026-12-31|New Orleans Pelicans|Los Angeles Lakers": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910232",
    "date": "2026-12-31",
@@ -46714,7 +46714,7 @@
  "basketball|2026-12-31|Oklahoma City Thunder|Miami Heat": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910233",
    "date": "2026-12-31",
@@ -47046,7 +47046,7 @@
  "basketball|2026-12-30|Toronto Raptors|Washington Wizards": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910221",
    "date": "2026-12-30",
@@ -47132,7 +47132,7 @@
  "basketball|2026-12-29|Atlanta Hawks|Chicago Bulls": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910211",
    "date": "2026-12-29",
@@ -47158,8 +47158,8 @@
    "labels": {
     "H": "Atlanta Hawks to win",
     "A": "Chicago Bulls to win",
-    "OV": "Over 232.5",
-    "UN": "Under 232.5",
+    "OV": "Over 233.5",
+    "UN": "Under 233.5",
     "SPH": "Atlanta Hawks -5.5",
     "SPA": "Chicago Bulls +5.5"
    },
@@ -47187,8 +47187,8 @@
     }
    ],
    "odds": {
-    "H": 1.49,
-    "A": 2.7
+    "H": 1.46,
+    "A": 2.8
    },
    "used_odds": false,
    "pick": null,
@@ -47230,17 +47230,17 @@
    "data_quality": "good",
    "exp_margin": 2.3,
    "total_pick": {
-    "market": "O:220.5",
-    "label": "Over 220.5 total points",
-    "p": 0.7308,
-    "fair_odds": 1.37,
-    "tier": "solid",
-    "line": 232.5,
+    "market": "O:225.5",
+    "label": "Over 225.5 total points",
+    "p": 0.6682,
+    "fair_odds": 1.5,
+    "tier": "lean",
+    "line": 233.5,
     "side": "O",
-    "alt_line": 220.5
+    "alt_line": 225.5
    },
    "total_info": {
-    "line": 232.5,
+    "line": 233.5,
     "model_total": 234.1,
     "lean": "Over"
    }
@@ -47250,7 +47250,7 @@
  "basketball|2026-12-29|Charlotte Hornets|Orlando Magic": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910212",
    "date": "2026-12-29",
@@ -47276,8 +47276,8 @@
    "labels": {
     "H": "Charlotte Hornets to win",
     "A": "Orlando Magic to win",
-    "OV": "Over 204.5",
-    "UN": "Under 204.5",
+    "OV": "Over 203.5",
+    "UN": "Under 203.5",
     "SPH": "Charlotte Hornets -1.5",
     "SPA": "Orlando Magic +1.5"
    },
@@ -47305,8 +47305,8 @@
     }
    ],
    "odds": {
-    "H": 1.87,
-    "A": 1.97
+    "H": 1.85,
+    "A": 1.99
    },
    "used_odds": false,
    "pick": null,
@@ -47350,15 +47350,15 @@
    "total_pick": {
     "market": "O:195.5",
     "label": "Over 195.5 total points",
-    "p": 0.6714,
-    "fair_odds": 1.49,
+    "p": 0.6682,
+    "fair_odds": 1.5,
     "tier": "lean",
-    "line": 204.5,
+    "line": 203.5,
     "side": "O",
     "alt_line": 195.5
    },
    "total_info": {
-    "line": 204.5,
+    "line": 203.5,
     "model_total": 210.3,
     "lean": "Over"
    }
@@ -47368,7 +47368,7 @@
  "basketball|2026-12-29|Memphis Grizzlies|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910215",
    "date": "2026-12-29",
@@ -47388,16 +47388,16 @@
     "A": 0.5701,
     "OV": 0.4999,
     "UN": 0.5001,
-    "SPH": 0.5671,
-    "SPA": 0.4329
+    "SPH": 0.5396,
+    "SPA": 0.4604
    },
    "labels": {
     "H": "Memphis Grizzlies to win",
     "A": "San Antonio Spurs to win",
     "OV": "Over 218.5",
     "UN": "Under 218.5",
-    "SPH": "Memphis Grizzlies +4.5",
-    "SPA": "San Antonio Spurs -4.5"
+    "SPH": "Memphis Grizzlies +3.5",
+    "SPA": "San Antonio Spurs -3.5"
    },
    "groups": [
     {
@@ -47423,8 +47423,8 @@
     }
    ],
    "odds": {
-    "H": 2.54,
-    "A": 1.54
+    "H": 2.35,
+    "A": 1.62
    },
    "used_odds": false,
    "pick": null,
@@ -47486,7 +47486,7 @@
  "basketball|2026-12-29|Portland Trail Blazers|Brooklyn Nets": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910217",
    "date": "2026-12-29",
@@ -47506,16 +47506,16 @@
     "A": 0.4122,
     "OV": 0.4999,
     "UN": 0.5001,
-    "SPH": 0.3954,
-    "SPA": 0.6046
+    "SPH": 0.3429,
+    "SPA": 0.6571
    },
    "labels": {
     "H": "Portland Trail Blazers to win",
     "A": "Brooklyn Nets to win",
     "OV": "Over 221.5",
     "UN": "Under 221.5",
-    "SPH": "Portland Trail Blazers -6.5",
-    "SPA": "Brooklyn Nets +6.5"
+    "SPH": "Portland Trail Blazers -8.5",
+    "SPA": "Brooklyn Nets +8.5"
    },
    "groups": [
     {
@@ -47541,8 +47541,8 @@
     }
    ],
    "odds": {
-    "H": 1.4,
-    "A": 3.06
+    "H": 1.3,
+    "A": 3.7
    },
    "used_odds": false,
    "pick": null,
@@ -47604,7 +47604,7 @@
  "basketball|2026-12-29|Los Angeles Lakers|Houston Rockets": {
   "sport": "basketball",
   "date": "2026-12-29",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910219",
    "date": "2026-12-29",
@@ -47624,16 +47624,16 @@
     "A": 0.5924,
     "OV": 0.4999,
     "UN": 0.5001,
-    "SPH": 0.4935,
-    "SPA": 0.5065
+    "SPH": 0.5213,
+    "SPA": 0.4787
    },
    "labels": {
     "H": "Los Angeles Lakers to win",
     "A": "Houston Rockets to win",
-    "OV": "Over 226.5",
-    "UN": "Under 226.5",
-    "SPH": "Los Angeles Lakers +2.5",
-    "SPA": "Houston Rockets -2.5"
+    "OV": "Over 225.5",
+    "UN": "Under 225.5",
+    "SPH": "Los Angeles Lakers +3.5",
+    "SPA": "Houston Rockets -3.5"
    },
    "groups": [
     {
@@ -47659,8 +47659,8 @@
     }
    ],
    "odds": {
-    "H": 2.18,
-    "A": 1.71
+    "H": 2.24,
+    "A": 1.68
    },
    "used_odds": false,
    "pick": null,
@@ -47704,15 +47704,15 @@
    "total_pick": {
     "market": "O:215.5",
     "label": "Over 215.5 total points",
-    "p": 0.7124,
-    "fair_odds": 1.4,
-    "tier": "solid",
-    "line": 226.5,
+    "p": 0.6912,
+    "fair_odds": 1.45,
+    "tier": "lean",
+    "line": 225.5,
     "side": "O",
     "alt_line": 215.5
    },
    "total_info": {
-    "line": 226.5,
+    "line": 225.5,
     "model_total": 227.6,
     "lean": "Over"
    }
@@ -47722,7 +47722,7 @@
  "basketball|2027-01-01|Washington Wizards|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910235",
    "date": "2027-01-01",
@@ -47808,7 +47808,7 @@
  "basketball|2027-01-01|Toronto Raptors|LA Clippers": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910237",
    "date": "2027-01-01",
@@ -47894,7 +47894,7 @@
  "basketball|2027-01-01|Milwaukee Bucks|Philadelphia 76ers": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910238",
    "date": "2027-01-01",
@@ -47980,7 +47980,7 @@
  "basketball|2027-01-01|Houston Rockets|Dallas Mavericks": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910239",
    "date": "2027-01-01",
@@ -48066,7 +48066,7 @@
  "basketball|2027-01-01|Utah Jazz|Boston Celtics": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-29T06:59:08+00:00",
+  "logged_at": "2026-12-29T17:12:14+00:00",
   "fixture": {
    "id": "401910240",
    "date": "2027-01-01",
@@ -48146,6 +48146,4201 @@
    "exp_margin": -11.6,
    "total_pick": null,
    "total_info": null
+  },
+  "result": null
+ },
+ "football|2026-12-29|Casa Pia|Famalicao": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-P1-1",
+   "date": "2026-12-29",
+   "time": "18:45",
+   "div": "P1",
+   "league": "Portugal Primeira Liga",
+   "home": "Casa Pia",
+   "away": "Famalicao",
+   "exp": [
+    0.95,
+    1.31
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3179,
+    "D": 0.3011,
+    "A": 0.381,
+    "1X": 0.619,
+    "X2": 0.6821,
+    "12": 0.6989,
+    "O1.5": 0.6993,
+    "U1.5": 0.3007,
+    "O2.5": 0.4251,
+    "U2.5": 0.5749,
+    "O3.5": 0.237,
+    "U3.5": 0.763,
+    "BTTS": 0.5046,
+    "NoBTTS": 0.4954
+   },
+   "odds": {
+    "H": 2.78,
+    "D": 3.2,
+    "A": 2.49,
+    "O2.5": 2.08,
+    "U2.5": 1.68
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.6821,
+    "fair_odds": 1.47,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.763,
+     "fair_odds": 1.31,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "DDDLD",
+   "form_away": "WLWDL",
+   "h2h": [
+    {
+     "date": "2026-02-23",
+     "home": "Famalicao",
+     "away": "Casa Pia",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-09-21",
+     "home": "Casa Pia",
+     "away": "Famalicao",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-05-16",
+     "home": "Famalicao",
+     "away": "Casa Pia",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-01-05",
+     "home": "Casa Pia",
+     "away": "Famalicao",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-05-17",
+     "home": "Famalicao",
+     "away": "Casa Pia",
+     "score": "1-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Hull|Leeds": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E0-3",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Hull",
+   "away": "Leeds",
+   "exp": [
+    1.05,
+    1.41
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.1749,
+    "D": 0.2655,
+    "A": 0.5597,
+    "1X": 0.4403,
+    "X2": 0.8251,
+    "12": 0.7345,
+    "O1.5": 0.7457,
+    "U1.5": 0.2543,
+    "O2.5": 0.4859,
+    "U2.5": 0.5141,
+    "O3.5": 0.2665,
+    "U3.5": 0.7335,
+    "BTTS": 0.5214,
+    "NoBTTS": 0.4786
+   },
+   "odds": {
+    "H": 4.56,
+    "D": 3.54,
+    "A": 1.79,
+    "O2.5": 2.01,
+    "U2.5": 1.75
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.8251,
+    "fair_odds": 1.21,
+    "tier": "strong"
+   },
+   "alternatives": [],
+   "form_home": "DWWLD",
+   "form_away": "LWDWL",
+   "h2h": [
+    {
+     "date": "2025-01-04",
+     "home": "Hull",
+     "away": "Leeds",
+     "score": "3-3"
+    },
+    {
+     "date": "2024-08-31",
+     "home": "Leeds",
+     "away": "Hull",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-04-01",
+     "home": "Leeds",
+     "away": "Hull",
+     "score": "3-1"
+    },
+    {
+     "date": "2023-09-20",
+     "home": "Hull",
+     "away": "Leeds",
+     "score": "0-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Tottenham|Brighton": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E0-4",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "exp": [
+    1.36,
+    1.5
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3027,
+    "D": 0.2703,
+    "A": 0.427,
+    "1X": 0.573,
+    "X2": 0.6973,
+    "12": 0.7297,
+    "O1.5": 0.7807,
+    "U1.5": 0.2193,
+    "O2.5": 0.5578,
+    "U2.5": 0.4422,
+    "O3.5": 0.3041,
+    "U3.5": 0.6959,
+    "BTTS": 0.555,
+    "NoBTTS": 0.445
+   },
+   "odds": {
+    "H": 3.14,
+    "D": 3.41,
+    "A": 2.23,
+    "O2.5": 1.75,
+    "U2.5": 2.01
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.6973,
+    "fair_odds": 1.43,
+    "tier": "lean"
+   },
+   "alternatives": [],
+   "form_home": "DDLLW",
+   "form_away": "DDWWW",
+   "h2h": [
+    {
+     "date": "2026-04-18",
+     "home": "Tottenham",
+     "away": "Brighton",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-09-20",
+     "home": "Brighton",
+     "away": "Tottenham",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-05-25",
+     "home": "Tottenham",
+     "away": "Brighton",
+     "score": "1-4"
+    },
+    {
+     "date": "2024-10-06",
+     "home": "Brighton",
+     "away": "Tottenham",
+     "score": "3-2"
+    },
+    {
+     "date": "2024-02-10",
+     "home": "Tottenham",
+     "away": "Brighton",
+     "score": "2-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Bristol City|Stoke": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-5",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "exp": [
+    1.25,
+    1.09
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.2797,
+    "D": 0.2673,
+    "A": 0.453,
+    "1X": 0.547,
+    "X2": 0.7203,
+    "12": 0.7327,
+    "O1.5": 0.7077,
+    "U1.5": 0.2923,
+    "O2.5": 0.4539,
+    "U2.5": 0.5461,
+    "O3.5": 0.2364,
+    "U3.5": 0.7636,
+    "BTTS": 0.5154,
+    "NoBTTS": 0.4846
+   },
+   "odds": {
+    "H": 3.07,
+    "D": 3.29,
+    "A": 2.29,
+    "O2.5": 2.03,
+    "U2.5": 1.73
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.7203,
+    "fair_odds": 1.39,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.7636,
+     "fair_odds": 1.31,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "LLLLD",
+   "form_away": "WLWDL",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Stoke",
+     "away": "Bristol City",
+     "score": "0-0"
+    },
+    {
+     "date": "2026-05-02",
+     "home": "Bristol City",
+     "away": "Stoke",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-11-01",
+     "home": "Stoke",
+     "away": "Bristol City",
+     "score": "5-1"
+    },
+    {
+     "date": "2025-02-12",
+     "home": "Bristol City",
+     "away": "Stoke",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-10-22",
+     "home": "Stoke",
+     "away": "Bristol City",
+     "score": "2-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Derby|Sheffield United": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-7",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Derby",
+   "away": "Sheffield United",
+   "exp": [
+    1.29,
+    1.24
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.2753,
+    "D": 0.2999,
+    "A": 0.4247,
+    "1X": 0.5753,
+    "X2": 0.7247,
+    "12": 0.7001,
+    "O1.5": 0.7556,
+    "U1.5": 0.2444,
+    "O2.5": 0.4868,
+    "U2.5": 0.5132,
+    "O3.5": 0.2782,
+    "U3.5": 0.7218,
+    "BTTS": 0.5413,
+    "NoBTTS": 0.4587
+   },
+   "odds": {
+    "H": 3.21,
+    "D": 3.29,
+    "A": 2.21,
+    "O2.5": 1.99,
+    "U2.5": 1.77
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.7247,
+    "fair_odds": 1.38,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "DWWDD",
+   "form_away": "DDWLW",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Sheffield United",
+     "away": "Derby",
+     "score": "1-1"
+    },
+    {
+     "date": "2026-05-02",
+     "home": "Derby",
+     "away": "Sheffield United",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-11-01",
+     "home": "Sheffield United",
+     "away": "Derby",
+     "score": "1-3"
+    },
+    {
+     "date": "2025-02-01",
+     "home": "Derby",
+     "away": "Sheffield United",
+     "score": "0-1"
+    },
+    {
+     "date": "2024-09-21",
+     "home": "Sheffield United",
+     "away": "Derby",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Middlesbrough|Bolton": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-8",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Middlesbrough",
+   "away": "Bolton",
+   "exp": [
+    1.98,
+    1.06
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.7284,
+    "D": 0.1757,
+    "A": 0.0959,
+    "1X": 0.9041,
+    "X2": 0.2716,
+    "12": 0.8243,
+    "O1.5": 0.8125,
+    "U1.5": 0.1875,
+    "O2.5": 0.6806,
+    "U2.5": 0.3194,
+    "O3.5": 0.3596,
+    "U3.5": 0.6404,
+    "BTTS": 0.5584,
+    "NoBTTS": 0.4416
+   },
+   "odds": {
+    "H": 1.39,
+    "D": 5.06,
+    "A": 6.68,
+    "O2.5": 1.44,
+    "U2.5": 2.68
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "H",
+    "label": "Home win",
+    "p": 0.7284,
+    "fair_odds": 1.37,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.9041,
+     "fair_odds": 1.11,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6806,
+     "fair_odds": 1.47,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "DWWWL",
+   "form_away": "WWWLW",
+   "h2h": [
+    {
+     "date": "2026-10-23",
+     "home": "Bolton",
+     "away": "Middlesbrough",
+     "score": "1-5"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Millwall|Portsmouth": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-9",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "exp": [
+    1.39,
+    0.96
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.5072,
+    "D": 0.2757,
+    "A": 0.2172,
+    "1X": 0.7828,
+    "X2": 0.4928,
+    "12": 0.7243,
+    "O1.5": 0.7205,
+    "U1.5": 0.2795,
+    "O2.5": 0.4598,
+    "U2.5": 0.5402,
+    "O3.5": 0.2485,
+    "U3.5": 0.7515,
+    "BTTS": 0.5063,
+    "NoBTTS": 0.4937
+   },
+   "odds": {
+    "H": 1.89,
+    "D": 3.42,
+    "A": 4.05,
+    "O2.5": 2.02,
+    "U2.5": 1.73
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7828,
+    "fair_odds": 1.28,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.7515,
+     "fair_odds": 1.33,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "WDDDW",
+   "form_away": "LWLLD",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Portsmouth",
+     "away": "Millwall",
+     "score": "2-1"
+    },
+    {
+     "date": "2026-02-21",
+     "home": "Millwall",
+     "away": "Portsmouth",
+     "score": "1-3"
+    },
+    {
+     "date": "2025-11-22",
+     "home": "Portsmouth",
+     "away": "Millwall",
+     "score": "3-1"
+    },
+    {
+     "date": "2025-04-05",
+     "home": "Millwall",
+     "away": "Portsmouth",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-01-28",
+     "home": "Portsmouth",
+     "away": "Millwall",
+     "score": "0-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Norwich|Charlton": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-10",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Norwich",
+   "away": "Charlton",
+   "exp": [
+    1.76,
+    1.02
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.6461,
+    "D": 0.2076,
+    "A": 0.1464,
+    "1X": 0.8536,
+    "X2": 0.3539,
+    "12": 0.7924,
+    "O1.5": 0.788,
+    "U1.5": 0.212,
+    "O2.5": 0.6037,
+    "U2.5": 0.3963,
+    "O3.5": 0.3211,
+    "U3.5": 0.6789,
+    "BTTS": 0.5579,
+    "NoBTTS": 0.4421
+   },
+   "odds": {
+    "H": 1.55,
+    "D": 4.29,
+    "A": 5.39,
+    "O2.5": 1.61,
+    "U2.5": 2.24
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "H",
+    "label": "Home win",
+    "p": 0.6461,
+    "fair_odds": 1.55,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.8536,
+     "fair_odds": 1.17,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6037,
+     "fair_odds": 1.66,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "DDDWD",
+   "form_away": "WLDDW",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Charlton",
+     "away": "Norwich",
+     "score": "1-3"
+    },
+    {
+     "date": "2026-03-21",
+     "home": "Charlton",
+     "away": "Norwich",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-12-26",
+     "home": "Norwich",
+     "away": "Charlton",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Watford|Wolves": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-12",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Watford",
+   "away": "Wolves",
+   "exp": [
+    1.19,
+    1.4
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.151,
+    "D": 0.2147,
+    "A": 0.6342,
+    "1X": 0.3658,
+    "X2": 0.849,
+    "12": 0.7853,
+    "O1.5": 0.7908,
+    "U1.5": 0.2092,
+    "O2.5": 0.5856,
+    "U2.5": 0.4144,
+    "O3.5": 0.3259,
+    "U3.5": 0.6741,
+    "BTTS": 0.5845,
+    "NoBTTS": 0.4155
+   },
+   "odds": {
+    "H": 4.74,
+    "D": 4.03,
+    "A": 1.65,
+    "O2.5": 1.64,
+    "U2.5": 2.18
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "A",
+    "label": "Away win",
+    "p": 0.6342,
+    "fair_odds": 1.58,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.849,
+     "fair_odds": 1.18,
+     "tier": "strong"
+    }
+   ],
+   "form_home": "LDLWD",
+   "form_away": "WWDLD",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Wolves",
+     "away": "Watford",
+     "score": "1-0"
+    },
+    {
+     "date": "2022-03-10",
+     "home": "Wolves",
+     "away": "Watford",
+     "score": "4-0"
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Watford",
+     "away": "Wolves",
+     "score": "0-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|West Brom|Preston": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-13",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "West Brom",
+   "away": "Preston",
+   "exp": [
+    1.51,
+    0.82
+   ],
+   "likely_score": "1-0",
+   "probs": {
+    "H": 0.6984,
+    "D": 0.193,
+    "A": 0.1086,
+    "1X": 0.8914,
+    "X2": 0.3016,
+    "12": 0.807,
+    "O1.5": 0.7098,
+    "U1.5": 0.2902,
+    "O2.5": 0.5709,
+    "U2.5": 0.4291,
+    "O3.5": 0.2358,
+    "U3.5": 0.7642,
+    "BTTS": 0.4809,
+    "NoBTTS": 0.5191
+   },
+   "odds": {
+    "H": 1.43,
+    "D": 4.55,
+    "A": 6.79,
+    "O2.5": 1.69,
+    "U2.5": 2.1
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "H",
+    "label": "Home win",
+    "p": 0.6984,
+    "fair_odds": 1.43,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.8914,
+     "fair_odds": 1.12,
+     "tier": "strong"
+    },
+    {
+     "market": "12",
+     "label": "Home or away (no draw)",
+     "p": 0.807,
+     "fair_odds": 1.24,
+     "tier": "strong"
+    }
+   ],
+   "form_home": "WDLWD",
+   "form_away": "DLLDD",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Preston",
+     "away": "West Brom",
+     "score": "1-1"
+    },
+    {
+     "date": "2026-04-18",
+     "home": "Preston",
+     "away": "West Brom",
+     "score": "0-2"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "West Brom",
+     "away": "Preston",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-01-01",
+     "home": "West Brom",
+     "away": "Preston",
+     "score": "3-1"
+    },
+    {
+     "date": "2024-11-30",
+     "home": "Preston",
+     "away": "West Brom",
+     "score": "1-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|AFC Wimbledon|Luton": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-14",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "AFC Wimbledon",
+   "away": "Luton",
+   "exp": [
+    1.11,
+    1.5
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.128,
+    "D": 0.191,
+    "A": 0.681,
+    "1X": 0.319,
+    "X2": 0.872,
+    "12": 0.809,
+    "O1.5": 0.7636,
+    "U1.5": 0.2364,
+    "O2.5": 0.6417,
+    "U2.5": 0.3583,
+    "O3.5": 0.2936,
+    "U3.5": 0.7064,
+    "BTTS": 0.553,
+    "NoBTTS": 0.447
+   },
+   "odds": {
+    "H": 5.95,
+    "D": 4.69,
+    "A": 1.45,
+    "O2.5": 1.5,
+    "U2.5": 2.46
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "A",
+    "label": "Away win",
+    "p": 0.681,
+    "fair_odds": 1.47,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.872,
+     "fair_odds": 1.15,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6417,
+     "fair_odds": 1.56,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "WDLLL",
+   "form_away": "DWLDW",
+   "h2h": [
+    {
+     "date": "2026-04-06",
+     "home": "AFC Wimbledon",
+     "away": "Luton",
+     "score": "0-3"
+    },
+    {
+     "date": "2025-08-01",
+     "home": "Luton",
+     "away": "AFC Wimbledon",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Barnsley|Burton": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-15",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Barnsley",
+   "away": "Burton",
+   "exp": [
+    1.75,
+    1.23
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.6032,
+    "D": 0.2163,
+    "A": 0.1805,
+    "1X": 0.8195,
+    "X2": 0.3968,
+    "12": 0.7837,
+    "O1.5": 0.8043,
+    "U1.5": 0.1957,
+    "O2.5": 0.6201,
+    "U2.5": 0.3799,
+    "O3.5": 0.3488,
+    "U3.5": 0.6512,
+    "BTTS": 0.5862,
+    "NoBTTS": 0.4138
+   },
+   "odds": {
+    "H": 1.64,
+    "D": 4.17,
+    "A": 4.5,
+    "O2.5": 1.53,
+    "U2.5": 2.38
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "H",
+    "label": "Home win",
+    "p": 0.6032,
+    "fair_odds": 1.66,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.8195,
+     "fair_odds": 1.22,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6201,
+     "fair_odds": 1.61,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "DDDLW",
+   "form_away": "WDLWD",
+   "h2h": [
+    {
+     "date": "2026-04-03",
+     "home": "Burton",
+     "away": "Barnsley",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-08-09",
+     "home": "Barnsley",
+     "away": "Burton",
+     "score": "3-2"
+    },
+    {
+     "date": "2025-02-01",
+     "home": "Barnsley",
+     "away": "Burton",
+     "score": "0-0"
+    },
+    {
+     "date": "2024-09-21",
+     "home": "Burton",
+     "away": "Barnsley",
+     "score": "1-2"
+    },
+    {
+     "date": "2024-04-01",
+     "home": "Burton",
+     "away": "Barnsley",
+     "score": "1-3"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Blackpool|Bradford": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-16",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Blackpool",
+   "away": "Bradford",
+   "exp": [
+    1.14,
+    1.11
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.245,
+    "D": 0.2746,
+    "A": 0.4804,
+    "1X": 0.5196,
+    "X2": 0.755,
+    "12": 0.7254,
+    "O1.5": 0.6865,
+    "U1.5": 0.3135,
+    "O2.5": 0.5202,
+    "U2.5": 0.4798,
+    "O3.5": 0.2149,
+    "U3.5": 0.7851,
+    "BTTS": 0.4957,
+    "NoBTTS": 0.5043
+   },
+   "odds": {
+    "H": 3.54,
+    "D": 3.53,
+    "A": 1.98,
+    "O2.5": 1.81,
+    "U2.5": 1.93
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.755,
+    "fair_odds": 1.32,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.7851,
+     "fair_odds": 1.27,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "DLLLD",
+   "form_away": "DDWWL",
+   "h2h": [
+    {
+     "date": "2026-01-04",
+     "home": "Blackpool",
+     "away": "Bradford",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-09-27",
+     "home": "Bradford",
+     "away": "Blackpool",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Bromley|Oxford": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-17",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Bromley",
+   "away": "Oxford",
+   "exp": [
+    1.2,
+    1.33
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.1757,
+    "D": 0.2426,
+    "A": 0.5816,
+    "1X": 0.4184,
+    "X2": 0.8243,
+    "12": 0.7574,
+    "O1.5": 0.7249,
+    "U1.5": 0.2751,
+    "O2.5": 0.5641,
+    "U2.5": 0.4359,
+    "O3.5": 0.2499,
+    "U3.5": 0.7501,
+    "BTTS": 0.5283,
+    "NoBTTS": 0.4717
+   },
+   "odds": {
+    "H": 4.57,
+    "D": 3.95,
+    "A": 1.67,
+    "O2.5": 1.67,
+    "U2.5": 2.1
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.8243,
+    "fair_odds": 1.21,
+    "tier": "strong"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.7501,
+     "fair_odds": 1.33,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "LDDLL",
+   "form_away": "DWLWL",
+   "h2h": [],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Cambridge|Doncaster": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-18",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Cambridge",
+   "away": "Doncaster",
+   "exp": [
+    1.39,
+    1.1
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.4799,
+    "D": 0.2934,
+    "A": 0.2267,
+    "1X": 0.7733,
+    "X2": 0.5201,
+    "12": 0.7066,
+    "O1.5": 0.7454,
+    "U1.5": 0.2546,
+    "O2.5": 0.4932,
+    "U2.5": 0.5068,
+    "O3.5": 0.2609,
+    "U3.5": 0.7391,
+    "BTTS": 0.532,
+    "NoBTTS": 0.468
+   },
+   "odds": {
+    "H": 2.07,
+    "D": 3.34,
+    "A": 3.46,
+    "O2.5": 1.94,
+    "U2.5": 1.79
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7733,
+    "fair_odds": 1.29,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "WWLWL",
+   "form_away": "WDWWW",
+   "h2h": [
+    {
+     "date": "2022-01-18",
+     "home": "Cambridge",
+     "away": "Doncaster",
+     "score": "3-1"
+    },
+    {
+     "date": "2021-10-26",
+     "home": "Doncaster",
+     "away": "Cambridge",
+     "score": "1-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Leyton Orient|Leicester": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-19",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Leyton Orient",
+   "away": "Leicester",
+   "exp": [
+    1.36,
+    1.39
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.2193,
+    "D": 0.2417,
+    "A": 0.539,
+    "1X": 0.461,
+    "X2": 0.7807,
+    "12": 0.7583,
+    "O1.5": 0.7639,
+    "U1.5": 0.2361,
+    "O2.5": 0.6572,
+    "U2.5": 0.3428,
+    "O3.5": 0.2949,
+    "U3.5": 0.7051,
+    "BTTS": 0.5547,
+    "NoBTTS": 0.4453
+   },
+   "odds": {
+    "H": 3.91,
+    "D": 3.97,
+    "A": 1.77,
+    "O2.5": 1.46,
+    "U2.5": 2.58
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.7807,
+    "fair_odds": 1.28,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6572,
+     "fair_odds": 1.52,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "WLLDL",
+   "form_away": "WLWLW",
+   "h2h": [],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Plymouth|Milton Keynes Dons": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-20",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Plymouth",
+   "away": "Milton Keynes Dons",
+   "exp": [
+    1.66,
+    1.44
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3951,
+    "D": 0.2543,
+    "A": 0.3507,
+    "1X": 0.6493,
+    "X2": 0.6049,
+    "12": 0.7457,
+    "O1.5": 0.8128,
+    "U1.5": 0.1872,
+    "O2.5": 0.5907,
+    "U2.5": 0.4093,
+    "O3.5": 0.3598,
+    "U3.5": 0.6402,
+    "BTTS": 0.5887,
+    "NoBTTS": 0.4113
+   },
+   "odds": {
+    "H": 2.38,
+    "D": 3.6,
+    "A": 2.67,
+    "O2.5": 1.63,
+    "U2.5": 2.18
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O1.5",
+    "label": "Over 1.5 goals",
+    "p": 0.8128,
+    "fair_odds": 1.23,
+    "tier": "strong"
+   },
+   "alternatives": [],
+   "form_home": "DDLDW",
+   "form_away": "DWDLW",
+   "h2h": [
+    {
+     "date": "2023-01-01",
+     "home": "Plymouth",
+     "away": "Milton Keynes Dons",
+     "score": "3-1"
+    },
+    {
+     "date": "2022-10-15",
+     "home": "Milton Keynes Dons",
+     "away": "Plymouth",
+     "score": "1-4"
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Plymouth",
+     "away": "Milton Keynes Dons",
+     "score": "0-5"
+    },
+    {
+     "date": "2021-12-08",
+     "home": "Milton Keynes Dons",
+     "away": "Plymouth",
+     "score": "1-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Sheffield Weds|Mansfield": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-21",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Sheffield Weds",
+   "away": "Mansfield",
+   "exp": [
+    1.36,
+    1.3
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3916,
+    "D": 0.2755,
+    "A": 0.3329,
+    "1X": 0.6671,
+    "X2": 0.6084,
+    "12": 0.7245,
+    "O1.5": 0.7408,
+    "U1.5": 0.2592,
+    "O2.5": 0.6092,
+    "U2.5": 0.3908,
+    "O3.5": 0.276,
+    "U3.5": 0.724,
+    "BTTS": 0.5404,
+    "NoBTTS": 0.4596
+   },
+   "odds": {
+    "H": 2.32,
+    "D": 3.64,
+    "A": 2.73,
+    "O2.5": 1.54,
+    "U2.5": 2.36
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O2.5",
+    "label": "Over 2.5 goals",
+    "p": 0.6092,
+    "fair_odds": 1.64,
+    "tier": "lean"
+   },
+   "alternatives": [],
+   "form_home": "LLLDD",
+   "form_away": "LLDDL",
+   "h2h": [],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Stockport|Huddersfield": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-22",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Stockport",
+   "away": "Huddersfield",
+   "exp": [
+    1.72,
+    1.08
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.4763,
+    "D": 0.2705,
+    "A": 0.2533,
+    "1X": 0.7467,
+    "X2": 0.5237,
+    "12": 0.7295,
+    "O1.5": 0.7924,
+    "U1.5": 0.2076,
+    "O2.5": 0.5297,
+    "U2.5": 0.4703,
+    "O3.5": 0.3287,
+    "U3.5": 0.6713,
+    "BTTS": 0.5653,
+    "NoBTTS": 0.4347
+   },
+   "odds": {
+    "H": 2.08,
+    "D": 3.39,
+    "A": 3.35,
+    "O2.5": 1.81,
+    "U2.5": 1.92
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7467,
+    "fair_odds": 1.34,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "LWDWW",
+   "form_away": "WWWWD",
+   "h2h": [
+    {
+     "date": "2026-01-10",
+     "home": "Stockport",
+     "away": "Huddersfield",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-10-04",
+     "home": "Huddersfield",
+     "away": "Stockport",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-04-21",
+     "home": "Stockport",
+     "away": "Huddersfield",
+     "score": "2-1"
+    },
+    {
+     "date": "2024-12-26",
+     "home": "Huddersfield",
+     "away": "Stockport",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Wigan|Notts County": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-23",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Wigan",
+   "away": "Notts County",
+   "exp": [
+    1.09,
+    1.21
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3263,
+    "D": 0.2953,
+    "A": 0.3784,
+    "1X": 0.6216,
+    "X2": 0.6737,
+    "12": 0.7047,
+    "O1.5": 0.7295,
+    "U1.5": 0.2705,
+    "O2.5": 0.484,
+    "U2.5": 0.516,
+    "O3.5": 0.2427,
+    "U3.5": 0.7573,
+    "BTTS": 0.5183,
+    "NoBTTS": 0.4817
+   },
+   "odds": {
+    "H": 2.92,
+    "D": 3.33,
+    "A": 2.33,
+    "O2.5": 2.01,
+    "U2.5": 1.74
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.6737,
+    "fair_odds": 1.48,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.7573,
+     "fair_odds": 1.32,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "DDWDL",
+   "form_away": "DWWWW",
+   "h2h": [],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Wycombe|Stevenage": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-24",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Wycombe",
+   "away": "Stevenage",
+   "exp": [
+    1.28,
+    0.92
+   ],
+   "likely_score": "1-0",
+   "probs": {
+    "H": 0.5072,
+    "D": 0.2696,
+    "A": 0.2231,
+    "1X": 0.7769,
+    "X2": 0.4928,
+    "12": 0.7304,
+    "O1.5": 0.6981,
+    "U1.5": 0.3019,
+    "O2.5": 0.5167,
+    "U2.5": 0.4833,
+    "O3.5": 0.219,
+    "U3.5": 0.781,
+    "BTTS": 0.4916,
+    "NoBTTS": 0.5084
+   },
+   "odds": {
+    "H": 1.85,
+    "D": 3.56,
+    "A": 3.99,
+    "O2.5": 1.87,
+    "U2.5": 1.85
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7769,
+    "fair_odds": 1.29,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.781,
+     "fair_odds": 1.28,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "DDWLL",
+   "form_away": "DLDLL",
+   "h2h": [
+    {
+     "date": "2026-02-21",
+     "home": "Wycombe",
+     "away": "Stevenage",
+     "score": "3-1"
+    },
+    {
+     "date": "2025-08-30",
+     "home": "Stevenage",
+     "away": "Wycombe",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-04-12",
+     "home": "Wycombe",
+     "away": "Stevenage",
+     "score": "1-0"
+    },
+    {
+     "date": "2024-12-26",
+     "home": "Stevenage",
+     "away": "Wycombe",
+     "score": "0-3"
+    },
+    {
+     "date": "2024-02-24",
+     "home": "Stevenage",
+     "away": "Wycombe",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Accrington|Rotherham": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-25",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Accrington",
+   "away": "Rotherham",
+   "exp": [
+    1.42,
+    1.14
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.4721,
+    "D": 0.292,
+    "A": 0.2359,
+    "1X": 0.7641,
+    "X2": 0.5279,
+    "12": 0.708,
+    "O1.5": 0.7498,
+    "U1.5": 0.2502,
+    "O2.5": 0.4933,
+    "U2.5": 0.5067,
+    "O3.5": 0.289,
+    "U3.5": 0.711,
+    "BTTS": 0.5494,
+    "NoBTTS": 0.4506
+   },
+   "odds": {
+    "H": 1.98,
+    "D": 3.43,
+    "A": 3.52,
+    "O2.5": 1.86,
+    "U2.5": 1.85
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7641,
+    "fair_odds": 1.31,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "DLWWL",
+   "form_away": "WLLLL",
+   "h2h": [
+    {
+     "date": "2022-02-05",
+     "home": "Rotherham",
+     "away": "Accrington",
+     "score": "1-0"
+    },
+    {
+     "date": "2021-12-26",
+     "home": "Accrington",
+     "away": "Rotherham",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Colchester|Crawley Town": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-26",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Colchester",
+   "away": "Crawley Town",
+   "exp": [
+    1.51,
+    0.98
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.4872,
+    "D": 0.2715,
+    "A": 0.2413,
+    "1X": 0.7587,
+    "X2": 0.5128,
+    "12": 0.7285,
+    "O1.5": 0.7143,
+    "U1.5": 0.2857,
+    "O2.5": 0.4944,
+    "U2.5": 0.5056,
+    "O3.5": 0.2547,
+    "U3.5": 0.7453,
+    "BTTS": 0.5141,
+    "NoBTTS": 0.4859
+   },
+   "odds": {
+    "H": 1.95,
+    "D": 3.46,
+    "A": 3.62,
+    "O2.5": 1.81,
+    "U2.5": 1.9
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7587,
+    "fair_odds": 1.32,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "LLWLL",
+   "form_away": "LWDLD",
+   "h2h": [
+    {
+     "date": "2026-03-13",
+     "home": "Colchester",
+     "away": "Crawley Town",
+     "score": "0-0"
+    },
+    {
+     "date": "2025-12-26",
+     "home": "Crawley Town",
+     "away": "Colchester",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-04-13",
+     "home": "Crawley Town",
+     "away": "Colchester",
+     "score": "2-3"
+    },
+    {
+     "date": "2023-12-09",
+     "home": "Colchester",
+     "away": "Crawley Town",
+     "score": "1-2"
+    },
+    {
+     "date": "2023-04-18",
+     "home": "Crawley Town",
+     "away": "Colchester",
+     "score": "0-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Crewe|Tranmere": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-27",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Crewe",
+   "away": "Tranmere",
+   "exp": [
+    1.52,
+    1.12
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3506,
+    "D": 0.2604,
+    "A": 0.389,
+    "1X": 0.611,
+    "X2": 0.6494,
+    "12": 0.7396,
+    "O1.5": 0.7775,
+    "U1.5": 0.2225,
+    "O2.5": 0.5564,
+    "U2.5": 0.4436,
+    "O3.5": 0.3049,
+    "U3.5": 0.6951,
+    "BTTS": 0.5648,
+    "NoBTTS": 0.4352
+   },
+   "odds": {
+    "H": 2.65,
+    "D": 3.5,
+    "A": 2.4,
+    "O2.5": 1.71,
+    "U2.5": 2.03
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.6494,
+    "fair_odds": 1.54,
+    "tier": "lean"
+   },
+   "alternatives": [],
+   "form_home": "LWLDD",
+   "form_away": "WWWDW",
+   "h2h": [
+    {
+     "date": "2026-02-28",
+     "home": "Crewe",
+     "away": "Tranmere",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-12-13",
+     "home": "Tranmere",
+     "away": "Crewe",
+     "score": "1-4"
+    },
+    {
+     "date": "2025-04-26",
+     "home": "Tranmere",
+     "away": "Crewe",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-10-26",
+     "home": "Crewe",
+     "away": "Tranmere",
+     "score": "3-1"
+    },
+    {
+     "date": "2024-02-03",
+     "home": "Tranmere",
+     "away": "Crewe",
+     "score": "0-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Gillingham|Barnet": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-28",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Gillingham",
+   "away": "Barnet",
+   "exp": [
+    1.07,
+    1.5
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.259,
+    "D": 0.2619,
+    "A": 0.4791,
+    "1X": 0.5209,
+    "X2": 0.741,
+    "12": 0.7381,
+    "O1.5": 0.7604,
+    "U1.5": 0.2396,
+    "O2.5": 0.5608,
+    "U2.5": 0.4392,
+    "O3.5": 0.2809,
+    "U3.5": 0.7191,
+    "BTTS": 0.5297,
+    "NoBTTS": 0.4703
+   },
+   "odds": {
+    "H": 3.45,
+    "D": 3.6,
+    "A": 1.96,
+    "O2.5": 1.73,
+    "U2.5": 2.0
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.741,
+    "fair_odds": 1.35,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "WWLWD",
+   "form_away": "LWWDW",
+   "h2h": [
+    {
+     "date": "2026-04-25",
+     "home": "Barnet",
+     "away": "Gillingham",
+     "score": "6-2"
+    },
+    {
+     "date": "2025-11-22",
+     "home": "Gillingham",
+     "away": "Barnet",
+     "score": "1-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Grimsby|Oldham": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-29",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Grimsby",
+   "away": "Oldham",
+   "exp": [
+    1.44,
+    1.04
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.569,
+    "D": 0.2503,
+    "A": 0.1807,
+    "1X": 0.8193,
+    "X2": 0.431,
+    "12": 0.7497,
+    "O1.5": 0.7496,
+    "U1.5": 0.2504,
+    "O2.5": 0.6113,
+    "U2.5": 0.3887,
+    "O3.5": 0.2763,
+    "U3.5": 0.7237,
+    "BTTS": 0.5425,
+    "NoBTTS": 0.4575
+   },
+   "odds": {
+    "H": 1.72,
+    "D": 3.93,
+    "A": 4.14,
+    "O2.5": 1.56,
+    "U2.5": 2.28
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.8193,
+    "fair_odds": 1.22,
+    "tier": "strong"
+   },
+   "alternatives": [
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6113,
+     "fair_odds": 1.64,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "WWLDD",
+   "form_away": "LDWDW",
+   "h2h": [
+    {
+     "date": "2026-03-14",
+     "home": "Oldham",
+     "away": "Grimsby",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-12-26",
+     "home": "Grimsby",
+     "away": "Oldham",
+     "score": "0-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Newport County|Shrewsbury": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-30",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Newport County",
+   "away": "Shrewsbury",
+   "exp": [
+    1.58,
+    1.07
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.4819,
+    "D": 0.2873,
+    "A": 0.2308,
+    "1X": 0.7692,
+    "X2": 0.5181,
+    "12": 0.7127,
+    "O1.5": 0.765,
+    "U1.5": 0.235,
+    "O2.5": 0.4605,
+    "U2.5": 0.5395,
+    "O3.5": 0.3082,
+    "U3.5": 0.6918,
+    "BTTS": 0.5544,
+    "NoBTTS": 0.4456
+   },
+   "odds": {
+    "H": 1.91,
+    "D": 3.42,
+    "A": 3.81,
+    "O2.5": 1.99,
+    "U2.5": 1.75
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7692,
+    "fair_odds": 1.3,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "LDDDW",
+   "form_away": "LLLWL",
+   "h2h": [
+    {
+     "date": "2026-03-28",
+     "home": "Newport County",
+     "away": "Shrewsbury",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-11-15",
+     "home": "Shrewsbury",
+     "away": "Newport County",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Northampton|Cheltenham": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-31",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Northampton",
+   "away": "Cheltenham",
+   "exp": [
+    1.4,
+    1.13
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.508,
+    "D": 0.2675,
+    "A": 0.2245,
+    "1X": 0.7755,
+    "X2": 0.492,
+    "12": 0.7325,
+    "O1.5": 0.7305,
+    "U1.5": 0.2695,
+    "O2.5": 0.4943,
+    "U2.5": 0.5057,
+    "O3.5": 0.261,
+    "U3.5": 0.739,
+    "BTTS": 0.5386,
+    "NoBTTS": 0.4614
+   },
+   "odds": {
+    "H": 1.95,
+    "D": 3.45,
+    "A": 3.62,
+    "O2.5": 1.86,
+    "U2.5": 1.84
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.7755,
+    "fair_odds": 1.29,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "LLLDL",
+   "form_away": "WLWLD",
+   "h2h": [
+    {
+     "date": "2024-01-01",
+     "home": "Northampton",
+     "away": "Cheltenham",
+     "score": "1-0"
+    },
+    {
+     "date": "2023-08-26",
+     "home": "Cheltenham",
+     "away": "Northampton",
+     "score": "0-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Port Vale|Bristol Rvs": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-32",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Port Vale",
+   "away": "Bristol Rvs",
+   "exp": [
+    1.43,
+    1.0
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.5142,
+    "D": 0.2707,
+    "A": 0.215,
+    "1X": 0.785,
+    "X2": 0.4858,
+    "12": 0.7293,
+    "O1.5": 0.7527,
+    "U1.5": 0.2473,
+    "O2.5": 0.4807,
+    "U2.5": 0.5193,
+    "O3.5": 0.2781,
+    "U3.5": 0.7219,
+    "BTTS": 0.5288,
+    "NoBTTS": 0.4712
+   },
+   "odds": {
+    "H": 1.79,
+    "D": 3.5,
+    "A": 4.3,
+    "O2.5": 2.0,
+    "U2.5": 1.74
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.785,
+    "fair_odds": 1.27,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "WWLWD",
+   "form_away": "LDLLL",
+   "h2h": [
+    {
+     "date": "2024-03-29",
+     "home": "Port Vale",
+     "away": "Bristol Rvs",
+     "score": "2-0"
+    },
+    {
+     "date": "2023-10-03",
+     "home": "Bristol Rvs",
+     "away": "Port Vale",
+     "score": "3-0"
+    },
+    {
+     "date": "2023-04-22",
+     "home": "Port Vale",
+     "away": "Bristol Rvs",
+     "score": "2-0"
+    },
+    {
+     "date": "2022-12-10",
+     "home": "Bristol Rvs",
+     "away": "Port Vale",
+     "score": "1-0"
+    },
+    {
+     "date": "2022-04-18",
+     "home": "Port Vale",
+     "away": "Bristol Rvs",
+     "score": "1-3"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Rochdale|Salford": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-33",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Rochdale",
+   "away": "Salford",
+   "exp": [
+    1.39,
+    1.21
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.2379,
+    "D": 0.2653,
+    "A": 0.4968,
+    "1X": 0.5032,
+    "X2": 0.7621,
+    "12": 0.7347,
+    "O1.5": 0.7681,
+    "U1.5": 0.2319,
+    "O2.5": 0.6082,
+    "U2.5": 0.3918,
+    "O3.5": 0.2942,
+    "U3.5": 0.7058,
+    "BTTS": 0.5609,
+    "NoBTTS": 0.4391
+   },
+   "odds": {
+    "H": 3.44,
+    "D": 3.81,
+    "A": 1.9,
+    "O2.5": 1.57,
+    "U2.5": 2.27
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.7621,
+    "fair_odds": 1.31,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6082,
+     "fair_odds": 1.64,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "WWLWW",
+   "form_away": "LLWDD",
+   "h2h": [
+    {
+     "date": "2023-02-04",
+     "home": "Salford",
+     "away": "Rochdale",
+     "score": "2-1"
+    },
+    {
+     "date": "2022-11-08",
+     "home": "Rochdale",
+     "away": "Salford",
+     "score": "1-0"
+    },
+    {
+     "date": "2022-03-15",
+     "home": "Rochdale",
+     "away": "Salford",
+     "score": "1-1"
+    },
+    {
+     "date": "2021-10-19",
+     "home": "Salford",
+     "away": "Rochdale",
+     "score": "0-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Swindon|Exeter": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-34",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Swindon",
+   "away": "Exeter",
+   "exp": [
+    1.37,
+    1.08
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3544,
+    "D": 0.3038,
+    "A": 0.3418,
+    "1X": 0.6582,
+    "X2": 0.6456,
+    "12": 0.6962,
+    "O1.5": 0.7073,
+    "U1.5": 0.2927,
+    "O2.5": 0.456,
+    "U2.5": 0.544,
+    "O3.5": 0.2382,
+    "U3.5": 0.7618,
+    "BTTS": 0.5029,
+    "NoBTTS": 0.4971
+   },
+   "odds": {
+    "H": 2.57,
+    "D": 3.19,
+    "A": 2.67,
+    "O2.5": 2.01,
+    "U2.5": 1.72
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.6456,
+    "fair_odds": 1.55,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "U3.5",
+     "label": "Under 3.5 goals",
+     "p": 0.7618,
+     "fair_odds": 1.31,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "LLLDW",
+   "form_away": "DLWDL",
+   "h2h": [
+    {
+     "date": "2022-03-08",
+     "home": "Exeter",
+     "away": "Swindon",
+     "score": "3-1"
+    },
+    {
+     "date": "2022-02-05",
+     "home": "Swindon",
+     "away": "Exeter",
+     "score": "1-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Walsall|Chesterfield": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-35",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "Walsall",
+   "away": "Chesterfield",
+   "exp": [
+    1.39,
+    1.36
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3787,
+    "D": 0.2604,
+    "A": 0.361,
+    "1X": 0.639,
+    "X2": 0.6213,
+    "12": 0.7396,
+    "O1.5": 0.779,
+    "U1.5": 0.221,
+    "O2.5": 0.6416,
+    "U2.5": 0.3584,
+    "O3.5": 0.3039,
+    "U3.5": 0.6961,
+    "BTTS": 0.5624,
+    "NoBTTS": 0.4376
+   },
+   "odds": {
+    "H": 2.53,
+    "D": 3.65,
+    "A": 2.46,
+    "O2.5": 1.51,
+    "U2.5": 2.42
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O2.5",
+    "label": "Over 2.5 goals",
+    "p": 0.6416,
+    "fair_odds": 1.56,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.6213,
+     "fair_odds": 1.61,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "DLWLW",
+   "form_away": "WWWLW",
+   "h2h": [
+    {
+     "date": "2026-01-31",
+     "home": "Chesterfield",
+     "away": "Walsall",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-09-06",
+     "home": "Walsall",
+     "away": "Chesterfield",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-02-15",
+     "home": "Walsall",
+     "away": "Chesterfield",
+     "score": "3-1"
+    },
+    {
+     "date": "2024-10-05",
+     "home": "Chesterfield",
+     "away": "Walsall",
+     "score": "2-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|York|Fleetwood Town": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E3-36",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "div": "E3",
+   "league": "England League Two",
+   "home": "York",
+   "away": "Fleetwood Town",
+   "exp": [
+    1.75,
+    1.01
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.4569,
+    "D": 0.2658,
+    "A": 0.2773,
+    "1X": 0.7227,
+    "X2": 0.5431,
+    "12": 0.7342,
+    "O1.5": 0.7942,
+    "U1.5": 0.2058,
+    "O2.5": 0.6217,
+    "U2.5": 0.3783,
+    "O3.5": 0.3182,
+    "U3.5": 0.6818,
+    "BTTS": 0.5644,
+    "NoBTTS": 0.4356
+   },
+   "odds": {
+    "H": 2.05,
+    "D": 3.63,
+    "A": 3.19,
+    "O2.5": 1.56,
+    "U2.5": 2.28
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O2.5",
+    "label": "Over 2.5 goals",
+    "p": 0.6217,
+    "fair_odds": 1.61,
+    "tier": "lean"
+   },
+   "alternatives": [],
+   "form_home": "LWLWL",
+   "form_away": "DWWWD",
+   "h2h": [],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Birmingham|Cardiff": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-39",
+   "date": "2026-12-29",
+   "time": "20:00",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Birmingham",
+   "away": "Cardiff",
+   "exp": [
+    1.74,
+    1.14
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.5355,
+    "D": 0.2302,
+    "A": 0.2343,
+    "1X": 0.7657,
+    "X2": 0.4645,
+    "12": 0.7698,
+    "O1.5": 0.7991,
+    "U1.5": 0.2009,
+    "O2.5": 0.727,
+    "U2.5": 0.273,
+    "O3.5": 0.3393,
+    "U3.5": 0.6607,
+    "BTTS": 0.5854,
+    "NoBTTS": 0.4146
+   },
+   "odds": {
+    "H": 1.87,
+    "D": 4.14,
+    "A": 3.47,
+    "O2.5": 1.33,
+    "U2.5": 3.16
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O2.5",
+    "label": "Over 2.5 goals",
+    "p": 0.727,
+    "fair_odds": 1.38,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.7657,
+     "fair_odds": 1.31,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "LDWLW",
+   "form_away": "WDWWL",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Cardiff",
+     "away": "Birmingham",
+     "score": "1-0"
+    },
+    {
+     "date": "2024-04-10",
+     "home": "Birmingham",
+     "away": "Cardiff",
+     "score": "0-1"
+    },
+    {
+     "date": "2023-12-13",
+     "home": "Cardiff",
+     "away": "Birmingham",
+     "score": "0-1"
+    },
+    {
+     "date": "2023-02-14",
+     "home": "Birmingham",
+     "away": "Cardiff",
+     "score": "0-2"
+    },
+    {
+     "date": "2022-08-13",
+     "home": "Cardiff",
+     "away": "Birmingham",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Reading|Peterboro": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E2-40",
+   "date": "2026-12-29",
+   "time": "20:00",
+   "div": "E2",
+   "league": "England League One",
+   "home": "Reading",
+   "away": "Peterboro",
+   "exp": [
+    1.95,
+    1.26
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.6307,
+    "D": 0.2197,
+    "A": 0.1496,
+    "1X": 0.8504,
+    "X2": 0.3693,
+    "12": 0.7803,
+    "O1.5": 0.8418,
+    "U1.5": 0.1582,
+    "O2.5": 0.6253,
+    "U2.5": 0.3747,
+    "O3.5": 0.4042,
+    "U3.5": 0.5958,
+    "BTTS": 0.6114,
+    "NoBTTS": 0.3886
+   },
+   "odds": {
+    "H": 1.52,
+    "D": 4.34,
+    "A": 5.36,
+    "O2.5": 1.54,
+    "U2.5": 2.36
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "H",
+    "label": "Home win",
+    "p": 0.6307,
+    "fair_odds": 1.59,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.8504,
+     "fair_odds": 1.18,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6253,
+     "fair_odds": 1.6,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "WLWWW",
+   "form_away": "DDLDW",
+   "h2h": [
+    {
+     "date": "2025-12-29",
+     "home": "Peterboro",
+     "away": "Reading",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-12-09",
+     "home": "Reading",
+     "away": "Peterboro",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-03-29",
+     "home": "Reading",
+     "away": "Peterboro",
+     "score": "3-1"
+    },
+    {
+     "date": "2024-11-23",
+     "home": "Peterboro",
+     "away": "Reading",
+     "score": "1-2"
+    },
+    {
+     "date": "2023-12-26",
+     "home": "Peterboro",
+     "away": "Reading",
+     "score": "2-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Everton|Man City": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E0-41",
+   "date": "2026-12-29",
+   "time": "20:15",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Everton",
+   "away": "Man City",
+   "exp": [
+    0.91,
+    1.77
+   ],
+   "likely_score": "0-1",
+   "probs": {
+    "H": 0.1621,
+    "D": 0.2103,
+    "A": 0.6276,
+    "1X": 0.3724,
+    "X2": 0.8379,
+    "12": 0.7897,
+    "O1.5": 0.7629,
+    "U1.5": 0.2371,
+    "O2.5": 0.6145,
+    "U2.5": 0.3855,
+    "O3.5": 0.2946,
+    "U3.5": 0.7054,
+    "BTTS": 0.5336,
+    "NoBTTS": 0.4664
+   },
+   "odds": {
+    "H": 5.04,
+    "D": 4.24,
+    "A": 1.59,
+    "O2.5": 1.55,
+    "U2.5": 2.36
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "A",
+    "label": "Away win",
+    "p": 0.6276,
+    "fair_odds": 1.59,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.8379,
+     "fair_odds": 1.19,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6145,
+     "fair_odds": 1.63,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "LDLLL",
+   "form_away": "WDDWW",
+   "h2h": [
+    {
+     "date": "2026-05-04",
+     "home": "Everton",
+     "away": "Man City",
+     "score": "3-3"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "Man City",
+     "away": "Everton",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-04-19",
+     "home": "Everton",
+     "away": "Man City",
+     "score": "0-2"
+    },
+    {
+     "date": "2024-12-26",
+     "home": "Man City",
+     "away": "Everton",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-02-10",
+     "home": "Man City",
+     "away": "Everton",
+     "score": "2-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Southampton|West Ham": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-E1-42",
+   "date": "2026-12-29",
+   "time": "20:15",
+   "div": "E1",
+   "league": "England Championship",
+   "home": "Southampton",
+   "away": "West Ham",
+   "exp": [
+    1.66,
+    1.55
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3699,
+    "D": 0.2662,
+    "A": 0.364,
+    "1X": 0.636,
+    "X2": 0.6301,
+    "12": 0.7338,
+    "O1.5": 0.8139,
+    "U1.5": 0.1861,
+    "O2.5": 0.6199,
+    "U2.5": 0.3801,
+    "O3.5": 0.3546,
+    "U3.5": 0.6454,
+    "BTTS": 0.6085,
+    "NoBTTS": 0.3915
+   },
+   "odds": {
+    "H": 2.51,
+    "D": 3.69,
+    "A": 2.52,
+    "O2.5": 1.54,
+    "U2.5": 2.39
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O2.5",
+    "label": "Over 2.5 goals",
+    "p": 0.6199,
+    "fair_odds": 1.61,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "BTTS",
+     "label": "Both teams to score",
+     "p": 0.6085,
+     "fair_odds": 1.64,
+     "tier": "lean"
+    },
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.6301,
+     "fair_odds": 1.59,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "LDLWL",
+   "form_away": "DLWWD",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "West Ham",
+     "away": "Southampton",
+     "score": "2-3"
+    },
+    {
+     "date": "2025-04-19",
+     "home": "West Ham",
+     "away": "Southampton",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-12-26",
+     "home": "Southampton",
+     "away": "West Ham",
+     "score": "0-1"
+    },
+    {
+     "date": "2023-04-02",
+     "home": "West Ham",
+     "away": "Southampton",
+     "score": "1-0"
+    },
+    {
+     "date": "2022-10-16",
+     "home": "Southampton",
+     "away": "West Ham",
+     "score": "1-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-29|Benfica|Sp Lisbon": {
+  "sport": "football",
+  "date": "2026-12-29",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261229-P1-43",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "div": "P1",
+   "league": "Portugal Primeira Liga",
+   "home": "Benfica",
+   "away": "Sp Lisbon",
+   "exp": [
+    1.76,
+    1.44
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.5712,
+    "D": 0.2518,
+    "A": 0.1769,
+    "1X": 0.8231,
+    "X2": 0.4288,
+    "12": 0.7482,
+    "O1.5": 0.8618,
+    "U1.5": 0.1382,
+    "O2.5": 0.6197,
+    "U2.5": 0.3803,
+    "O3.5": 0.4367,
+    "U3.5": 0.5633,
+    "BTTS": 0.6487,
+    "NoBTTS": 0.3513
+   },
+   "odds": {
+    "H": 1.68,
+    "D": 3.89,
+    "A": 4.48,
+    "O2.5": 1.56,
+    "U2.5": 2.32
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.8231,
+    "fair_odds": 1.21,
+    "tier": "strong"
+   },
+   "alternatives": [
+    {
+     "market": "BTTS",
+     "label": "Both teams to score",
+     "p": 0.6487,
+     "fair_odds": 1.54,
+     "tier": "lean"
+    },
+    {
+     "market": "O1.5",
+     "label": "Over 1.5 goals",
+     "p": 0.8618,
+     "fair_odds": 1.16,
+     "tier": "strong"
+    }
+   ],
+   "form_home": "WWWWW",
+   "form_away": "WLWWW",
+   "h2h": [
+    {
+     "date": "2026-04-19",
+     "home": "Sp Lisbon",
+     "away": "Benfica",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-12-05",
+     "home": "Benfica",
+     "away": "Sp Lisbon",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-05-10",
+     "home": "Benfica",
+     "away": "Sp Lisbon",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-12-29",
+     "home": "Sp Lisbon",
+     "away": "Benfica",
+     "score": "1-0"
+    },
+    {
+     "date": "2024-04-06",
+     "home": "Sp Lisbon",
+     "away": "Benfica",
+     "score": "2-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Coventry|Brentford": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-E0-44",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Coventry",
+   "away": "Brentford",
+   "exp": [
+    1.34,
+    1.68
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.1976,
+    "D": 0.2575,
+    "A": 0.5449,
+    "1X": 0.4551,
+    "X2": 0.8024,
+    "12": 0.7425,
+    "O1.5": 0.7869,
+    "U1.5": 0.2131,
+    "O2.5": 0.6024,
+    "U2.5": 0.3976,
+    "O3.5": 0.3233,
+    "U3.5": 0.6767,
+    "BTTS": 0.5799,
+    "NoBTTS": 0.4201
+   },
+   "odds": {
+    "H": 4.19,
+    "D": 3.93,
+    "A": 1.75,
+    "O2.5": 1.57,
+    "U2.5": 2.3
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.8024,
+    "fair_odds": 1.25,
+    "tier": "strong"
+   },
+   "alternatives": [
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6024,
+     "fair_odds": 1.66,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "WLLDL",
+   "form_away": "DDWLD",
+   "h2h": [],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Crystal Palace|Bournemouth": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-E0-45",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "exp": [
+    1.37,
+    1.37
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.2242,
+    "D": 0.251,
+    "A": 0.5248,
+    "1X": 0.4752,
+    "X2": 0.7758,
+    "12": 0.749,
+    "O1.5": 0.7766,
+    "U1.5": 0.2234,
+    "O2.5": 0.5928,
+    "U2.5": 0.4072,
+    "O3.5": 0.31,
+    "U3.5": 0.69,
+    "BTTS": 0.5663,
+    "NoBTTS": 0.4337
+   },
+   "odds": {
+    "H": 3.46,
+    "D": 3.69,
+    "A": 1.98,
+    "O2.5": 1.63,
+    "U2.5": 2.19
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.7758,
+    "fair_odds": 1.29,
+    "tier": "solid"
+   },
+   "alternatives": [],
+   "form_home": "LDWDD",
+   "form_away": "DLLDL",
+   "h2h": [
+    {
+     "date": "2026-05-03",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "score": "3-0"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "score": "3-3"
+    },
+    {
+     "date": "2025-04-19",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "score": "0-0"
+    },
+    {
+     "date": "2024-12-26",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "score": "0-0"
+    },
+    {
+     "date": "2024-04-02",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "score": "1-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Fulham|Arsenal": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-E0-46",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "exp": [
+    0.88,
+    1.7
+   ],
+   "likely_score": "0-1",
+   "probs": {
+    "H": 0.1232,
+    "D": 0.2142,
+    "A": 0.6626,
+    "1X": 0.3374,
+    "X2": 0.8768,
+    "12": 0.7858,
+    "O1.5": 0.7342,
+    "U1.5": 0.2658,
+    "O2.5": 0.5344,
+    "U2.5": 0.4656,
+    "O3.5": 0.2646,
+    "U3.5": 0.7354,
+    "BTTS": 0.5208,
+    "NoBTTS": 0.4792
+   },
+   "odds": {
+    "H": 6.32,
+    "D": 4.36,
+    "A": 1.47,
+    "O2.5": 1.72,
+    "U2.5": 2.04
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "A",
+    "label": "Away win",
+    "p": 0.6626,
+    "fair_odds": 1.51,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.8768,
+     "fair_odds": 1.14,
+     "tier": "strong"
+    }
+   ],
+   "form_home": "DDLLL",
+   "form_away": "DDWWD",
+   "h2h": [
+    {
+     "date": "2026-05-02",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "score": "3-0"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-04-01",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "score": "2-1"
+    },
+    {
+     "date": "2024-12-08",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "score": "1-1"
+    },
+    {
+     "date": "2023-12-31",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "score": "2-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Man United|Sunderland": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-E0-47",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Man United",
+   "away": "Sunderland",
+   "exp": [
+    1.61,
+    0.99
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.6434,
+    "D": 0.2165,
+    "A": 0.1401,
+    "1X": 0.8599,
+    "X2": 0.3566,
+    "12": 0.7835,
+    "O1.5": 0.7737,
+    "U1.5": 0.2263,
+    "O2.5": 0.5902,
+    "U2.5": 0.4098,
+    "O3.5": 0.302,
+    "U3.5": 0.698,
+    "BTTS": 0.5546,
+    "NoBTTS": 0.4454
+   },
+   "odds": {
+    "H": 1.55,
+    "D": 4.29,
+    "A": 5.36,
+    "O2.5": 1.64,
+    "U2.5": 2.18
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "H",
+    "label": "Home win",
+    "p": 0.6434,
+    "fair_odds": 1.55,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.8599,
+     "fair_odds": 1.16,
+     "tier": "strong"
+    }
+   ],
+   "form_home": "LWLLW",
+   "form_away": "LWDDW",
+   "h2h": [
+    {
+     "date": "2026-05-09",
+     "home": "Sunderland",
+     "away": "Man United",
+     "score": "0-0"
+    },
+    {
+     "date": "2025-10-04",
+     "home": "Man United",
+     "away": "Sunderland",
+     "score": "2-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Dundee United|Celtic": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-SC0-50",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "div": "SC0",
+   "league": "Scotland Premiership",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "exp": [
+    0.97,
+    2.18
+   ],
+   "likely_score": "0-2",
+   "probs": {
+    "H": 0.164,
+    "D": 0.1903,
+    "A": 0.6457,
+    "1X": 0.3543,
+    "X2": 0.836,
+    "12": 0.8097,
+    "O1.5": 0.8163,
+    "U1.5": 0.1837,
+    "O2.5": 0.7253,
+    "U2.5": 0.2747,
+    "O3.5": 0.3679,
+    "U3.5": 0.6321,
+    "BTTS": 0.5569,
+    "NoBTTS": 0.4431
+   },
+   "odds": {
+    "H": 5.26,
+    "D": 4.68,
+    "A": 1.5,
+    "O2.5": 1.34,
+    "U2.5": 3.08
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "A",
+    "label": "Away win",
+    "p": 0.6457,
+    "fair_odds": 1.55,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.836,
+     "fair_odds": 1.2,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.7253,
+     "fair_odds": 1.38,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "LWLWW",
+   "form_away": "LWWWD",
+   "h2h": [
+    {
+     "date": "2026-10-28",
+     "home": "Celtic",
+     "away": "Dundee United",
+     "score": "2-2"
+    },
+    {
+     "date": "2026-03-22",
+     "home": "Dundee United",
+     "away": "Celtic",
+     "score": "2-0"
+    },
+    {
+     "date": "2026-01-10",
+     "home": "Celtic",
+     "away": "Dundee United",
+     "score": "4-0"
+    },
+    {
+     "date": "2025-12-17",
+     "home": "Dundee United",
+     "away": "Celtic",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-04-26",
+     "home": "Dundee United",
+     "away": "Celtic",
+     "score": "0-5"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Hibernian|St Mirren": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-SC0-51",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "div": "SC0",
+   "league": "Scotland Premiership",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "exp": [
+    1.69,
+    0.94
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.5854,
+    "D": 0.2356,
+    "A": 0.1789,
+    "1X": 0.8211,
+    "X2": 0.4146,
+    "12": 0.7644,
+    "O1.5": 0.7485,
+    "U1.5": 0.2515,
+    "O2.5": 0.5518,
+    "U2.5": 0.4482,
+    "O3.5": 0.2911,
+    "U3.5": 0.7089,
+    "BTTS": 0.5366,
+    "NoBTTS": 0.4634
+   },
+   "odds": {
+    "H": 1.67,
+    "D": 3.92,
+    "A": 4.49,
+    "O2.5": 1.65,
+    "U2.5": 2.14
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "1X",
+    "label": "Home or draw",
+    "p": 0.8211,
+    "fair_odds": 1.22,
+    "tier": "strong"
+   },
+   "alternatives": [],
+   "form_home": "LWLDL",
+   "form_away": "WLWDL",
+   "h2h": [
+    {
+     "date": "2026-10-28",
+     "home": "St Mirren",
+     "away": "Hibernian",
+     "score": "1-1"
+    },
+    {
+     "date": "2026-02-14",
+     "home": "Hibernian",
+     "away": "St Mirren",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-11-08",
+     "home": "St Mirren",
+     "away": "Hibernian",
+     "score": "0-3"
+    },
+    {
+     "date": "2025-08-31",
+     "home": "Hibernian",
+     "away": "St Mirren",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-05-14",
+     "home": "St Mirren",
+     "away": "Hibernian",
+     "score": "2-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Kilmarnock|Falkirk": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-SC0-52",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "div": "SC0",
+   "league": "Scotland Premiership",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "exp": [
+    1.36,
+    1.44
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.4443,
+    "D": 0.2575,
+    "A": 0.2982,
+    "1X": 0.7018,
+    "X2": 0.5557,
+    "12": 0.7425,
+    "O1.5": 0.7733,
+    "U1.5": 0.2267,
+    "O2.5": 0.601,
+    "U2.5": 0.399,
+    "O3.5": 0.3008,
+    "U3.5": 0.6992,
+    "BTTS": 0.5529,
+    "NoBTTS": 0.4471
+   },
+   "odds": {
+    "H": 2.1,
+    "D": 3.6,
+    "A": 3.1,
+    "O2.5": 1.62,
+    "U2.5": 2.19
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O2.5",
+    "label": "Over 2.5 goals",
+    "p": 0.601,
+    "fair_odds": 1.66,
+    "tier": "lean"
+   },
+   "alternatives": [],
+   "form_home": "LWWLL",
+   "form_away": "DLDDL",
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Falkirk",
+     "away": "Kilmarnock",
+     "score": "3-0"
+    },
+    {
+     "date": "2026-02-28",
+     "home": "Falkirk",
+     "away": "Kilmarnock",
+     "score": "5-1"
+    },
+    {
+     "date": "2025-12-20",
+     "home": "Kilmarnock",
+     "away": "Falkirk",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-11-01",
+     "home": "Falkirk",
+     "away": "Kilmarnock",
+     "score": "3-1"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Rangers|Dundee": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-SC0-53",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "div": "SC0",
+   "league": "Scotland Premiership",
+   "home": "Rangers",
+   "away": "Dundee",
+   "exp": [
+    2.87,
+    0.85
+   ],
+   "likely_score": "2-0",
+   "probs": {
+    "H": 0.8587,
+    "D": 0.0975,
+    "A": 0.0437,
+    "1X": 0.9563,
+    "X2": 0.1413,
+    "12": 0.9025,
+    "O1.5": 0.8787,
+    "U1.5": 0.1213,
+    "O2.5": 0.7464,
+    "U2.5": 0.2536,
+    "O3.5": 0.4854,
+    "U3.5": 0.5146,
+    "BTTS": 0.5696,
+    "NoBTTS": 0.4304
+   },
+   "odds": {
+    "H": 1.13,
+    "D": 8.34,
+    "A": 14.75,
+    "O2.5": 1.3,
+    "U2.5": 3.31
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "H",
+    "label": "Home win",
+    "p": 0.8587,
+    "fair_odds": 1.16,
+    "tier": "strong"
+   },
+   "alternatives": [
+    {
+     "market": "1X",
+     "label": "Home or draw",
+     "p": 0.9563,
+     "fair_odds": 1.05,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.7464,
+     "fair_odds": 1.34,
+     "tier": "solid"
+    }
+   ],
+   "form_home": "WWWWW",
+   "form_away": "LWLLW",
+   "h2h": [
+    {
+     "date": "2026-10-17",
+     "home": "Dundee",
+     "away": "Rangers",
+     "score": "2-2"
+    },
+    {
+     "date": "2026-01-25",
+     "home": "Rangers",
+     "away": "Dundee",
+     "score": "3-0"
+    },
+    {
+     "date": "2025-11-09",
+     "home": "Dundee",
+     "away": "Rangers",
+     "score": "0-3"
+    },
+    {
+     "date": "2025-08-09",
+     "home": "Rangers",
+     "away": "Dundee",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-03-29",
+     "home": "Dundee",
+     "away": "Rangers",
+     "score": "3-4"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|St Johnstone|Hearts": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-SC0-54",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "div": "SC0",
+   "league": "Scotland Premiership",
+   "home": "St Johnstone",
+   "away": "Hearts",
+   "exp": [
+    1.14,
+    1.75
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.1587,
+    "D": 0.2296,
+    "A": 0.6117,
+    "1X": 0.3883,
+    "X2": 0.8413,
+    "12": 0.7704,
+    "O1.5": 0.8145,
+    "U1.5": 0.1855,
+    "O2.5": 0.6243,
+    "U2.5": 0.3757,
+    "O3.5": 0.3606,
+    "U3.5": 0.6394,
+    "BTTS": 0.6103,
+    "NoBTTS": 0.3897
+   },
+   "odds": {
+    "H": 4.89,
+    "D": 4.3,
+    "A": 1.57,
+    "O2.5": 1.49,
+    "U2.5": 2.5
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "A",
+    "label": "Away win",
+    "p": 0.6117,
+    "fair_odds": 1.63,
+    "tier": "lean"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.8413,
+     "fair_odds": 1.19,
+     "tier": "strong"
+    },
+    {
+     "market": "O2.5",
+     "label": "Over 2.5 goals",
+     "p": 0.6243,
+     "fair_odds": 1.6,
+     "tier": "lean"
+    }
+   ],
+   "form_home": "WLLDL",
+   "form_away": "WWWLW",
+   "h2h": [
+    {
+     "date": "2026-08-29",
+     "home": "Hearts",
+     "away": "St Johnstone",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-05-14",
+     "home": "Hearts",
+     "away": "St Johnstone",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-02-23",
+     "home": "St Johnstone",
+     "away": "Hearts",
+     "score": "1-2"
+    },
+    {
+     "date": "2024-12-22",
+     "home": "Hearts",
+     "away": "St Johnstone",
+     "score": "2-1"
+    },
+    {
+     "date": "2024-11-02",
+     "home": "St Johnstone",
+     "away": "Hearts",
+     "score": "1-2"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Aston Villa|Liverpool": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-E0-55",
+   "date": "2026-12-30",
+   "time": "20:15",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "exp": [
+    1.47,
+    1.6
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.347,
+    "D": 0.2457,
+    "A": 0.4072,
+    "1X": 0.5928,
+    "X2": 0.653,
+    "12": 0.7543,
+    "O1.5": 0.8403,
+    "U1.5": 0.1597,
+    "O2.5": 0.7012,
+    "U2.5": 0.2988,
+    "O3.5": 0.3975,
+    "U3.5": 0.6025,
+    "BTTS": 0.6051,
+    "NoBTTS": 0.3949
+   },
+   "odds": {
+    "H": 2.52,
+    "D": 3.79,
+    "A": 2.47,
+    "O2.5": 1.42,
+    "U2.5": 2.72
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "O2.5",
+    "label": "Over 2.5 goals",
+    "p": 0.7012,
+    "fair_odds": 1.43,
+    "tier": "solid"
+   },
+   "alternatives": [
+    {
+     "market": "X2",
+     "label": "Draw or away",
+     "p": 0.653,
+     "fair_odds": 1.53,
+     "tier": "lean"
+    },
+    {
+     "market": "O1.5",
+     "label": "Over 1.5 goals",
+     "p": 0.8403,
+     "fair_odds": 1.19,
+     "tier": "strong"
+    }
+   ],
+   "form_home": "WDWWW",
+   "form_away": "WLDWD",
+   "h2h": [
+    {
+     "date": "2026-05-15",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "score": "4-2"
+    },
+    {
+     "date": "2025-11-01",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-02-19",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "score": "2-2"
+    },
+    {
+     "date": "2024-11-09",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-05-13",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "score": "3-3"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Ipswich|Chelsea": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-E0-56",
+   "date": "2026-12-30",
+   "time": "20:15",
+   "div": "E0",
+   "league": "England Premier League",
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "exp": [
+    1.38,
+    1.85
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.1725,
+    "D": 0.2382,
+    "A": 0.5892,
+    "1X": 0.4108,
+    "X2": 0.8275,
+    "12": 0.7618,
+    "O1.5": 0.7997,
+    "U1.5": 0.2003,
+    "O2.5": 0.5878,
+    "U2.5": 0.4122,
+    "O3.5": 0.3474,
+    "U3.5": 0.6526,
+    "BTTS": 0.5913,
+    "NoBTTS": 0.4087
+   },
+   "odds": {
+    "H": 4.96,
+    "D": 4.18,
+    "A": 1.61,
+    "O2.5": 1.59,
+    "U2.5": 2.27
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.8275,
+    "fair_odds": 1.21,
+    "tier": "strong"
+   },
+   "alternatives": [],
+   "form_home": "LLLLD",
+   "form_away": "WWDLW",
+   "h2h": [
+    {
+     "date": "2025-04-13",
+     "home": "Chelsea",
+     "away": "Ipswich",
+     "score": "2-2"
+    },
+    {
+     "date": "2024-12-30",
+     "home": "Ipswich",
+     "away": "Chelsea",
+     "score": "2-0"
+    }
+   ],
+   "data_quality": "good"
+  },
+  "result": null
+ },
+ "football|2026-12-30|Estoril|Alverca": {
+  "sport": "football",
+  "date": "2026-12-30",
+  "logged_at": "2026-12-29T17:12:08+00:00",
+  "fixture": {
+   "id": "20261230-P1-57",
+   "date": "2026-12-30",
+   "time": "20:15",
+   "div": "P1",
+   "league": "Portugal Primeira Liga",
+   "home": "Estoril",
+   "away": "Alverca",
+   "exp": [
+    1.49,
+    1.31
+   ],
+   "likely_score": "1-1",
+   "probs": {
+    "H": 0.3691,
+    "D": 0.2969,
+    "A": 0.334,
+    "1X": 0.666,
+    "X2": 0.6309,
+    "12": 0.7031,
+    "O1.5": 0.7604,
+    "U1.5": 0.2396,
+    "O2.5": 0.5044,
+    "U2.5": 0.4956,
+    "O3.5": 0.2957,
+    "U3.5": 0.7043,
+    "BTTS": 0.5589,
+    "NoBTTS": 0.4411
+   },
+   "odds": {
+    "H": 2.5,
+    "D": 3.32,
+    "A": 2.65,
+    "O2.5": 1.81,
+    "U2.5": 1.92
+   },
+   "used_odds": true,
+   "pick": {
+    "market": "X2",
+    "label": "Draw or away",
+    "p": 0.6309,
+    "fair_odds": 1.59,
+    "tier": "lean"
+   },
+   "alternatives": [],
+   "form_home": "LLDWL",
+   "form_away": "DWWLL",
+   "h2h": [
+    {
+     "date": "2026-05-10",
+     "home": "Alverca",
+     "away": "Estoril",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-12-27",
+     "home": "Estoril",
+     "away": "Alverca",
+     "score": "4-1"
+    }
+   ],
+   "data_quality": "good"
   },
   "result": null
  }
