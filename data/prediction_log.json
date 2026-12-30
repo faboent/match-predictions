@@ -44961,7 +44961,7 @@
  "basketball|2026-12-30|Detroit Pistons|New Orleans Pelicans": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910220",
    "date": "2026-12-30",
@@ -44987,8 +44987,8 @@
    "labels": {
     "H": "Detroit Pistons to win",
     "A": "New Orleans Pelicans to win",
-    "OV": "Over 219.5",
-    "UN": "Under 219.5",
+    "OV": "Over 217.5",
+    "UN": "Under 217.5",
     "SPH": "Detroit Pistons -9.5",
     "SPA": "New Orleans Pelicans +9.5"
    },
@@ -45016,8 +45016,8 @@
     }
    ],
    "odds": {
-    "H": 1.27,
-    "A": 3.95
+    "H": 1.25,
+    "A": 4.13
    },
    "used_odds": false,
    "pick": {
@@ -45065,17 +45065,17 @@
    "data_quality": "good",
    "exp_margin": 9.9,
    "total_pick": {
-    "market": "O:210.5",
-    "label": "Over 210.5 total points",
-    "p": 0.6712,
-    "fair_odds": 1.49,
-    "tier": "lean",
-    "line": 219.5,
+    "market": "O:205.5",
+    "label": "Over 205.5 total points",
+    "p": 0.7305,
+    "fair_odds": 1.37,
+    "tier": "solid",
+    "line": 217.5,
     "side": "O",
-    "alt_line": 210.5
+    "alt_line": 205.5
    },
    "total_info": {
-    "line": 219.5,
+    "line": 217.5,
     "model_total": 223.5,
     "lean": "Over"
    }
@@ -45085,7 +45085,7 @@
  "basketball|2026-12-30|Chicago Bulls|Boston Celtics": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910222",
    "date": "2026-12-30",
@@ -45140,8 +45140,8 @@
     }
    ],
    "odds": {
-    "H": 5.23,
-    "A": 1.18
+    "H": 5.45,
+    "A": 1.17
    },
    "used_odds": false,
    "pick": {
@@ -45209,7 +45209,7 @@
  "basketball|2026-12-30|Utah Jazz|New York Knicks": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910224",
    "date": "2026-12-30",
@@ -45229,16 +45229,16 @@
     "A": 0.6098,
     "OV": 0.4998,
     "UN": 0.5002,
-    "SPH": 0.5391,
-    "SPA": 0.4609
+    "SPH": 0.5666,
+    "SPA": 0.4334
    },
    "labels": {
     "H": "Utah Jazz to win",
     "A": "New York Knicks to win",
-    "OV": "Over 226.5",
-    "UN": "Under 226.5",
-    "SPH": "Utah Jazz +4.5",
-    "SPA": "New York Knicks -4.5"
+    "OV": "Over 224.5",
+    "UN": "Under 224.5",
+    "SPH": "Utah Jazz +5.5",
+    "SPA": "New York Knicks -5.5"
    },
    "groups": [
     {
@@ -45315,15 +45315,15 @@
    "total_pick": {
     "market": "U:235.5",
     "label": "Under 235.5 total points",
-    "p": 0.675,
-    "fair_odds": 1.48,
-    "tier": "lean",
-    "line": 226.5,
+    "p": 0.712,
+    "fair_odds": 1.4,
+    "tier": "solid",
+    "line": 224.5,
     "side": "U",
     "alt_line": 235.5
    },
    "total_info": {
-    "line": 226.5,
+    "line": 224.5,
     "model_total": 221.4,
     "lean": "Under"
    }
@@ -45333,7 +45333,7 @@
  "basketball|2026-12-30|Golden State Warriors|Houston Rockets": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910225",
    "date": "2026-12-30",
@@ -45359,8 +45359,8 @@
    "labels": {
     "H": "Golden State Warriors to win",
     "A": "Houston Rockets to win",
-    "OV": "Over 221.5",
-    "UN": "Under 221.5",
+    "OV": "Over 222.5",
+    "UN": "Under 222.5",
     "SPH": "Golden State Warriors +7.5",
     "SPA": "Houston Rockets -7.5"
    },
@@ -45388,8 +45388,8 @@
     }
    ],
    "odds": {
-    "H": 3.34,
-    "A": 1.35
+    "H": 3.36,
+    "A": 1.34
    },
    "used_odds": false,
    "pick": {
@@ -45439,15 +45439,15 @@
    "total_pick": {
     "market": "O:210.5",
     "label": "Over 210.5 total points",
-    "p": 0.712,
-    "fair_odds": 1.4,
+    "p": 0.7305,
+    "fair_odds": 1.37,
     "tier": "solid",
-    "line": 221.5,
+    "line": 222.5,
     "side": "O",
     "alt_line": 210.5
    },
    "total_info": {
-    "line": 221.5,
+    "line": 222.5,
     "model_total": 227.0,
     "lean": "Over"
    }
@@ -46474,7 +46474,7 @@
  "basketball|2026-12-31|Charlotte Hornets|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910226",
    "date": "2026-12-31",
@@ -46560,7 +46560,7 @@
  "basketball|2026-12-31|Atlanta Hawks|Milwaukee Bucks": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910227",
    "date": "2026-12-31",
@@ -46646,7 +46646,7 @@
  "basketball|2026-12-31|Cleveland Cavaliers|LA Clippers": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910228",
    "date": "2026-12-31",
@@ -46732,7 +46732,7 @@
  "basketball|2026-12-31|Sacramento Kings|Brooklyn Nets": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910231",
    "date": "2026-12-31",
@@ -46818,7 +46818,7 @@
  "basketball|2026-12-31|New Orleans Pelicans|Los Angeles Lakers": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910232",
    "date": "2026-12-31",
@@ -46904,7 +46904,7 @@
  "basketball|2026-12-31|Oklahoma City Thunder|Miami Heat": {
   "sport": "basketball",
   "date": "2026-12-31",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910233",
    "date": "2026-12-31",
@@ -47236,7 +47236,7 @@
  "basketball|2026-12-30|Toronto Raptors|Washington Wizards": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910221",
    "date": "2026-12-30",
@@ -47256,16 +47256,16 @@
     "A": 0.3712,
     "OV": 0.4998,
     "UN": 0.5002,
-    "SPH": 0.4035,
-    "SPA": 0.5965
+    "SPH": 0.3768,
+    "SPA": 0.6232
    },
    "labels": {
     "H": "Toronto Raptors to win",
     "A": "Washington Wizards to win",
-    "OV": "Over 219.5",
-    "UN": "Under 219.5",
-    "SPH": "Toronto Raptors -7.5",
-    "SPA": "Washington Wizards +7.5"
+    "OV": "Over 218.5",
+    "UN": "Under 218.5",
+    "SPH": "Toronto Raptors -8.5",
+    "SPA": "Washington Wizards +8.5"
    },
    "groups": [
     {
@@ -47291,8 +47291,8 @@
     }
    ],
    "odds": {
-    "H": 1.34,
-    "A": 3.38
+    "H": 1.32,
+    "A": 3.52
    },
    "used_odds": false,
    "pick": {
@@ -47342,15 +47342,15 @@
    "total_pick": {
     "market": "O:210.5",
     "label": "Over 210.5 total points",
-    "p": 0.6712,
-    "fair_odds": 1.49,
+    "p": 0.668,
+    "fair_odds": 1.5,
     "tier": "lean",
-    "line": 219.5,
+    "line": 218.5,
     "side": "O",
     "alt_line": 210.5
    },
    "total_info": {
-    "line": 219.5,
+    "line": 218.5,
     "model_total": 224.2,
     "lean": "Over"
    }
@@ -47975,7 +47975,7 @@
  "basketball|2027-01-01|Washington Wizards|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910235",
    "date": "2027-01-01",
@@ -48061,7 +48061,7 @@
  "basketball|2027-01-01|Toronto Raptors|LA Clippers": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910237",
    "date": "2027-01-01",
@@ -48147,7 +48147,7 @@
  "basketball|2027-01-01|Milwaukee Bucks|Philadelphia 76ers": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910238",
    "date": "2027-01-01",
@@ -48233,7 +48233,7 @@
  "basketball|2027-01-01|Utah Jazz|Boston Celtics": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910240",
    "date": "2027-01-01",
@@ -52759,7 +52759,7 @@
  "basketball|2026-12-30|Phoenix Suns|Philadelphia 76ers": {
   "sport": "basketball",
   "date": "2026-12-30",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910223",
    "date": "2026-12-30",
@@ -52779,16 +52779,16 @@
     "A": 0.4025,
     "OV": 0.4998,
     "UN": 0.5002,
-    "SPH": 0.5091,
-    "SPA": 0.4909
+    "SPH": 0.4813,
+    "SPA": 0.5187
    },
    "labels": {
     "H": "Phoenix Suns to win",
     "A": "Philadelphia 76ers to win",
-    "OV": "Over 219.5",
-    "UN": "Under 219.5",
-    "SPH": "Phoenix Suns -3.5",
-    "SPA": "Philadelphia 76ers +3.5"
+    "OV": "Over 221.5",
+    "UN": "Under 221.5",
+    "SPH": "Phoenix Suns -4.5",
+    "SPA": "Philadelphia 76ers +4.5"
    },
    "groups": [
     {
@@ -52814,8 +52814,8 @@
     }
    ],
    "odds": {
-    "H": 1.64,
-    "A": 2.32
+    "H": 1.58,
+    "A": 2.45
    },
    "used_odds": false,
    "pick": null,
@@ -52859,15 +52859,15 @@
    "total_pick": {
     "market": "O:210.5",
     "label": "Over 210.5 total points",
-    "p": 0.6712,
-    "fair_odds": 1.49,
-    "tier": "lean",
-    "line": 219.5,
+    "p": 0.712,
+    "fair_odds": 1.4,
+    "tier": "solid",
+    "line": 221.5,
     "side": "O",
     "alt_line": 210.5
    },
    "total_info": {
-    "line": 219.5,
+    "line": 221.5,
     "model_total": 223.3,
     "lean": "Over"
    }
@@ -52877,7 +52877,7 @@
  "basketball|2027-01-02|Charlotte Hornets|Cleveland Cavaliers": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910241",
    "date": "2027-01-02",
@@ -52963,7 +52963,7 @@
  "basketball|2027-01-02|Denver Nuggets|New York Knicks": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910242",
    "date": "2027-01-02",
@@ -53049,7 +53049,7 @@
  "basketball|2027-01-02|Oklahoma City Thunder|Utah Jazz": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910247",
    "date": "2027-01-02",
@@ -53135,7 +53135,7 @@
  "basketball|2027-01-02|Phoenix Suns|Sacramento Kings": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910249",
    "date": "2027-01-02",
@@ -53221,7 +53221,7 @@
  "basketball|2027-01-02|Portland Trail Blazers|Boston Celtics": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2026-12-30T14:18:53+00:00",
+  "logged_at": "2026-12-30T21:17:14+00:00",
   "fixture": {
    "id": "401910250",
    "date": "2027-01-02",
