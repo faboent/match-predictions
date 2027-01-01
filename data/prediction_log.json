@@ -48258,7 +48258,7 @@
  "basketball|2027-01-01|Washington Wizards|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910235",
    "date": "2027-01-01",
@@ -48312,10 +48312,7 @@
      ]
     }
    ],
-   "odds": {
-    "H": 6.22,
-    "A": 1.14
-   },
+   "odds": {},
    "used_odds": false,
    "pick": {
     "market": "A",
@@ -48382,7 +48379,7 @@
  "basketball|2027-01-01|Toronto Raptors|LA Clippers": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910237",
    "date": "2027-01-01",
@@ -48402,16 +48399,16 @@
     "A": 0.2513,
     "OV": 0.5003,
     "UN": 0.4997,
-    "SPH": 0.5151,
-    "SPA": 0.4849
+    "SPH": 0.4874,
+    "SPA": 0.5126
    },
    "labels": {
     "H": "Toronto Raptors to win",
     "A": "LA Clippers to win",
-    "OV": "Over 217.5",
-    "UN": "Under 217.5",
-    "SPH": "Toronto Raptors -8.5",
-    "SPA": "LA Clippers +8.5"
+    "OV": "Over 219.5",
+    "UN": "Under 219.5",
+    "SPH": "Toronto Raptors -9.5",
+    "SPA": "LA Clippers +9.5"
    },
    "groups": [
     {
@@ -48437,8 +48434,8 @@
     }
    ],
    "odds": {
-    "H": 1.31,
-    "A": 3.62
+    "H": 1.25,
+    "A": 4.19
    },
    "used_odds": false,
    "pick": {
@@ -48486,17 +48483,17 @@
    "data_quality": "good",
    "exp_margin": 9.0,
    "total_pick": {
-    "market": "O:205.5",
-    "label": "Over 205.5 total points",
-    "p": 0.7311,
-    "fair_odds": 1.37,
-    "tier": "solid",
-    "line": 217.5,
+    "market": "O:210.5",
+    "label": "Over 210.5 total points",
+    "p": 0.6718,
+    "fair_odds": 1.49,
+    "tier": "lean",
+    "line": 219.5,
     "side": "O",
-    "alt_line": 205.5
+    "alt_line": 210.5
    },
    "total_info": {
-    "line": 217.5,
+    "line": 219.5,
     "model_total": 223.0,
     "lean": "Over"
    }
@@ -48506,7 +48503,7 @@
  "basketball|2027-01-01|Milwaukee Bucks|Philadelphia 76ers": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910238",
    "date": "2027-01-01",
@@ -48526,16 +48523,16 @@
     "A": 0.7915,
     "OV": 0.5003,
     "UN": 0.4997,
-    "SPH": 0.5527,
-    "SPA": 0.4473
+    "SPH": 0.607,
+    "SPA": 0.393
    },
    "labels": {
     "H": "Milwaukee Bucks to win",
     "A": "Philadelphia 76ers to win",
-    "OV": "Over 226.5",
-    "UN": "Under 226.5",
-    "SPH": "Milwaukee Bucks +11.5",
-    "SPA": "Philadelphia 76ers -11.5"
+    "OV": "Over 229.5",
+    "UN": "Under 229.5",
+    "SPH": "Milwaukee Bucks +13.5",
+    "SPA": "Philadelphia 76ers -13.5"
    },
    "groups": [
     {
@@ -48561,8 +48558,8 @@
     }
    ],
    "odds": {
-    "H": 5.46,
-    "A": 1.16
+    "H": 6.03,
+    "A": 1.14
    },
    "used_odds": false,
    "pick": {
@@ -48610,19 +48607,19 @@
    "data_quality": "good",
    "exp_margin": -9.6,
    "total_pick": {
-    "market": "O:215.5",
-    "label": "Over 215.5 total points",
-    "p": 0.7126,
+    "market": "U:240.5",
+    "label": "Under 240.5 total points",
+    "p": 0.7121,
     "fair_odds": 1.4,
     "tier": "solid",
-    "line": 226.5,
-    "side": "O",
-    "alt_line": 215.5
+    "line": 229.5,
+    "side": "U",
+    "alt_line": 240.5
    },
    "total_info": {
-    "line": 226.5,
+    "line": 229.5,
     "model_total": 228.2,
-    "lean": "Over"
+    "lean": "Under"
    }
   },
   "result": null
@@ -48630,7 +48627,7 @@
  "basketball|2027-01-01|Utah Jazz|Boston Celtics": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910240",
    "date": "2027-01-01",
@@ -48650,16 +48647,16 @@
     "A": 0.845,
     "OV": 0.5003,
     "UN": 0.4997,
-    "SPH": 0.3542,
-    "SPA": 0.6458
+    "SPH": 0.3804,
+    "SPA": 0.6196
    },
    "labels": {
     "H": "Utah Jazz to win",
     "A": "Boston Celtics to win",
-    "OV": "Over 224.5",
-    "UN": "Under 224.5",
-    "SPH": "Utah Jazz +7.5",
-    "SPA": "Boston Celtics -7.5"
+    "OV": "Over 225.5",
+    "UN": "Under 225.5",
+    "SPH": "Utah Jazz +8.5",
+    "SPA": "Boston Celtics -8.5"
    },
    "groups": [
     {
@@ -48685,8 +48682,8 @@
     }
    ],
    "odds": {
-    "H": 3.49,
-    "A": 1.32
+    "H": 3.78,
+    "A": 1.29
    },
    "used_odds": false,
    "pick": {
@@ -48734,19 +48731,19 @@
    "data_quality": "good",
    "exp_margin": -12.9,
    "total_pick": {
-    "market": "O:215.5",
-    "label": "Over 215.5 total points",
-    "p": 0.6718,
-    "fair_odds": 1.49,
+    "market": "U:235.5",
+    "label": "Under 235.5 total points",
+    "p": 0.6942,
+    "fair_odds": 1.44,
     "tier": "lean",
-    "line": 224.5,
-    "side": "O",
-    "alt_line": 215.5
+    "line": 225.5,
+    "side": "U",
+    "alt_line": 235.5
    },
    "total_info": {
-    "line": 224.5,
+    "line": 225.5,
     "model_total": 224.8,
-    "lean": "Over"
+    "lean": "Under"
    }
   },
   "result": null
@@ -53395,7 +53392,7 @@
  "basketball|2027-01-02|Denver Nuggets|New York Knicks": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910242",
    "date": "2027-01-02",
@@ -53481,7 +53478,7 @@
  "basketball|2027-01-02|Oklahoma City Thunder|Utah Jazz": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910247",
    "date": "2027-01-02",
@@ -53567,7 +53564,7 @@
  "basketball|2027-01-02|Phoenix Suns|Sacramento Kings": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910249",
    "date": "2027-01-02",
@@ -53653,7 +53650,7 @@
  "basketball|2027-01-02|Portland Trail Blazers|Boston Celtics": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910250",
    "date": "2027-01-02",
@@ -54108,7 +54105,7 @@
  "basketball|2027-01-02|New Orleans Pelicans|Miami Heat": {
   "sport": "basketball",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910244",
    "date": "2027-01-02",
@@ -54194,7 +54191,7 @@
  "basketball|2027-01-03|Milwaukee Bucks|Charlotte Hornets": {
   "sport": "basketball",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910252",
    "date": "2027-01-03",
@@ -54280,7 +54277,7 @@
  "basketball|2027-01-03|Houston Rockets|Cleveland Cavaliers": {
   "sport": "basketball",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910256",
    "date": "2027-01-03",
@@ -54366,7 +54363,7 @@
  "basketball|2027-01-03|Minnesota Timberwolves|San Antonio Spurs": {
   "sport": "basketball",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910257",
    "date": "2027-01-03",
@@ -54452,7 +54449,7 @@
  "basketball|2027-01-03|Oklahoma City Thunder|Sacramento Kings": {
   "sport": "basketball",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910258",
    "date": "2027-01-03",
@@ -54596,7 +54593,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "2-0",
+   "status": "lost",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Birmingham|Portsmouth": {
   "sport": "football",
@@ -54671,7 +54673,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "2-1",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Bristol City|West Ham": {
   "sport": "football",
@@ -54734,7 +54741,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-2",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Derby|Blackburn": {
   "sport": "football",
@@ -54821,7 +54833,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-1",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Middlesbrough|Preston": {
   "sport": "football",
@@ -54923,7 +54940,15 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "7-1",
+   "status": "won",
+   "alts": [
+    "won",
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Norwich|Lincoln": {
   "sport": "football",
@@ -54994,7 +55019,14 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "3-0",
+   "status": "won",
+   "alts": [
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Southampton|Cardiff": {
   "sport": "football",
@@ -55084,7 +55116,15 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "2-1",
+   "status": "won",
+   "alts": [
+    "won",
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Swansea|Charlton": {
   "sport": "football",
@@ -55167,7 +55207,14 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "3-1",
+   "status": "won",
+   "alts": [
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Watford|QPR": {
   "sport": "football",
@@ -55254,7 +55301,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "0-1",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|West Brom|Stoke": {
   "sport": "football",
@@ -55341,7 +55393,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-0",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Wrexham|Bolton": {
   "sport": "football",
@@ -55416,7 +55473,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-2",
+   "status": "lost",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|AFC Wimbledon|Peterboro": {
   "sport": "football",
@@ -55485,7 +55547,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "0-3",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Barnsley|Notts County": {
   "sport": "football",
@@ -55556,7 +55623,15 @@
    "h2h": [],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-2",
+   "status": "won",
+   "alts": [
+    "won",
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Blackpool|Doncaster": {
   "sport": "football",
@@ -55625,7 +55700,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "2-2",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Bromley|Stevenage": {
   "sport": "football",
@@ -55689,7 +55769,14 @@
    "h2h": [],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-2",
+   "status": "won",
+   "alts": [
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Leyton Orient|Oxford": {
   "sport": "football",
@@ -55766,7 +55853,14 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-0",
+   "status": "lost",
+   "alts": [
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Reading|Milton Keynes Dons": {
   "sport": "football",
@@ -55844,7 +55938,15 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "0-1",
+   "status": "lost",
+   "alts": [
+    "lost",
+    "lost"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Sheffield Weds|Huddersfield": {
   "sport": "football",
@@ -55919,7 +56021,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-1",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Wigan|Bradford": {
   "sport": "football",
@@ -55996,7 +56103,14 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-1",
+   "status": "won",
+   "alts": [
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Wycombe|Leicester": {
   "sport": "football",
@@ -56060,7 +56174,14 @@
    "h2h": [],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "0-2",
+   "status": "won",
+   "alts": [
+    "lost"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Colchester|Rotherham": {
   "sport": "football",
@@ -56211,7 +56332,14 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "3-2",
+   "status": "won",
+   "alts": [
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Newport County|Barnet": {
   "sport": "football",
@@ -56280,7 +56408,12 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "2-0",
+   "status": "lost",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Port Vale|Fleetwood Town": {
   "sport": "football",
@@ -56375,7 +56508,14 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "0-1",
+   "status": "lost",
+   "alts": [
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Rochdale|Chesterfield": {
   "sport": "football",
@@ -56459,7 +56599,15 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "0-2",
+   "status": "won",
+   "alts": [
+    "won",
+    "lost"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|Swindon|Crawley Town": {
   "sport": "football",
@@ -56642,7 +56790,15 @@
    ],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "3-2",
+   "status": "won",
+   "alts": [
+    "won",
+    "won"
+   ],
+   "total": null
+  }
  },
  "football|2027-01-01|York|Salford": {
   "sport": "football",
@@ -56698,7 +56854,12 @@
    "h2h": [],
    "data_quality": "good"
   },
-  "result": null
+  "result": {
+   "score": "1-2",
+   "status": "won",
+   "alts": [],
+   "total": null
+  }
  },
  "football|2027-01-01|Burnley|Sheffield United": {
   "sport": "football",
@@ -56790,7 +56951,7 @@
  "football|2027-01-01|Leeds|Everton": {
   "sport": "football",
   "date": "2027-01-01",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270101-E0-31",
    "date": "2027-01-01",
@@ -56877,7 +57038,7 @@
  "football|2027-01-02|Cagliari|Genoa": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-I1-32",
    "date": "2027-01-02",
@@ -56979,7 +57140,7 @@
  "football|2027-01-02|Brighton|Man United": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E0-33",
    "date": "2027-01-02",
@@ -57081,7 +57242,7 @@
  "football|2027-01-02|Dundee|Dundee United": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC0-34",
    "date": "2027-01-02",
@@ -57168,7 +57329,7 @@
  "football|2027-01-02|Wealdstone|Aldershot": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-35",
    "date": "2027-01-02",
@@ -57263,7 +57424,7 @@
  "football|2027-01-02|Vallecano|Ath Madrid": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP1-36",
    "date": "2027-01-02",
@@ -57358,7 +57519,7 @@
  "football|2027-01-02|Eibar|Sociedad B": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP2-37",
    "date": "2027-01-02",
@@ -57439,7 +57600,7 @@
  "football|2027-01-02|Fiorentina|Lazio": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-I1-38",
    "date": "2027-01-02",
@@ -57534,7 +57695,7 @@
  "football|2027-01-02|Arsenal|Ipswich": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E0-40",
    "date": "2027-01-02",
@@ -57618,7 +57779,7 @@
  "football|2027-01-02|Brentford|Crystal Palace": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E0-41",
    "date": "2027-01-02",
@@ -57720,7 +57881,7 @@
  "football|2027-01-02|Liverpool|Coventry": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E0-42",
    "date": "2027-01-02",
@@ -57791,7 +57952,7 @@
  "football|2027-01-02|Nott'm Forest|Fulham": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E0-43",
    "date": "2027-01-02",
@@ -57878,7 +58039,7 @@
  "football|2027-01-02|Sunderland|Hull": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E0-44",
    "date": "2027-01-02",
@@ -57973,7 +58134,7 @@
  "football|2027-01-02|Plymouth|Luton": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E2-46",
    "date": "2027-01-02",
@@ -58069,7 +58230,7 @@
  "football|2027-01-02|Stockport|Burton": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E2-47",
    "date": "2027-01-02",
@@ -58165,7 +58326,7 @@
  "football|2027-01-02|Gillingham|Exeter": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E3-48",
    "date": "2027-01-02",
@@ -58221,7 +58382,7 @@
  "football|2027-01-02|Northampton|Bristol Rvs": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-E3-49",
    "date": "2027-01-02",
@@ -58316,7 +58477,7 @@
  "football|2027-01-02|Carlisle|Solihull": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-52",
    "date": "2027-01-02",
@@ -58406,7 +58567,7 @@
  "football|2027-01-02|Forest Green|Barrow": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-53",
    "date": "2027-01-02",
@@ -58495,7 +58656,7 @@
  "football|2027-01-02|Fylde|Boreham Wood": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-54",
    "date": "2027-01-02",
@@ -58585,7 +58746,7 @@
  "football|2027-01-02|Halifax|Southend": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-55",
    "date": "2027-01-02",
@@ -58680,7 +58841,7 @@
  "football|2027-01-02|Hornchurch|Hartlepool": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-56",
    "date": "2027-01-02",
@@ -58743,7 +58904,7 @@
  "football|2027-01-02|Sutton|Harrogate": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-57",
    "date": "2027-01-02",
@@ -58830,7 +58991,7 @@
  "football|2027-01-02|Tamworth|Gateshead": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-58",
    "date": "2027-01-02",
@@ -58926,7 +59087,7 @@
  "football|2027-01-02|Woking|Scunthorpe": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-59",
    "date": "2027-01-02",
@@ -59021,7 +59182,7 @@
  "football|2027-01-02|Worthing|Kidderminster": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-EC-60",
    "date": "2027-01-02",
@@ -59084,7 +59245,7 @@
  "football|2027-01-02|Falkirk|Hibernian": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC0-61",
    "date": "2027-01-02",
@@ -59171,7 +59332,7 @@
  "football|2027-01-02|Hearts|Kilmarnock": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC0-62",
    "date": "2027-01-02",
@@ -59273,7 +59434,7 @@
  "football|2027-01-02|Inverness C|Dunfermline": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC1-64",
    "date": "2027-01-02",
@@ -59368,7 +59529,7 @@
  "football|2027-01-02|Morton|Livingston": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC1-65",
    "date": "2027-01-02",
@@ -59463,7 +59624,7 @@
  "football|2027-01-02|Queens Park|Ayr": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC1-66",
    "date": "2027-01-02",
@@ -59558,7 +59719,7 @@
  "football|2027-01-02|Raith Rvs|Arbroath": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC1-67",
    "date": "2027-01-02",
@@ -59645,7 +59806,7 @@
  "football|2027-01-02|Stenhousemuir|Partick": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC1-68",
    "date": "2027-01-02",
@@ -59722,7 +59883,7 @@
  "football|2027-01-02|Airdrie Utd|East Kilbride": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC2-69",
    "date": "2027-01-02",
@@ -59799,7 +59960,7 @@
  "football|2027-01-02|East Fife|Hamilton": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC2-70",
    "date": "2027-01-02",
@@ -59894,7 +60055,7 @@
  "football|2027-01-02|Montrose|Cove Rangers": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC2-71",
    "date": "2027-01-02",
@@ -59989,7 +60150,7 @@
  "football|2027-01-02|Peterhead|Ross County": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC2-72",
    "date": "2027-01-02",
@@ -60073,7 +60234,7 @@
  "football|2027-01-02|Queen of Sth|Alloa": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC2-73",
    "date": "2027-01-02",
@@ -60168,7 +60329,7 @@
  "football|2027-01-02|Annan Athletic|Spartans": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC3-74",
    "date": "2027-01-02",
@@ -60270,7 +60431,7 @@
  "football|2027-01-02|Clyde|Stranraer": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC3-75",
    "date": "2027-01-02",
@@ -60372,7 +60533,7 @@
  "football|2027-01-02|Edinburgh City|Elgin": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC3-76",
    "date": "2027-01-02",
@@ -60459,7 +60620,7 @@
  "football|2027-01-02|Forfar|Kelty Hearts": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC3-77",
    "date": "2027-01-02",
@@ -60546,7 +60707,7 @@
  "football|2027-01-02|Stirling|Dumbarton": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SC3-78",
    "date": "2027-01-02",
@@ -60641,7 +60802,7 @@
  "football|2027-01-02|Levante|Valencia": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP1-79",
    "date": "2027-01-02",
@@ -60722,7 +60883,7 @@
  "football|2027-01-02|Girona|Sabadell": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP2-80",
    "date": "2027-01-02",
@@ -60786,7 +60947,7 @@
  "football|2027-01-02|Brest|Marseille": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F1-81",
    "date": "2027-01-02",
@@ -60881,7 +61042,7 @@
  "football|2027-01-02|Roma|Frosinone": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-I1-82",
    "date": "2027-01-02",
@@ -60965,7 +61126,7 @@
  "football|2027-01-02|Sociedad|Osasuna": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP1-84",
    "date": "2027-01-02",
@@ -61052,7 +61213,7 @@
  "football|2027-01-02|Valladolid|Burgos": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP2-85",
    "date": "2027-01-02",
@@ -61139,7 +61300,7 @@
  "football|2027-01-02|Clermont|Pau FC": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F2-86",
    "date": "2027-01-02",
@@ -61220,7 +61381,7 @@
  "football|2027-01-02|Dijon|Nantes": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F2-87",
    "date": "2027-01-02",
@@ -61284,7 +61445,7 @@
  "football|2027-01-02|Dunkerque|Boulogne": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F2-88",
    "date": "2027-01-02",
@@ -61353,7 +61514,7 @@
  "football|2027-01-02|Grenoble|Sochaux": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F2-89",
    "date": "2027-01-02",
@@ -61449,7 +61610,7 @@
  "football|2027-01-02|Montpellier|Guingamp": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F2-90",
    "date": "2027-01-02",
@@ -61518,7 +61679,7 @@
  "football|2027-01-02|Rodez|Red Star": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F2-91",
    "date": "2027-01-02",
@@ -61599,7 +61760,7 @@
  "football|2027-01-02|Monza|Milan": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-I1-92",
    "date": "2027-01-02",
@@ -61686,7 +61847,7 @@
  "football|2027-01-02|Lorient|Auxerre": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F1-93",
    "date": "2027-01-02",
@@ -61767,7 +61928,7 @@
  "football|2027-01-02|Monaco|Nice": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F1-94",
    "date": "2027-01-02",
@@ -61854,7 +62015,7 @@
  "football|2027-01-02|Toulouse|Angers": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F1-95",
    "date": "2027-01-02",
@@ -61956,7 +62117,7 @@
  "football|2027-01-02|Troyes|Rennes": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-F1-96",
    "date": "2027-01-02",
@@ -62045,7 +62206,7 @@
  "football|2027-01-02|Espanol|Barcelona": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP1-97",
    "date": "2027-01-02",
@@ -62147,7 +62308,7 @@
  "football|2027-01-02|Granada|Almeria": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-SP2-98",
    "date": "2027-01-02",
@@ -62234,7 +62395,7 @@
  "football|2027-01-02|Sp Lisbon|Santa Clara": {
   "sport": "football",
   "date": "2027-01-02",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270102-P1-99",
    "date": "2027-01-02",
@@ -62336,7 +62497,7 @@
  "football|2027-01-03|Inter|Sassuolo": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-I1-100",
    "date": "2027-01-03",
@@ -62438,7 +62599,7 @@
  "football|2027-01-03|Rangers|Celtic": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SC0-101",
    "date": "2027-01-03",
@@ -62540,7 +62701,7 @@
  "football|2027-01-03|Villarreal|Sevilla": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP1-102",
    "date": "2027-01-03",
@@ -62642,7 +62803,7 @@
  "football|2027-01-03|Cordoba|Andorra": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP2-103",
    "date": "2027-01-03",
@@ -62726,7 +62887,7 @@
  "football|2027-01-03|Chelsea|Newcastle": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-E0-104",
    "date": "2027-01-03",
@@ -62828,7 +62989,7 @@
  "football|2027-01-03|Le Mans|Lyon": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-F1-105",
    "date": "2027-01-03",
@@ -62884,7 +63045,7 @@
  "football|2027-01-03|Como|Lecce": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-I1-106",
    "date": "2027-01-03",
@@ -62986,7 +63147,7 @@
  "football|2027-01-03|Udinese|Atalanta": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-I1-107",
    "date": "2027-01-03",
@@ -63073,7 +63234,7 @@
  "football|2027-01-03|St Mirren|Aberdeen": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SC0-108",
    "date": "2027-01-03",
@@ -63160,7 +63321,7 @@
  "football|2027-01-03|Real Madrid|Getafe": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP1-109",
    "date": "2027-01-03",
@@ -63262,7 +63423,7 @@
  "football|2027-01-03|Cadiz|Albacete": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP2-110",
    "date": "2027-01-03",
@@ -63343,7 +63504,7 @@
  "football|2027-01-03|Moreirense|Academico Viseu": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-P1-111",
    "date": "2027-01-03",
@@ -63399,7 +63560,7 @@
  "football|2027-01-03|Lille|Strasbourg": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-F1-112",
    "date": "2027-01-03",
@@ -63486,7 +63647,7 @@
  "football|2027-01-03|Paris FC|Le Havre": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-F1-113",
    "date": "2027-01-03",
@@ -63588,7 +63749,7 @@
  "football|2027-01-03|Man City|Tottenham": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-E0-114",
    "date": "2027-01-03",
@@ -63690,7 +63851,7 @@
  "football|2027-01-03|Parma|Napoli": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-I1-115",
    "date": "2027-01-03",
@@ -63786,7 +63947,7 @@
  "football|2027-01-03|Malaga|Elche": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP1-116",
    "date": "2027-01-03",
@@ -63855,7 +64016,7 @@
  "football|2027-01-03|Santander|Ath Bilbao": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP1-117",
    "date": "2027-01-03",
@@ -63926,7 +64087,7 @@
  "football|2027-01-03|Las Palmas|Tenerife": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP2-118",
    "date": "2027-01-03",
@@ -64007,7 +64168,7 @@
  "football|2027-01-03|Oviedo|Castellon": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP2-119",
    "date": "2027-01-03",
@@ -64084,7 +64245,7 @@
  "football|2027-01-03|Lens|Paris SG": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-F1-120",
    "date": "2027-01-03",
@@ -64186,7 +64347,7 @@
  "football|2027-01-03|Bologna|Juventus": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-I1-121",
    "date": "2027-01-03",
@@ -64273,7 +64434,7 @@
  "football|2027-01-03|Celta|La Coruna": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP1-122",
    "date": "2027-01-03",
@@ -64329,7 +64490,7 @@
  "football|2027-01-03|Mallorca|Sp Gijon": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-SP2-123",
    "date": "2027-01-03",
@@ -64393,7 +64554,7 @@
  "football|2027-01-03|Guimaraes|Rio Ave": {
   "sport": "football",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270103-P1-124",
    "date": "2027-01-03",
@@ -64488,7 +64649,7 @@
  "football|2027-01-04|Leganes|Celta B": {
   "sport": "football",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270104-SP2-125",
    "date": "2027-01-04",
@@ -64544,7 +64705,7 @@
  "football|2027-01-04|Annecy|St Etienne": {
   "sport": "football",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270104-F2-126",
    "date": "2027-01-04",
@@ -64639,7 +64800,7 @@
  "football|2027-01-04|Metz|Nancy": {
   "sport": "football",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270104-F2-127",
    "date": "2027-01-04",
@@ -64695,7 +64856,7 @@
  "football|2027-01-04|Reims|Laval": {
   "sport": "football",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270104-F2-128",
    "date": "2027-01-04",
@@ -64764,7 +64925,7 @@
  "football|2027-01-04|Betis|Alaves": {
   "sport": "football",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270104-SP1-129",
    "date": "2027-01-04",
@@ -64851,7 +65012,7 @@
  "football|2027-01-04|Eldense|Ceuta": {
   "sport": "football",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:41:55+00:00",
+  "logged_at": "2027-01-01T17:19:04+00:00",
   "fixture": {
    "id": "20270104-SP2-130",
    "date": "2027-01-04",
@@ -64907,7 +65068,7 @@
  "basketball|2027-01-01|Detroit Pistons|Orlando Magic": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910236",
    "date": "2027-01-01",
@@ -64933,8 +65094,8 @@
    "labels": {
     "H": "Detroit Pistons to win",
     "A": "Orlando Magic to win",
-    "OV": "Over 210.5",
-    "UN": "Under 210.5",
+    "OV": "Over 211.5",
+    "UN": "Under 211.5",
     "SPH": "Detroit Pistons -7.5",
     "SPA": "Orlando Magic +7.5"
    },
@@ -64962,8 +65123,8 @@
     }
    ],
    "odds": {
-    "H": 1.38,
-    "A": 3.14
+    "H": 1.39,
+    "A": 3.12
    },
    "used_odds": false,
    "pick": {
@@ -65013,15 +65174,15 @@
    "total_pick": {
     "market": "O:200.5",
     "label": "Over 200.5 total points",
-    "p": 0.6915,
-    "fair_odds": 1.45,
-    "tier": "lean",
-    "line": 210.5,
+    "p": 0.7126,
+    "fair_odds": 1.4,
+    "tier": "solid",
+    "line": 211.5,
     "side": "O",
     "alt_line": 200.5
    },
    "total_info": {
-    "line": 210.5,
+    "line": 211.5,
     "model_total": 212.3,
     "lean": "Over"
    }
@@ -65031,7 +65192,7 @@
  "basketball|2027-01-01|Houston Rockets|Dallas Mavericks": {
   "sport": "basketball",
   "date": "2027-01-01",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910239",
    "date": "2027-01-01",
@@ -65051,16 +65212,16 @@
     "A": 0.4348,
     "OV": 0.5003,
     "UN": 0.4997,
-    "SPH": 0.1841,
-    "SPA": 0.8159
+    "SPH": 0.2032,
+    "SPA": 0.7968
    },
    "labels": {
     "H": "Houston Rockets to win",
     "A": "Dallas Mavericks to win",
-    "OV": "Over 220.5",
-    "UN": "Under 220.5",
-    "SPH": "Houston Rockets -14.5",
-    "SPA": "Dallas Mavericks +14.5"
+    "OV": "Over 219.5",
+    "UN": "Under 219.5",
+    "SPH": "Houston Rockets -13.5",
+    "SPA": "Dallas Mavericks +13.5"
    },
    "groups": [
     {
@@ -65086,8 +65247,8 @@
     }
    ],
    "odds": {
-    "H": 1.12,
-    "A": 6.85
+    "H": 1.13,
+    "A": 6.31
    },
    "used_odds": false,
    "pick": null,
@@ -65131,15 +65292,15 @@
    "total_pick": {
     "market": "O:210.5",
     "label": "Over 210.5 total points",
-    "p": 0.6915,
-    "fair_odds": 1.45,
+    "p": 0.6718,
+    "fair_odds": 1.49,
     "tier": "lean",
-    "line": 220.5,
+    "line": 219.5,
     "side": "O",
     "alt_line": 210.5
    },
    "total_info": {
-    "line": 220.5,
+    "line": 219.5,
     "model_total": 227.0,
     "lean": "Over"
    }
@@ -65149,7 +65310,7 @@
  "basketball|2027-01-03|Denver Nuggets|Detroit Pistons": {
   "sport": "basketball",
   "date": "2027-01-03",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910251",
    "date": "2027-01-03",
@@ -65235,7 +65396,7 @@
  "basketball|2027-01-04|New Orleans Pelicans|Dallas Mavericks": {
   "sport": "basketball",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910261",
    "date": "2027-01-04",
@@ -65321,7 +65482,7 @@
  "basketball|2027-01-04|Phoenix Suns|Boston Celtics": {
   "sport": "basketball",
   "date": "2027-01-04",
-  "logged_at": "2027-01-01T06:42:05+00:00",
+  "logged_at": "2027-01-01T17:19:08+00:00",
   "fixture": {
    "id": "401910262",
    "date": "2027-01-04",
